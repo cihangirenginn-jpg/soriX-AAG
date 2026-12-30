@@ -1,0 +1,100 @@
+![soriX-AAG: AI Android Agent. Speak Turkish, the phone does it. Offline and free.](docs/design/cover.svg)
+
+# soriX-AAG
+
+**AAG = AI Android Agent.** A Turkish voice assistant that runs entirely on an Android phone. Say "Asistan",
+give a command, and the phone does it. No server, no subscription, no computer.
+
+[Download the demo APK](../../releases/latest) | [Development](docs/development.md) | [Changelog](CHANGELOG.md) | [Contributing](CONTRIBUTING.md)
+
+| Listening | Waiting for a command | Settings |
+|---|---|---|
+| <img src="docs/design/home-light.png" width="250" alt="Home screen with the latest actions"> | <img src="docs/design/home-dark.png" width="250" alt="The button turns orange while it waits for a command"> | <img src="docs/design/settings.png" width="250" alt="Settings page"> |
+
+> The screens are available in Turkish (default) and English. **Commands and spoken answers are Turkish only**,
+> because the speech models and the training data are Turkish.
+
+## What can you say?
+
+| Job | Example | Meaning |
+|---|---|---|
+| Switch things | "Asistan, feneri aç" | Turn on the flashlight |
+| Sound and screen | "Sesi kıs" | Lower the volume |
+| Ask the phone | "Pil kaç" | Battery level |
+| Open apps and settings | "Galeriyi aç" | Open the gallery |
+| Use what is on the screen | "Güvenlik ve gizlilik" | Taps that entry while Settings is open |
+| Alarms and timers | "Yediye çeyrek kala alarm kur" | Alarm at 6:45 |
+| Several at once | "Feneri aç, sesi kıs" | Flashlight on, volume down |
+| Say it indirectly | "Merdivenlerde ışık yanmıyor" | "The stairs are dark": it asks whether you want the flashlight |
+| Teach it | "Yolumu göremiyorum deyince feneri aç" | When I say I cannot see my way, turn on the flashlight |
+| Correct it | "Yanlış" | "Wrong", then say what you wanted |
+
+There are 326 built-in commands. For 15 seconds after an answer you can go on without saying "Asistan".
+
+## How it works
+
+```mermaid
+flowchart LR
+  mic[Microphone] --> wake[Vosk<br>waits for Asistan]
+  wake --> ear[seda v0.2<br>writes the command]
+  ear --> rules[Rules and a small<br>intent model]
+  rules -->|understood| act[Phone action]
+  rules -->|not understood| qwen[Qwen3.5 0.8B<br>suggests a known job]
+  qwen --> ask[Asks you first]
+  ask -->|yes| act
+  ask -->|yes| learn[Learned phrases]
+  learn --> rules
+```
+
+The language model never acts on its own. It can only pick one of 102 known jobs, and it always asks first. In a blind
+test of 54 indirect sentences the assistant picked the right one 46 times with the model on the phone.
+
+| Part | Technology |
+|---|---|
+| Assistant, services, screen control | Kotlin |
+| Screens | Dart, Flutter |
+| Reasoning program and trainer | C++, llama.cpp |
+| Speech in and out | Vosk, sherpa-onnx |
+
+## Try the demo
+
+You need an arm64 phone with Android 10 or later.
+
+1. Download the APK from [Releases](../../releases/latest) and install it. Android will ask you to allow installing from
+   this source.
+2. Tap the mark in the middle and allow the microphone.
+3. Say "Asistan, feneri aç".
+4. For English screens open the settings and choose **Uygulama dili > English**.
+
+Good to know:
+
+- It has only been tested on one phone: a rooted Xiaomi Mi 9 Lite with LineageOS 22.2 (Android 15).
+- Without root some commands do not work, such as Wi-Fi, brightness and power. After a restart you get a notification to
+  tap instead of an automatic start.
+- **Screen control** is an accessibility service. It can read and tap the open app, so turn it on only if you want that.
+- The language model (507 MB) is not in the APK. Everything else works without it. See
+  [how to add it](docs/development.md#reasoning-engine). For now that needs root.
+- This is a demo, signed with a development key. A later release may have to be installed from scratch.
+
+## Privacy
+
+- Commands are handled on the phone. Neither your voice nor your words are sent anywhere.
+- The app has no analytics and no ads.
+- Searches such as "Dolar kaç lira" open the browser.
+- Free conversation with Google Gemini is optional, off by default and needs your own key. During such a chat your voice
+  goes to Google. **Work on the phone only** switches it off completely.
+- Learned phrases and the diary of actions stay on the phone. Text that looks like a password or a number is not stored.
+- It asks before it deletes, sends or buys something.
+
+## Known limits
+
+- It still mishears some words from a distance and in noise.
+- Listening all night used about 1.8 percent of the battery per hour on the test phone, measured with version 1.0.0 or
+  earlier.
+
+## License and credits
+
+The source code is under the [MIT License](LICENSE). The models have their own licenses, listed in
+[THIRD_PARTY.md](THIRD_PARTY.md). soriX-AAG began as a fork of
+[openclaw-termux](https://github.com/mithun50/openclaw-termux) by Mithun Gowda B. The parts of that app were removed in
+version 1.0.0.

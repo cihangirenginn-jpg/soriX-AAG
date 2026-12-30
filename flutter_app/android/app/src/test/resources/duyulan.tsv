@@ -1,0 +1,154 @@
+a01	asistan karanlık temayı aç	asistan kaç müziği aç	false	asistan karanlık temayı aç	true	RUN karanlik.on
+a02	asistan ekran döndürmeye kapat	asistan ekran dön yirmiye kapat	true	asistan ekran döndürmeye kapat	true	RUN dondurme.off
+a03	asistan pil tasarrufu açık mı	asistan pil şarj wifi aç çık	false	asistan pil tasarrufu açık mı	true	RUN tasarruf.mi
+a04	asistan konumu kapat	asistan konumu kapat	true	asistan konumu kapat	true	RUN konum.off
+a05	asistan gece uçuşunu aç	asistan geri buçuğa aç	true	asistan gece ışığına aç	true	RUN geceisigi.on
+a06	asistan rahatsız etme modu açık	asistan ve modunu aç	true	asistan rahatsız etme modunu aç	true	RUN rahatsiz.on
+a07	asistan veli tasarrufunda aç	asistan veriyi şarj kaç	false	asistan veri tasarrufunu aç	true	RUN veritasarruf.on
+a08	asistan dokunma seslerini kapat	asistan dokun veriyi kapat	false	asistan dokunma seslerini kapat	true	RUN dokunmasesi.off
+a09	asistan dil ayarlarına	asistan pil ayarları aç	true	asistan dil ayarlarına aç	true	RUN pilayar
+a10	asistan ekran ayarlarına gir	asistan ekran ayarları git	false	asistan ekran ayarlarına gir	true	RUN ekranayar
+a11	asistan ses ayarları göster	asistan ses ayarları göster	true	asistan ses ayarları göster	true	RUN sesayar
+a12	asistan ilki ayarlarına aç	asistan wifi ayarları aç	true	asistan wifi ayarlarına aç	true	RUN wifiayar
+a13	asistan bulut unut ayarlarına git	asistan bluetooth ayarları git	true	asistan bluetooth ayarlarına git	true	RUN bluetoothayar
+a14	asistan bildirim ayarları naci	asistan bildirimler ayarları aç	true	asistan bildirim ayarlarına aç	true	RUN bildirimayar
+a15	asistan depolama ayarlarına	asistan depolama ayarları aç	true	asistan depolama ayarlarına aç	true	RUN depolama
+a16	asistan gizlilik ayarlarına gir	asistan gizlilik ayarları git	false	asistan gizlilik ayarlarına gir	true	RUN gizlilik
+a17	asistan klavye ayarlarına	asistan kıs wifi ayarları aç	false	asistan klavye ayarlarına aç	true	RUN klavye
+a18	asistan duvar kağıdını değiştirmek istiyorum	asistan yirmi	true	asistan duvar kağıdını değiştirme istiyorum	true	RUN duvarkagidi
+a19	asistan internet paylaşımı naci	asistan internet aç	false	asistan internet paylaşımı aç	true	RUN hotspot
+a20	asistan müziği duraklar	asistan müziği numara kapat	true	asistan müziği tura at	false	RUN duraklat
+a21	asistan sonraki şarkıyı geç	asistan son dakika altıya gece	true	asistan sonraki şarkıyı geç	true	RUN sonraki
+a22	asistan önceki şarkı	asistan üçe iki şarj	true	asistan önceki şarkı	true	RUN onceki
+a23	asistan bildirimleri göster	asistan bildirimleri göster	true	asistan bildirimleri göster	true	RUN bildirimpaneli
+a24	asistan hızlı ayarları aç	asistan kıs ayarları aç	false	asistan hızlı ayarları aç	true	RUN hizliayar
+a25	asistan arka planda ki uygulamaları kapat	asistan pil uygulamaları kapat	false	asistan arka planda uygulamaları kapat	true	RUN arkaplan
+a26	asistan sayfanın en başına git	asistan sayaç başlat git	false	asistan sayfanın başına git	true	RUN sayfabasi
+a27	asistan ön kamera jack	asistan dön kamera aç	true	asistan ön kameraya geç	true	RUN selfie
+a28	asistan video çek	asistan wifi çık	false	asistan video çek	true	RUN videocek
+a29	asistan alarm durumu göster	asistan alarm yirmi göster	true	asistan alarm durumu göster	false	RUN alarmlar
+a30	asistan rehberi yeni kişi ekli	asistan rehberi iki sekize	true	asistan rehbere yeni kişi ekle	true	RUN yenikisi
+a31	asistan ekran iki dakikada kapansın	asistan ekran iki dakika kapat	true	asistan ekran iki dakikada kapansın	true	RUN sure120
+a32	asistan yazıları büyük	asistan yaz	true	asistan yazıları büyük	true	RUN yazibuyuk
+a33	asistan zil sesini yükselt	asistan wifi sesi yükselt	true	asistan zil sesini yükselt	true	RUN zilac
+a34	asistan haller misiniz	asistan alarm sesi kıs	true	asistan alarm sesini kıs	true	RUN alarmkis
+a35	asistan telefonu tic ve işimi az	asistan telefonu takvimi aç	true	asistan telefonu titremeye al	true	RUN titresim
+a36	asistan bugün günlerden ne	asistan elli	true	asistan bugün günlerden ne	true	RUN gun
+a37	asistan bugün ayın kaçı	asistan aç kaç	false	asistan bugün ayın kaçı	true	RUN tarih
+a38	asistan yılbaşını kaç gün kaldı	asistan yüz kaç dön altı	false	asistan yılbaşına kaç gün kaldı	true	RUN yilbasi
+a39	asistan telefon kaç verici	asistan telefonu kaç gece	true	asistan telefon kaç derece	true	RUN pilsicaklik
+a40	asistan ne kadar boş yer var	asistan kaç şarj yedi	false	asistan ne kadar boş yer var	true	RUN bosalan
+a41	asistan hangi hava alayım	asistan ağa bağlı	false	asistan hangi ağa bağlıyım	true	RUN agadi
+a42	asistan internet var mı	asistan internet	true	asistan internet var mı	true	RUN internetvarmi
+a43	asistan android sürümü taç	asistan ana yirmi kaç	true	asistan android sürümü kaç	true	RUN androidsurum
+a44	asistan kaç uygulama yüklü	asistan kaç uygulamalar dön	false	asistan kaç uygulama yüklü	true	RUN uygsayisi
+a45	asistan zarar	asistan	true	asistan zar at	true	RUN zaratma
+a46	asistan yazı tura at	asistan yaz sıfıra	false	asistan yazı tura at	true	RUN yazitura
+a47	asistan nasılsın	asistan	true	asistan nasılsın	true	RUN nasilsin
+a48	asistan neler yapabilirsin	asistan yap	true	asistan neler yapabilirsin	true	RUN neyapar
+a49	asistan bugün hava nasıl	asistan ana sıfır	true	asistan bugün hava nasıl	true	RUN web.hava
+a50	asistan dolar kaç lira	asistan dön kaç bire	false	asistan dolar kaç lira	true	RUN web.dolar
+a51	asistan nöbetçi eczaneler idi	asistan feneri	true	asistan nöbetçi eczane nerede	true	RUN web.eczane
+a52	asistan müziği durdurma	asistan müziği dörde	true	asistan müziği durdurma	true	-
+a53	asistan konumu kapatma	asistan konumu kapat	true	asistan konumu kapatma	true	-
+a54	asistan yarın akşam bize gelsene	asistan yirmi akşam birde gece	false	asistan yarın akşam izi gelsin	true	-
+b01	asistan huyu temayı kapat	asistan kur feneri kapat	true	asistan koyu temayı kapat	true	RUN karanlik.off
+b02	asistan otomatik parlaklığı aç	asistan otuz parlaklığı aç	true	asistan otomatik parlaklığı aç	true	RUN otoparlak.on
+b03	asistan konum açık mı	asistan konuma çık	true	asistan konum açık mı	true	RUN konum.mi
+b04	asistan rahatsız etme modu nu kapat	asistan ve yetmiş modunu kapat	false	asistan rahatsız etme modunu kapat	true	RUN rahatsiz.off
+b05	asistan animal yolları kapatın	asistan konuma son kapat	true	asistan hangi maç yollar kapat	true	RUN animasyon.off
+b06	asistan siyah beyaz ekranı ağaç	asistan sabah ve yaz ekrana aç	true	asistan siyah beyaz ekranı aç	true	RUN siyahbeyaz.on
+b07	asistan yüksek kontrat saç	asistan yükselt konuma aç	false	asistan yüksek kontrol aç	true	RUN kontrast.on
+b08	asistan çeker modunu aç	asistan modunu aç	true	asistan tek el modunu aç	true	RUN tekel.on
+b09	asistan ekran koruyucu kapat	asistan ekran kur yüzde yüz kapat	false	asistan ekran koruyucu kapat	true	RUN ekrankoruyucu.off
+b10	asistan güvenlik ayarları ağaç	asistan güvenlik ayarları aç	true	asistan güvenlik ayarlarına aç	true	RUN guvenlik
+b11	asistan tarih ve saat ayarları naci	asistan galeri ve saat ayarları aç	true	asistan tarih ve saat ayarlarına aç	true	RUN tarihayar
+b12	asistan parmak izi ayarlarına naci	asistan ayarları aç	true	asistan parmak izi ayarlarına aç	true	RUN parmakizi
+b13	asistan dil ayarlarına ağaç	asistan veriyi aç	true	asistan dil ayarlarına aç	true	RUN dil
+b14	asistan uygulama ayarlarına gir	asistan uygulamalar ayarları git	true	asistan uygulama ayarlarına gir	true	RUN uygulamalar
+b15	asistan konum ayarlarına aç	asistan konum ayarları aç	true	asistan konum ayarlarına aç	true	RUN konumayar
+b16	asistan bağlı cihazları göster	asistan bağlı cihazları göster	true	asistan bağlı cihazları göster	true	RUN bluetoothayar
+b17	asistan bir kullanımını göster	asistan pil konumu göster	true	asistan pil kullanımını göster	true	RUN pilkullanim
+b18	asistan telefon bilgilerini göster	asistan telefonu pil galeri göster	false	asistan telefon bildirimi göster	true	RUN hakkinda
+b19	asistan müziği devam ettir	asistan müziği depolama	false	asistan müziği devam ettir	true	RUN oynat
+b20	asistan şarkıyı değiştir	asistan şarj yedi	true	asistan şarkıyı değiştir	true	RUN sonraki
+b21	asistan video ileri sar	asistan wifi on geri şarj	true	asistan videoyu ileri sar	true	RUN ilerisar
+b22	asistan bildirin fon elini kapat	asistan bildirimler kapat	true	asistan bildirim puan dilini kapat	true	RUN panelkapat
+b23	asistan önceki uygulamaya dön	asistan üçe uygulamalar dön	false	asistan önceki uygulamaya dön	true	RUN oncekiuyg
+b24	asistan sayfanın sonuna git	asistan saat sola git	false	asistan sayfanın sonuna git	true	RUN sayfasonu
+b25	asistan indirilen dosyaları göster	asistan in yeniden dosyaları göster	true	asistan indirilen dosyaları göster	true	RUN indirilenler
+b26	asistan takvimi randevu ekle	asistan takvimi radyoyu ikide	true	asistan takvime randevu ekle	true	RUN yenietkinlik
+b27	asistan ses kaydı başlat	asistan ses kaç başlat	true	asistan ses kaydı başlat	true	RUN kaydedici
+b28	asistan ekran beş dakikada kapansın	asistan ekran beş dakika kapat	true	asistan ekran beş dakikada kapansın	true	RUN sure300
+b29	asistan yazıları küçük	asistan yaz üç	true	asistan yazıları küçük	true	RUN yazikucuk
+b30	asistan zil sesini kapat	asistan wifi sesi kapat	true	asistan zil sesini kapat	true	RUN sessizzil
+b31	asistan bildirim sesini kıs	asistan bildirimler sesi kıs	true	asistan bildirim sesini kıs	true	RUN bildirimkis
+b32	asistan sessiz moddan çık	asistan sessize modunu çık	false	asistan sessiz moddan çık	true	RUN normalzil
+b33	asistan yarın günlerden ne	asistan yirmi güvenliği	false	asistan yarın günlerden ne	true	RUN yarin
+b34	asistan in sağlığı nasıl	asistan in sağa	true	asistan pil sağlığı nasıl	true	RUN pilsaglik
+b35	asistan telefon ne zamandır açık	asistan telefonu numaraları çık	false	asistan telefon ne zamandır açık	true	RUN acikkalma
+b36	asistan sıradaki alalım ne zaman	asistan sıfıra alarm	true	asistan sıradaki alarm ne zaman	true	RUN siradakialarm
+b37	asistan telefonun modelini	asistan telefonu pili	true	asistan telefonun modeli ne	true	RUN model
+b38	asistan teşekkür ederim	asistan sesi kur	true	asistan teşekkür ederim	true	RUN tesekkur
+b39	asistan yarın hava nasıl olacak	asistan yirmi ana sıfır uçak	true	asistan yarın hava nasıl olacak	true	RUN web.yarinhava
+b40	asistan gram altın ne kadar	asistan altıya kaç	false	asistan gram altın ne kadar	true	RUN web.altin
+b41	asistan son depremler	asistan son bildirimler	true	asistan son depremler	true	RUN web.deprem
+b42	asistan bugün hangi maçlar var	asistan takvimi aç	true	asistan bugün hangi maçlar var	true	RUN web.mac
+b43	asistan feneri açma	asistan feneri aç	true	asistan video açma	false	-
+b44	asistan karanlık temayı kapatın var	asistan kaç kapat	false	asistan karanlık temayı kapat mı	true	-
+b45	asistan bildirimleri göster mi	asistan bildirimleri göster	true	asistan bildirimleri gösterme	true	-
+b46	asistan alarmı duymadın bu sabah	asistan alarm sabah	true	asistan alarmı duymuyorum bu sabah et	false	-
+b47	asistan annem telefonunu açmadı	asistan ana telefonu aç	true	asistan an ne mı telefonu açma	false	-
+b48	asistan bugün hava çok güzelmiş	asistan yüz altmış	true	asistan bugün hava çok güzel iş	true	-
+c01	asistan file dokun	asistan pili dokun	true	asistan pil dokunma	true	?
+c02	asistan sistemi dokun	asistan sistemi dokun	true	asistan sistem dokunma	true	TAP sistemi
+c03	asistan uygulamalara dokun	asistan uygulamalara dokun	true	asistan uygulamalara dokunma	true	TAP uygulamalara
+c04	asistan bildirimleri dokun	asistan bildirimleri dokun	true	asistan bildirimleri dokunma	true	TAP bildirimleri
+c05	asistan beşe dokun	asistan beşe dokun	true	asistan beş dokunma	true	TAP 5
+c06	asistan yirmi üç dokun	asistan yirmi üçe dokun	true	asistan girme dokunma	false	TAP 23
+c07	asistan numaraları göster	asistan numaraları göster	true	asistan numara ağları göster	true	NUM
+c08	asistan numaraları kapat	asistan numaraları kapat	true	asistan numara kapat	true	NUM
+c09	asistan aşağı in	asistan aşağı in	true	asistan hoşça in	false	SCROLL asagi
+c10	asistan yukarı çık	asistan yukarı çık	true	asistan yarı çık	false	SCROLL yukari
+c11	asistan son uygulamalar	asistan son uygulamalar	true	asistan son uygulamalar	true	RECENTS
+c12	asistan galeri aç	asistan galeri aç	true	asistan geriye aç	false	OPEN org.lineageos.glimpse
+c13	asistan kaydedici yi aç	asistan kaydedici aç	true	asistan kaydet aç	true	-
+c14	asistan beş dakikası ayyaş kur	asistan beş dakika sayaç kur	true	asistan beş dakika sayaç kuru	false	TIMER 300
+c15	asistan sabah yedi buçukta alarm kur	asistan sabah yedi buçukta alarm kur	true	asistan sabah alarm kuru	true	ALARM 7:30
+c16	asistan akşam sekizde alarmı kur	asistan akşam sekizde alarm kur	true	asistan akşam izi alarm kuru	false	ALARM 20:00
+c17	asistan yarın akşam size geliyorum yaz	asistan yirmi akşam sese geri yirmi yaz	false	asistan yarın akşam sese geliyor mu yaz	true	TYPE
+c18	asistan ekmek ve süt alyans	asistan al yaz	true	asistan ve saat al yaz	true	-
+c19	asistan sayıları	asistan pil ara	true	asistan ayarları	true	Search(text=pil)
+c20	asistan interneti ankara hava durumları	asistan interneti ara ve numara	false	asistan internete ayarı hava durumu ara	true	WEB ankara hava durumları
+c21	asistan ayarları aç ve sistemi dokun	asistan ayarları aç ve sistemi dokun	true	asistan ayarları aç ve sistem dokunma	true	OPEN com.android.settings; TAP sistemi
+c22	asistan bana bir masal anlat	asistan bağlı yirmi azalt aç	false	asistan bana bir zar at	true	-
+d01	asistan karanlık modu kapat	asistan kaç modunu kapat	false	asistan karanlık modu kapat	true	RUN karanlik.off
+d02	asistan güç tasarrufu ilaç	asistan üçte şarj kaç	true	asistan güç tasarrufunu aç	true	RUN tasarruf.on
+d03	asistan mavi işık seni kapat	asistan mobil çık wifi kapat	true	asistan mavi ışık filtresinden kapat	true	RUN geceisigi.off
+d04	asistan ekranın dönmesini kapat	asistan ekranı düğmesine kapat	false	asistan ekranın dönmesi kapat	true	RUN dondurme.off
+d05	asistan veli kullanımını göster	asistan ve konumu göster	true	asistan veri kullanımını göster	true	RUN verikullanim
+d06	asistan kayıtlı alır göster	asistan kıs artır göster	true	asistan kayıtlı ağları göster	true	RUN wifikayitli
+d07	asistan ekran klavyesini aç	asistan ekran wifi aç	true	asistan ekran klavyesini aç	true	RUN klavye
+d08	asistan telefon hakkında sayfasını aç	asistan telefonu sıfıra aç	true	asistan telefon hakkında sayfasını aç	true	RUN hakkinda
+d09	asistan şarkıyı durdur	asistan şarj düşür	true	asistan şarkıyı durdur	true	RUN duraklat
+d10	asistan başka şarkı çal	asistan başlat kaç ağı	false	asistan başka şarkı çal	true	RUN sonraki
+d11	asistan en aşağıya kadar git ve dur	asistan elli yap kaç git ve düşür	false	asistan en çağrıya kadar git ve durdur	false	-
+d12	asistan belli eğitim izle	asistan ve elli yüzde	false	asistan belleği temizle	true	RUN arkaplan
+d13	asistan hepsini sevk	asistan seç	true	asistan hepsini seç	true	RUN hepsinisec
+d14	asistan numara vereceğim	asistan numara veriyi	true	asistan numara çevir	true	RUN numaracevir
+d15	asistan yeni mesaj yazacağım	asistan yirmi mesajları	true	asistan yeni mesaj yazacağım	true	RUN yenimesaj
+d16	asistan ekran on dakikada kapansın	asistan ekran on dakika kapat	true	asistan ekran on dakikada kapansın	true	RUN sure600
+d17	asistan alarmı sesini yükselt	asistan alarm sesi yükselt	true	asistan alarm sesini yükselt	true	RUN alarmac
+d18	asistan hangi ay dayız	asistan ağa yüz	false	asistan hangi ay	true	RUN ay
+d19	asistan telefon şarj oluyor mu	asistan telefonu şarj	true	asistan telefon şarj oluyor mu	true	RUN sarjoluyormu
+d20	asistan kaç uygulama var	asistan kaç uygulamalar	true	asistan kaç uygulama var	true	RUN uygsayisi
+d21	asistan i̇yi geceler	asistan gece	true	asistan iyi geceler	true	RUN iyigeceler
+d22	asistan son dakika haberleri	asistan son dakika galeri	false	asistan son dakika haberleri	true	RUN web.haber
+d23	asistan benzin kaç lira	asistan beş in kaç bire	false	asistan benzin kaç lira	true	RUN web.benzin
+d24	asistan müziği durdurma	asistan müziği dörde	true	asistan müziği durdurma	true	-
+d25	asistan ekran ayarlarına ağaç mı	asistan ekran ayarları aç	true	asistan ekran ayarlarına açma	true	-
+d26	asistan karanlık modu açma	asistan kaç modunu aç	false	asistan karanlık modu açma	true	-
+d27	asistan interneti kapatmak	asistan interneti kapat	true	asistan internet kapatma	true	-
+d28	asistan bana bir hikaye anlat	asistan bağlı wifi aç	false	asistan bana bir videoyu oynat	true	-
+d29	asistan dün akşam sinemaya gittik	asistan dön akşam sisteme gizlilik	false	asistan dün akşam nema git tek	false	-
+d30	asistan bu şarkıyı çok seviyorum	asistan buçuğa ses	false	asistan bu şarkıyı çok seviyesi mu	true	-

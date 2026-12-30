@@ -1,0 +1,108 @@
+# cümle | beklenen. "-" hiçbir şey yapma, "?" geri sor.
+feneri yakar mısın | TORCH on
+ışığı yak | TORCH on
+ışığı açar mısın lütfen | TORCH on
+el fenerini açabilir misin | TORCH on
+flaşı aç | TORCH on
+feneri kapatır mısın artık | TORCH off
+ışığı söndür | TORCH off
+feneri kapatabilirsin | TORCH off
+burası çok karanlık | TORCH on
+önümü göremiyorum | TORCH on
+kablosuz bağlantıyı kapat | WIFI off
+wifi'yi açsana | WIFI on
+wifi'ye bağlan | WIFI on
+bluetooth'u kapatıver | BLUETOOTH off
+mobil interneti aç | MOBILE_DATA on
+uçak moduna al | AIRPLANE on
+uçak modundan çık | AIRPLANE off
+sesi biraz kısar mısın | VOLUME_DOWN
+sesi biraz daha aç | VOLUME_UP
+ses çok yüksek | VOLUME_DOWN
+ses çok az | VOLUME_UP
+sesini duyamıyorum | VOLUME_UP
+çok bağırıyorsun | VOLUME_DOWN
+sesi yarıya indir | VOLUME_SET 50
+sesi sonuna kadar aç | VOLUME_SET 100
+sesi elli yap | VOLUME_SET 50
+sesi yüzde yirmi beşe getir | VOLUME_SET 25
+sesi tamamen kapat | MUTE
+telefonu sessize alır mısın | MUTE
+ekran çok karanlık | BRIGHTNESS_UP
+ekranı biraz aydınlat | BRIGHTNESS_UP
+ekran çok parlak | BRIGHTNESS_DOWN
+ekran gözümü alıyor | BRIGHTNESS_DOWN
+ekran ışığını kıs | BRIGHTNESS_DOWN
+ekran parlaklığını sonuna kadar aç | BRIGHTNESS_SET 100
+parlaklığı yarıya düşür | BRIGHTNESS_SET 50
+şarjım ne kadar | BATTERY
+şarjım kaç kaldı | BATTERY
+pilim bitiyor mu | BATTERY
+yüzde kaç şarjım var | BATTERY
+saat kaç oldu | TIME
+saati söyler misin | TIME
+saat kaç acaba | TIME
+ekranı kilitle | LOCK
+telefonu kilitle | LOCK
+ekranı kapatır mısın | LOCK
+ekranın fotoğrafını çek | SCREENSHOT
+ekran görüntüsü alabilir misin | SCREENSHOT
+ana sayfaya dön | HOME
+ana ekrana geç | HOME
+bir önceki sayfaya dön | BACK
+geri gelir misin | BACK
+kamerayı açar mısın | OPEN org.lineageos.aperture
+fotoğraf çekmek istiyorum | OPEN org.lineageos.aperture
+ayarlara gir | OPEN com.android.settings
+ayarlara girer misin | OPEN com.android.settings
+hesap makinesini açsana | OPEN com.android.calculator2
+bana takvimi göster | OPEN org.lineageos.etar
+telefonu yeniden başlatır mısın | REBOOT
+telefonu kapatıp aç | REBOOT
+whatsapp'ı açar mısın | APP whatsapp
+bana youtube'u aç | APP youtube
+spotify'a gir | APP spotify
+wifi ve bluetooth'u kapat | WIFI off; BLUETOOTH off
+feneri aç sesi kıs | TORCH on; VOLUME_DOWN
+önce feneri aç sonra sesi kıs | TORCH on; VOLUME_DOWN
+feneri kapatıp ekranı kilitle | TORCH off; LOCK
+ayarları aç pile dokun | OPEN com.android.settings; TAP pil
+ayarlara gir ve sisteme bas | OPEN com.android.settings; TAP sistem
+kaydet'e basar mısın | TAP kaydet
+tamam'a tıklar mısın | TAP tamam
+üç numaraya basar mısın | TAP 3
+biraz aşağı in | SCROLL asagi
+aşağıya kaydırır mısın | SCROLL asagi
+en son uygulamaları göster | RECENTS
+beş dakikalık sayaç kur | TIMER 300
+on dakika sonra haber ver | TIMER 600
+yarım saat sonra beni uyandır | TIMER 1800
+çeyrek saat sonra hatırlat | TIMER 900
+bir saat yirmi dakika sayaç kur | TIMER 4800
+üç dakika tut | TIMER 180
+beni sabah yedide uyandır | ALARM 7:00
+yarın sabah yedi buçukta uyandır beni | ALARM 7:30
+yediye çeyrek kala alarm kur | ALARM 6:45
+sekizi on geçe alarm kur | ALARM 8:10
+akşam altı buçuğa alarm kurar mısın | ALARM 18:30
+internette en yakın eczaneyi arar mısın | WEB en yakın eczaneyi
+internetten hava durumuna bak | WEB hava durumuna
+wifi | ? WIFI
+bluetooth | ? BLUETOOTH
+ses | ? VOLUME
+parlaklık | ? BRIGHTNESS
+feneri açma | -
+telefonu kapatma | -
+wifi'yi kapatmanı istemiyorum | -
+sesi kısma | -
+feneri aç kapat | -
+bugün çok yoruldum | -
+bana bir masal anlat | -
+kapıyı aç | -
+yemekte ne var | -
+feneri aç ve pizza söyle | -
+ışık hızı kaç | -
+sesli kitap okumayı seviyorum | -
+saat yedide toplantım var | -
+arabanın aküsü bitti | -
+geceler çok karanlık | -

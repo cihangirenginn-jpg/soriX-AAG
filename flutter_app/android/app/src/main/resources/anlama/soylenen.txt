@@ -1,0 +1,4225 @@
+ekran döndürmeye geç
+ekran döndürmeye al
+ekran döndürme açılsın
+ekran döndürme açık olsun
+ekran döndürmeye dön
+ekran döndürme gelsin
+ekran döndürme istiyorum
+ekran döndürme aç
+otomatik döndürmeye geç
+otomatik döndürmeye al
+otomatik döndürme açılsın
+otomatik döndürme açık olsun
+otomatik döndürmeye dön
+otomatik döndürme gelsin
+ekran döndürmeye geçme
+ekran döndürmeye alma
+ekran döndürmeye dönme
+ekran döndürme açma
+ekran döndürmeden çık
+ekran döndürmeden çıkar
+ekran döndürme kapansın
+ekran döndürme kapalı olsun
+ekran döndürme olmasın
+ekran döndürme istemiyorum
+ekran döndürme kapat
+otomatik döndürmeden çık
+otomatik döndürmeden çıkar
+otomatik döndürme kapansın
+otomatik döndürme kapalı olsun
+otomatik döndürme olmasın
+otomatik döndürme istemiyorum
+otomatik döndürme kapat
+ekran döndürmeden çıkma
+ekran döndürmeden çıkarma
+ekran döndürme kapatma
+otomatik döndürmeden çıkma
+ekran döndürme açık mı
+ekran döndürme kapalı mı
+ekran döndürme açık mı kapalı mı
+ekran döndürme aktif mi
+ekran döndürme çalışıyor mu
+ekran döndürme durumu ne
+otomatik döndürme açık mı
+otomatik döndürme kapalı mı
+otomatik döndürme açık mı kapalı mı
+otomatik döndürme aktif mi
+otomatik döndürme çalışıyor mu
+otomatik döndürme durumu ne
+ekranın dönmesi açık mı
+ekranın dönmesi kapalı mı
+ekran döndürme durumu nema
+ekran döndürme durumu neme
+otomatik döndürme durumu nema
+otomatik döndürme durumu neme
+karanlık modu aç
+karanlık modu başlat
+karanlık modu çalıştır
+karanlık modu devreye sok
+karanlık modu devreye al
+karanlık moda geç
+karanlık moda al
+karanlık moda dön
+karanlık modu açmak istiyorum
+karanlık temayı aç
+karanlık temayı başlat
+karanlık temayı çalıştır
+karanlık temayı devreye sok
+karanlık temayı devreye al
+karanlık modu açma
+karanlık modu başlatma
+karanlık modu çalıştırma
+karanlık modu devreye sokma
+karanlık modu kapat
+karanlık modu durdur
+karanlık modu devre dışı bırak
+karanlık modu iptal et
+karanlık moddan çık
+karanlık moddan çıkar
+karanlık modu kapatmak istiyorum
+karanlık modu kaldır
+karanlık temayı kapat
+karanlık temayı durdur
+karanlık temayı devre dışı bırak
+karanlık temayı iptal et
+karanlık tema kapansın
+karanlık tema kapalı olsun
+karanlık modu kapatma
+karanlık modu durdurma
+karanlık modu devre dışı bırakma
+karanlık modu iptal etme
+karanlık tema açık mı
+karanlık tema kapalı mı
+karanlık tema açık mı kapalı mı
+karanlık tema aktif mi
+karanlık tema çalışıyor mu
+karanlık tema durumu ne
+koyu tema açık mı
+koyu tema kapalı mı
+koyu tema açık mı kapalı mı
+koyu tema aktif mi
+koyu tema çalışıyor mu
+koyu tema durumu ne
+siyah tema açık mı
+siyah tema kapalı mı
+karanlık tema durumu nema
+karanlık tema durumu neme
+koyu tema durumu nema
+koyu tema durumu neme
+pil tasarrufunu aç
+pil tasarrufunu başlat
+pil tasarrufunu çalıştır
+pil tasarrufunu devreye sok
+pil tasarrufunu devreye al
+pil tasarrufu açılsın
+pil tasarrufu açık olsun
+pil tasarrufu gelsin
+pil tasarrufu istiyorum
+pil tasarrufunu açmak istiyorum
+pil tasarrufu aç
+güç tasarrufunu aç
+güç tasarrufunu başlat
+güç tasarrufunu çalıştır
+pil tasarrufunu açma
+pil tasarrufunu başlatma
+pil tasarrufunu çalıştırma
+pil tasarrufunu devreye sokma
+pil tasarrufunu kapat
+pil tasarrufunu durdur
+pil tasarrufunu devre dışı bırak
+pil tasarrufunu iptal et
+pil tasarrufu kapansın
+pil tasarrufu kapalı olsun
+pil tasarrufu olmasın
+pil tasarrufu istemiyorum
+pil tasarrufunu kapatmak istiyorum
+pil tasarrufunu kaldır
+pil tasarrufu kapat
+güç tasarrufunu kapat
+güç tasarrufunu durdur
+güç tasarrufunu devre dışı bırak
+pil tasarrufunu kapatma
+pil tasarrufunu durdurma
+pil tasarrufunu devre dışı bırakma
+pil tasarrufunu iptal etme
+pil tasarrufu açık mı
+pil tasarrufu kapalı mı
+pil tasarrufu açık mı kapalı mı
+pil tasarrufu aktif mi
+pil tasarrufu çalışıyor mu
+pil tasarrufu durumu ne
+güç tasarrufu açık mı
+güç tasarrufu kapalı mı
+güç tasarrufu açık mı kapalı mı
+güç tasarrufu aktif mi
+güç tasarrufu çalışıyor mu
+güç tasarrufu durumu ne
+tasarruf modu açık mı
+tasarruf modu kapalı mı
+pil tasarrufu durumu nema
+pil tasarrufu durumu neme
+güç tasarrufu durumu nema
+güç tasarrufu durumu neme
+rahatsız etme modunu aç
+rahatsız etme modunu başlat
+rahatsız etme modunu çalıştır
+rahatsız etme modunu devreye sok
+rahatsız etme modunu devreye al
+rahatsız etme moduna geç
+rahatsız etme moduna al
+rahatsız etme modu açılsın
+rahatsız etme modu açık olsun
+rahatsız etme moduna dön
+rahatsız etme modu gelsin
+rahatsız etme modu istiyorum
+rahatsız etme modunu açmak istiyorum
+rahatsız etme modu aç
+rahatsız etme modunu açma
+rahatsız etme modunu başlatma
+rahatsız etme modunu çalıştırma
+rahatsız etme modunu devreye sokma
+rahatsız etme modunu kapat
+rahatsız etme modunu durdur
+rahatsız etme modunu devre dışı bırak
+rahatsız etme modunu iptal et
+rahatsız etme modu kapansın
+rahatsız etme modu kapalı olsun
+rahatsız etme modu olmasın
+rahatsız etme modu istemiyorum
+rahatsız etme modunu kapatmak istiyorum
+rahatsız etme modunu kaldır
+rahatsız etme modu kapat
+rahatsız etmeyin modunu kapat
+rahatsız etmeyin modunu durdur
+rahatsız etmeyin modunu devre dışı bırak
+rahatsız etme modunu kapatma
+rahatsız etme modunu durdurma
+rahatsız etme modunu devre dışı bırakma
+rahatsız etme modunu iptal etme
+rahatsız etme modu açık mı
+rahatsız etme modu kapalı mı
+rahatsız etme modu açık mı kapalı mı
+rahatsız etme modu aktif mi
+rahatsız etme modu çalışıyor mu
+rahatsız etme modu durumu ne
+rahatsız etmeyin modu açık mı
+rahatsız etmeyin modu kapalı mı
+rahatsız etmeyin modu açık mı kapalı mı
+rahatsız etmeyin modu aktif mi
+rahatsız etmeyin modu çalışıyor mu
+rahatsız etmeyin modu durumu ne
+rahatsız etme özelliği açık mı
+rahatsız etme özelliği kapalı mı
+rahatsız etme modu durumu nema
+rahatsız etme modu durumu neme
+rahatsız etmeyin modu durumu nema
+rahatsız etmeyin modu durumu neme
+konumu aç
+konumu başlat
+konumu çalıştır
+konumu devreye sok
+konumu devreye al
+konuma geç
+konuma al
+konum açılsın
+konum açık olsun
+konuma dön
+konum gelsin
+konum istiyorum
+konumu açmak istiyorum
+konum aç
+konumu açma
+konumu başlatma
+konumu çalıştırma
+konumu devreye sokma
+konumu kapat
+konumu durdur
+konumu devre dışı bırak
+konumu iptal et
+konumdan çık
+konumdan çıkar
+konum kapansın
+konum kapalı olsun
+konum olmasın
+konum istemiyorum
+konumu kapatmak istiyorum
+konumu kaldır
+konum kapat
+konum servisinden çık
+konumu kapatma
+konumu durdurma
+konumu devre dışı bırakma
+konumu iptal etme
+konum açık mı
+konum kapalı mı
+konum açık mı kapalı mı
+konum aktif mi
+konum çalışıyor mu
+konum durumu ne
+konum servisi açık mı
+konum servisi kapalı mı
+konum servisi açık mı kapalı mı
+konum servisi aktif mi
+konum servisi çalışıyor mu
+konum servisi durumu ne
+konum hizmeti açık mı
+konum hizmeti kapalı mı
+konum durumu nema
+konum durumu neme
+konum servisi durumu nema
+konum servisi durumu neme
+temas özelliğini aç
+temas özelliğini başlat
+temas özelliğini çalıştır
+temas özelliğini devreye sok
+temas özelliğini devreye al
+temas özelliğine geç
+temas özelliğine al
+temas özelliği açılsın
+temas özelliği açık olsun
+temas özelliğine dön
+temas özelliği gelsin
+temas özelliği istiyorum
+temas özelliğini açmak istiyorum
+temas özelliği aç
+temas özelliğini açma
+temas özelliğini başlatma
+temas özelliğini çalıştırma
+temas özelliğini devreye sokma
+temas özelliğini kapat
+temas özelliğini durdur
+temas özelliğini devre dışı bırak
+temas özelliğini iptal et
+temas özelliğinden çık
+temas özelliğinden çıkar
+temas özelliği kapansın
+temas özelliği kapalı olsun
+temas özelliği olmasın
+temas özelliği istemiyorum
+temas özelliğini kapatmak istiyorum
+temas özelliğini kaldır
+temas özelliği kapat
+temas özelliğini kapatma
+temas özelliğini durdurma
+temas özelliğini devre dışı bırakma
+temas özelliğini iptal etme
+temas özelliği açık mı
+temas özelliği kapalı mı
+temas özelliği açık mı kapalı mı
+temas özelliği aktif mi
+temas özelliği çalışıyor mu
+temas özelliği durumu ne
+temas özelliği durumu nema
+temas özelliği durumu neme
+otomatik parlaklığı aç
+otomatik parlaklığı başlat
+otomatik parlaklığı çalıştır
+otomatik parlaklığı devreye sok
+otomatik parlaklığı devreye al
+otomatik parlaklık açılsın
+otomatik parlaklık açık olsun
+otomatik parlaklık gelsin
+otomatik parlaklık istiyorum
+otomatik parlaklığı açmak istiyorum
+otomatik parlaklık aç
+akıllı parlaklığı aç
+akıllı parlaklığı başlat
+akıllı parlaklığı çalıştır
+otomatik parlaklığı açma
+otomatik parlaklığı başlatma
+otomatik parlaklığı çalıştırma
+otomatik parlaklığı devreye sokma
+otomatik parlaklığı kapat
+otomatik parlaklığı durdur
+otomatik parlaklığı devre dışı bırak
+otomatik parlaklığı iptal et
+otomatik parlaklık kapansın
+otomatik parlaklık kapalı olsun
+otomatik parlaklık olmasın
+otomatik parlaklık istemiyorum
+otomatik parlaklığı kapatmak istiyorum
+otomatik parlaklığı kaldır
+otomatik parlaklık kapat
+akıllı parlaklığı kapat
+akıllı parlaklığı durdur
+akıllı parlaklığı devre dışı bırak
+otomatik parlaklığı kapatma
+otomatik parlaklığı durdurma
+otomatik parlaklığı devre dışı bırakma
+otomatik parlaklığı iptal etme
+otomatik parlaklık açık mı
+otomatik parlaklık kapalı mı
+otomatik parlaklık açık mı kapalı mı
+otomatik parlaklık aktif mi
+otomatik parlaklık çalışıyor mu
+otomatik parlaklık durumu ne
+akıllı parlaklık açık mı
+akıllı parlaklık kapalı mı
+akıllı parlaklık açık mı kapalı mı
+akıllı parlaklık aktif mi
+akıllı parlaklık çalışıyor mu
+akıllı parlaklık durumu ne
+otomatik ışık ayarı açık mı
+otomatik ışık ayarı kapalı mı
+otomatik parlaklık durumu nema
+otomatik parlaklık durumu neme
+akıllı parlaklık durumu nema
+akıllı parlaklık durumu neme
+gece ışığına geç
+gece ışığına al
+gece ışığı açılsın
+gece ışığı açık olsun
+gece ışığına dön
+gece ışığı gelsin
+gece ışığı istiyorum
+gece ışığı aç
+göz koruma modunu aç
+göz koruma modunu başlat
+göz koruma modunu çalıştır
+göz koruma modunu devreye sok
+göz koruma modunu devreye al
+göz koruma moduna geç
+gece ışığına geçme
+gece ışığına alma
+gece ışığına dönme
+gece ışığı açma
+gece ışığı kapansın
+gece ışığı kapalı olsun
+gece ışığı olmasın
+gece ışığı istemiyorum
+gece ışığı kapat
+mavi ışık filtresinden çık
+mavi ışık filtresinden çıkar
+göz koruma modunu kapat
+göz koruma modunu durdur
+göz koruma modunu devre dışı bırak
+göz koruma modunu iptal et
+göz koruma modu kapansın
+göz koruma modu kapalı olsun
+göz koruma modu olmasın
+gece ışığı kapatma
+mavi ışık filtresinden çıkma
+mavi ışık filtresinden çıkarma
+göz koruma modunu kapatma
+gece ışığı açık mı
+gece ışığı kapalı mı
+gece ışığı açık mı kapalı mı
+gece ışığı aktif mi
+gece ışığı çalışıyor mu
+gece ışığı durumu ne
+göz koruma modu açık mı
+göz koruma modu kapalı mı
+göz koruma modu açık mı kapalı mı
+göz koruma modu aktif mi
+göz koruma modu çalışıyor mu
+göz koruma modu durumu ne
+göz koruma açık mı
+göz koruma kapalı mı
+gece ışığı durumu nema
+gece ışığı durumu neme
+göz koruma modu durumu nema
+göz koruma modu durumu neme
+ekstra karartmaya geç
+ekstra karartmaya al
+ekstra karartma açılsın
+ekstra karartma açık olsun
+ekstra karartmaya dön
+ekstra karartma gelsin
+ekstra karartma istiyorum
+ekstra karartma aç
+fazladan karartmaya geç
+fazladan karartmaya al
+fazladan karartma açılsın
+fazladan karartma açık olsun
+fazladan karartmaya dön
+fazladan karartma gelsin
+ekstra karartmaya geçme
+ekstra karartmaya alma
+ekstra karartmaya dönme
+ekstra karartma açma
+ekstra karartma kapansın
+ekstra karartma kapalı olsun
+ekstra karartma olmasın
+ekstra karartma istemiyorum
+ekstra karartma kapat
+fazladan karartma kapansın
+fazladan karartma kapalı olsun
+fazladan karartma olmasın
+fazladan karartma istemiyorum
+fazladan karartma kapat
+ekstra karartma özelliğini kapat
+ekstra karartma özelliğini durdur
+ekstra karartma özelliğini devre dışı bırak
+ekstra karartma özelliğini iptal et
+ekstra karartma kapatma
+fazladan karartma kapatma
+ekstra karartma özelliğini kapatma
+ekstra karartma özelliğini durdurma
+ekstra karartma açık mı
+ekstra karartma kapalı mı
+ekstra karartma açık mı kapalı mı
+ekstra karartma aktif mi
+ekstra karartma çalışıyor mu
+ekstra karartma durumu ne
+fazladan karartma açık mı
+fazladan karartma kapalı mı
+fazladan karartma açık mı kapalı mı
+fazladan karartma aktif mi
+fazladan karartma çalışıyor mu
+fazladan karartma durumu ne
+ekstra karartma özelliği açık mı
+ekstra karartma özelliği kapalı mı
+ekstra karartma durumu nema
+ekstra karartma durumu neme
+fazladan karartma durumu nema
+fazladan karartma durumu neme
+renkleri ters çevirmeyi aç
+renkleri ters çevirmeyi başlat
+renkleri ters çevirmeyi çalıştır
+renkleri ters çevirmeyi devreye sok
+renkleri ters çevirmeyi devreye al
+renkleri ters çevirmeye geç
+renkleri ters çevirmeye al
+renkleri ters çevirme açılsın
+renkleri ters çevirme açık olsun
+renkleri ters çevirmeye dön
+renkleri ters çevirme gelsin
+renkleri ters çevirme istiyorum
+renkleri ters çevirmeyi açmak istiyorum
+renkleri ters çevirme aç
+renkleri ters çevirmeyi açma
+renkleri ters çevirmeyi başlatma
+renkleri ters çevirmeyi çalıştırma
+renkleri ters çevirmeyi devreye sokma
+renkleri ters çevirmeyi kapat
+renkleri ters çevirmeyi durdur
+renkleri ters çevirmeyi devre dışı bırak
+renkleri ters çevirmeyi iptal et
+renkleri ters çevirmeden çık
+renkleri ters çevirmeden çıkar
+renkleri ters çevirme kapansın
+renkleri ters çevirme kapalı olsun
+renkleri ters çevirme olmasın
+renkleri ters çevirme istemiyorum
+renkleri ters çevirmeyi kapatmak istiyorum
+renkleri ters çevirmeyi kaldır
+renkleri ters çevirme kapat
+ters renkleri kapat
+renkleri ters çevirmeyi kapatma
+renkleri ters çevirmeyi durdurma
+renkleri ters çevirmeyi devre dışı bırakma
+renkleri ters çevirmeyi iptal etme
+renkleri ters çevirme açık mı
+renkleri ters çevirme kapalı mı
+renkleri ters çevirme açık mı kapalı mı
+renkleri ters çevirme aktif mi
+renkleri ters çevirme çalışıyor mu
+renkleri ters çevirme durumu ne
+ters renkler açık mı
+ters renkler kapalı mı
+ters renkler açık mı kapalı mı
+ters renkler aktif mi
+ters renkler çalışıyor mu
+ters renkler durumu ne
+negatif renkler açık mı
+negatif renkler kapalı mı
+renkleri ters çevirme durumu nema
+renkleri ters çevirme durumu neme
+ters renkler durumu nema
+ters renkler durumu neme
+siyah beyaz ekranı aç
+siyah beyaz ekranı başlat
+siyah beyaz ekranı çalıştır
+siyah beyaz ekranı devreye sok
+siyah beyaz ekranı devreye al
+siyah beyaz ekrana geç
+siyah beyaz ekrana al
+siyah beyaz ekran açılsın
+siyah beyaz ekran açık olsun
+siyah beyaz ekrana dön
+siyah beyaz ekran gelsin
+siyah beyaz ekran istiyorum
+siyah beyaz ekranı açmak istiyorum
+siyah beyaz ekran aç
+siyah beyaz ekranı açma
+siyah beyaz ekranı başlatma
+siyah beyaz ekranı çalıştırma
+siyah beyaz ekranı devreye sokma
+siyah beyaz ekranı kapat
+siyah beyaz ekranı durdur
+siyah beyaz ekranı devre dışı bırak
+siyah beyaz ekranı iptal et
+siyah beyaz ekrandan çık
+siyah beyaz ekrandan çıkar
+siyah beyaz ekran kapansın
+siyah beyaz ekran kapalı olsun
+siyah beyaz ekran olmasın
+siyah beyaz ekran istemiyorum
+siyah beyaz ekranı kapatmak istiyorum
+siyah beyaz ekranı kaldır
+siyah beyaz ekran kapat
+siyah beyaz modu kapat
+siyah beyaz ekranı kapatma
+siyah beyaz ekranı durdurma
+siyah beyaz ekranı devre dışı bırakma
+siyah beyaz ekranı iptal etme
+siyah beyaz ekran açık mı
+siyah beyaz ekran kapalı mı
+siyah beyaz ekran açık mı kapalı mı
+siyah beyaz ekran aktif mi
+siyah beyaz ekran çalışıyor mu
+siyah beyaz ekran durumu ne
+gri ekran açık mı
+gri ekran kapalı mı
+gri ekran açık mı kapalı mı
+gri ekran aktif mi
+gri ekran çalışıyor mu
+gri ekran durumu ne
+gri tonlama açık mı
+gri tonlama kapalı mı
+siyah beyaz ekran durumu nema
+siyah beyaz ekran durumu neme
+gri ekran durumu nema
+gri ekran durumu neme
+dokunma seslerini aç
+dokunma seslerini başlat
+dokunma seslerini çalıştır
+dokunma seslerini devreye sok
+dokunma seslerini devreye al
+dokunma seslerine geç
+dokunma seslerine al
+dokunma sesleri açılsın
+dokunma sesleri açık olsun
+dokunma seslerine dön
+dokunma sesleri gelsin
+dokunma sesleri istiyorum
+dokunma seslerini açmak istiyorum
+dokunma sesleri aç
+dokunma seslerini açma
+dokunma seslerini başlatma
+dokunma seslerini çalıştırma
+dokunma seslerini devreye sokma
+dokunma seslerini kapat
+dokunma seslerini durdur
+dokunma seslerini devre dışı bırak
+dokunma seslerini iptal et
+dokunma sesleri kapansın
+dokunma sesleri kapalı olsun
+dokunma sesleri olmasın
+dokunma sesleri istemiyorum
+dokunma seslerini kapatmak istiyorum
+dokunma seslerini kaldır
+dokunma sesleri kapat
+dokunma sesini kapat
+dokunma sesini durdur
+dokunma sesini devre dışı bırak
+dokunma seslerini kapatma
+dokunma seslerini durdurma
+dokunma seslerini devre dışı bırakma
+dokunma seslerini iptal etme
+dokunma sesleri açık mı
+dokunma sesleri kapalı mı
+dokunma sesleri açık mı kapalı mı
+dokunma sesleri aktif mi
+dokunma sesleri çalışıyor mu
+dokunma sesleri durumu ne
+dokunma sesi açık mı
+dokunma sesi kapalı mı
+dokunma sesi açık mı kapalı mı
+dokunma sesi aktif mi
+dokunma sesi çalışıyor mu
+dokunma sesi durumu ne
+tıklama sesleri açık mı
+tıklama sesleri kapalı mı
+dokunma sesleri durumu nema
+dokunma sesleri durumu neme
+dokunma sesi durumu nema
+dokunma sesi durumu neme
+dokunma titremesi açılsın
+dokunma titremesi açık olsun
+dokunma titremesi gelsin
+dokunma titremesi istiyorum
+dokunma titremesi aç
+dokunma titremesi açma
+dokunma titremesi kapansın
+dokunma titremesi kapalı olsun
+dokunma titremesi olmasın
+dokunma titremesi istemiyorum
+dokunma titremesi kapat
+dokunma titremesi kapatma
+dokunma titremesi açık mı
+dokunma titremesi kapalı mı
+dokunma titremesi açık mı kapalı mı
+dokunma titremesi aktif mi
+dokunma titremesi çalışıyor mu
+dokunma titremesi durumu ne
+dokunma titremesi durumu nema
+dokunma titremesi durumu neme
+kilit sesini aç
+kilit sesini başlat
+kilit sesini çalıştır
+kilit sesini devreye sok
+kilit sesini devreye al
+kilit sesine geç
+kilit sesine al
+kilit sesi açılsın
+kilit sesi açık olsun
+kilit sesine dön
+kilit sesi gelsin
+kilit sesi istiyorum
+kilit sesini açmak istiyorum
+kilit sesi aç
+kilit sesini açma
+kilit sesini başlatma
+kilit sesini çalıştırma
+kilit sesini devreye sokma
+kilit sesini kapat
+kilit sesini durdur
+kilit sesini devre dışı bırak
+kilit sesini iptal et
+kilit sesinden çık
+kilit sesinden çıkar
+kilit sesi kapansın
+kilit sesi kapalı olsun
+kilit sesi olmasın
+kilit sesi istemiyorum
+kilit sesini kapatmak istiyorum
+kilit sesini kaldır
+kilit sesi kapat
+ekran kilidi sesini kapat
+kilit sesini kapatma
+kilit sesini durdurma
+kilit sesini devre dışı bırakma
+kilit sesini iptal etme
+kilit sesi açık mı
+kilit sesi kapalı mı
+kilit sesi açık mı kapalı mı
+kilit sesi aktif mi
+kilit sesi çalışıyor mu
+kilit sesi durumu ne
+ekran kilidi sesi açık mı
+ekran kilidi sesi kapalı mı
+ekran kilidi sesi açık mı kapalı mı
+ekran kilidi sesi aktif mi
+ekran kilidi sesi çalışıyor mu
+ekran kilidi sesi durumu ne
+kilit sesi durumu nema
+kilit sesi durumu neme
+ekran kilidi sesi durumu nema
+ekran kilidi sesi durumu neme
+şarj sesini aç
+şarj sesini başlat
+şarj sesini çalıştır
+şarj sesini devreye sok
+şarj sesini devreye al
+şarj sesine geç
+şarj sesine al
+şarj sesi açılsın
+şarj sesi açık olsun
+şarj sesine dön
+şarj sesi gelsin
+şarj sesi istiyorum
+şarj sesini açmak istiyorum
+şarj sesi aç
+şarj sesini açma
+şarj sesini başlatma
+şarj sesini çalıştırma
+şarj sesini devreye sokma
+şarj sesini kapat
+şarj sesini durdur
+şarj sesini devre dışı bırak
+şarj sesini iptal et
+şarj sesinden çık
+şarj sesinden çıkar
+şarj sesi kapansın
+şarj sesi kapalı olsun
+şarj sesi olmasın
+şarj sesi istemiyorum
+şarj sesini kapatmak istiyorum
+şarj sesini kaldır
+şarj sesi kapat
+şarj olma sesini kapat
+şarj sesini kapatma
+şarj sesini durdurma
+şarj sesini devre dışı bırakma
+şarj sesini iptal etme
+şarj sesi açık mı
+şarj sesi kapalı mı
+şarj sesi açık mı kapalı mı
+şarj sesi aktif mi
+şarj sesi çalışıyor mu
+şarj sesi durumu ne
+şarj olma sesi açık mı
+şarj olma sesi kapalı mı
+şarj olma sesi açık mı kapalı mı
+şarj olma sesi aktif mi
+şarj olma sesi çalışıyor mu
+şarj olma sesi durumu ne
+şarj sesi durumu nema
+şarj sesi durumu neme
+şarj olma sesi durumu nema
+şarj olma sesi durumu neme
+şarj titremesi açılsın
+şarj titremesi açık olsun
+şarj titremesi gelsin
+şarj titremesi istiyorum
+şarj titremesi aç
+şarj titremesi açma
+şarj titremesi kapansın
+şarj titremesi kapalı olsun
+şarj titremesi olmasın
+şarj titremesi istemiyorum
+şarj titremesi kapat
+şarj titremesi kapatma
+şarj titremesi açık mı
+şarj titremesi kapalı mı
+şarj titremesi açık mı kapalı mı
+şarj titremesi aktif mi
+şarj titremesi çalışıyor mu
+şarj titremesi durumu ne
+şarj titremesi durumu nema
+şarj titremesi durumu neme
+tuş takımı sesini aç
+tuş takımı sesini başlat
+tuş takımı sesini çalıştır
+tuş takımı sesini devreye sok
+tuş takımı sesini devreye al
+tuş takımı sesine geç
+tuş takımı sesine al
+tuş takımı sesi açılsın
+tuş takımı sesi açık olsun
+tuş takımı sesine dön
+tuş takımı sesi gelsin
+tuş takımı sesi istiyorum
+tuş takımı sesini açmak istiyorum
+tuş takımı sesi aç
+tuş takımı sesini açma
+tuş takımı sesini başlatma
+tuş takımı sesini çalıştırma
+tuş takımı sesini devreye sokma
+tuş takımı sesini kapat
+tuş takımı sesini durdur
+tuş takımı sesini devre dışı bırak
+tuş takımı sesini iptal et
+tuş takımı sesinden çık
+tuş takımı sesinden çıkar
+tuş takımı sesi kapansın
+tuş takımı sesi kapalı olsun
+tuş takımı sesi olmasın
+tuş takımı sesi istemiyorum
+tuş takımı sesini kapatmak istiyorum
+tuş takımı sesini kaldır
+tuş takımı sesi kapat
+numara çevirme sesini kapat
+tuş takımı sesini kapatma
+tuş takımı sesini durdurma
+tuş takımı sesini devre dışı bırakma
+tuş takımı sesini iptal etme
+tuş takımı sesi açık mı
+tuş takımı sesi kapalı mı
+tuş takımı sesi açık mı kapalı mı
+tuş takımı sesi aktif mi
+tuş takımı sesi çalışıyor mu
+tuş takımı sesi durumu ne
+numara çevirme sesi açık mı
+numara çevirme sesi kapalı mı
+numara çevirme sesi açık mı kapalı mı
+numara çevirme sesi aktif mi
+numara çevirme sesi çalışıyor mu
+numara çevirme sesi durumu ne
+tuş sesleri açık mı
+tuş sesleri kapalı mı
+tuş takımı sesi durumu nema
+tuş takımı sesi durumu neme
+numara çevirme sesi durumu nema
+numara çevirme sesi durumu neme
+dokunuşları göstermeyi aç
+dokunuşları göstermeyi başlat
+dokunuşları göstermeyi çalıştır
+dokunuşları göstermeyi devreye sok
+dokunuşları göstermeyi devreye al
+dokunuşları göstermeye geç
+dokunuşları göstermeye al
+dokunuşları gösterme açılsın
+dokunuşları gösterme açık olsun
+dokunuşları göstermeye dön
+dokunuşları gösterme gelsin
+dokunuşları gösterme istiyorum
+dokunuşları göstermeyi açmak istiyorum
+dokunuşları gösterme aç
+dokunuşları göstermeyi açma
+dokunuşları göstermeyi başlatma
+dokunuşları göstermeyi çalıştırma
+dokunuşları göstermeyi devreye sokma
+dokunuşları göstermeyi kapat
+dokunuşları göstermeyi durdur
+dokunuşları göstermeyi devre dışı bırak
+dokunuşları göstermeyi iptal et
+dokunuşları göstermeden çık
+dokunuşları göstermeden çıkar
+dokunuşları gösterme kapansın
+dokunuşları gösterme kapalı olsun
+dokunuşları gösterme olmasın
+dokunuşları gösterme istemiyorum
+dokunuşları göstermeyi kapatmak istiyorum
+dokunuşları göstermeyi kaldır
+dokunuşları gösterme kapat
+dokunma noktalarını kapat
+dokunuşları göstermeyi kapatma
+dokunuşları göstermeyi durdurma
+dokunuşları göstermeyi devre dışı bırakma
+dokunuşları göstermeyi iptal etme
+dokunuşları gösterme açık mı
+dokunuşları gösterme kapalı mı
+dokunuşları gösterme açık mı kapalı mı
+dokunuşları gösterme aktif mi
+dokunuşları gösterme çalışıyor mu
+dokunuşları gösterme durumu ne
+dokunma noktaları açık mı
+dokunma noktaları kapalı mı
+dokunma noktaları açık mı kapalı mı
+dokunma noktaları aktif mi
+dokunma noktaları çalışıyor mu
+dokunma noktaları durumu ne
+dokunuşları gösterme durumu nema
+dokunuşları gösterme durumu neme
+dokunma noktaları durumu nema
+dokunma noktaları durumu neme
+şarj olurken ekran açık kalsın
+şarj olurken ekran kapansın
+veri tasarrufunu aç
+veri tasarrufunu başlat
+veri tasarrufunu çalıştır
+veri tasarrufunu devreye sok
+veri tasarrufunu devreye al
+veri tasarrufu açılsın
+veri tasarrufu açık olsun
+veri tasarrufu gelsin
+veri tasarrufu istiyorum
+veri tasarrufunu açmak istiyorum
+veri tasarrufu aç
+internet tasarrufunu aç
+internet tasarrufunu başlat
+internet tasarrufunu çalıştır
+veri tasarrufunu açma
+veri tasarrufunu başlatma
+veri tasarrufunu çalıştırma
+veri tasarrufunu devreye sokma
+veri tasarrufunu kapat
+veri tasarrufunu durdur
+veri tasarrufunu devre dışı bırak
+veri tasarrufunu iptal et
+veri tasarrufu kapansın
+veri tasarrufu kapalı olsun
+veri tasarrufu olmasın
+veri tasarrufu istemiyorum
+veri tasarrufunu kapatmak istiyorum
+veri tasarrufunu kaldır
+veri tasarrufu kapat
+internet tasarrufunu kapat
+internet tasarrufunu durdur
+internet tasarrufunu devre dışı bırak
+veri tasarrufunu kapatma
+veri tasarrufunu durdurma
+veri tasarrufunu devre dışı bırakma
+veri tasarrufunu iptal etme
+veri tasarrufu açık mı
+veri tasarrufu kapalı mı
+veri tasarrufu açık mı kapalı mı
+veri tasarrufu aktif mi
+veri tasarrufu çalışıyor mu
+veri tasarrufu durumu ne
+internet tasarrufu açık mı
+internet tasarrufu kapalı mı
+internet tasarrufu açık mı kapalı mı
+internet tasarrufu aktif mi
+internet tasarrufu çalışıyor mu
+internet tasarrufu durumu ne
+veri tasarrufu modu açık mı
+veri tasarrufu modu kapalı mı
+veri tasarrufu durumu nema
+veri tasarrufu durumu neme
+internet tasarrufu durumu nema
+internet tasarrufu durumu neme
+kalın yazıyı aç
+kalın yazıyı başlat
+kalın yazıyı çalıştır
+kalın yazıyı devreye sok
+kalın yazıyı devreye al
+kalın yazıya geç
+kalın yazıya al
+kalın yazı açılsın
+kalın yazı açık olsun
+kalın yazıya dön
+kalın yazı gelsin
+kalın yazı istiyorum
+kalın yazıyı açmak istiyorum
+kalın yazı aç
+kalın yazıyı açma
+kalın yazıyı başlatma
+kalın yazıyı çalıştırma
+kalın yazıyı devreye sokma
+kalın yazıyı kapat
+kalın yazıyı durdur
+kalın yazıyı devre dışı bırak
+kalın yazıyı iptal et
+kalın yazıdan çık
+kalın yazıdan çıkar
+kalın yazı kapansın
+kalın yazı kapalı olsun
+kalın yazı olmasın
+kalın yazı istemiyorum
+kalın yazıyı kapatmak istiyorum
+kalın yazıyı kaldır
+kalın yazı kapat
+kalın yazı tipini kapat
+kalın yazıyı kapatma
+kalın yazıyı durdurma
+kalın yazıyı devre dışı bırakma
+kalın yazıyı iptal etme
+kalın yazı açık mı
+kalın yazı kapalı mı
+kalın yazı açık mı kapalı mı
+kalın yazı aktif mi
+kalın yazı çalışıyor mu
+kalın yazı durumu ne
+kalın yazı tipi açık mı
+kalın yazı tipi kapalı mı
+kalın yazı tipi açık mı kapalı mı
+kalın yazı tipi aktif mi
+kalın yazı tipi çalışıyor mu
+kalın yazı tipi durumu ne
+kalın harfler açık mı
+kalın harfler kapalı mı
+kalın yazı durumu nema
+kalın yazı durumu neme
+kalın yazı tipi durumu nema
+kalın yazı tipi durumu neme
+belirgin yazıyı aç
+belirgin yazıyı başlat
+belirgin yazıyı çalıştır
+belirgin yazıyı devreye sok
+belirgin yazıyı devreye al
+belirgin yazıya geç
+belirgin yazıya al
+belirgin yazı açılsın
+belirgin yazı açık olsun
+belirgin yazıya dön
+belirgin yazı gelsin
+belirgin yazı istiyorum
+belirgin yazıyı açmak istiyorum
+belirgin yazı aç
+belirgin yazıyı açma
+belirgin yazıyı başlatma
+belirgin yazıyı çalıştırma
+belirgin yazıyı devreye sokma
+belirgin yazıyı kapat
+belirgin yazıyı durdur
+belirgin yazıyı devre dışı bırak
+belirgin yazıyı iptal et
+belirgin yazıdan çık
+belirgin yazıdan çıkar
+belirgin yazı kapansın
+belirgin yazı kapalı olsun
+belirgin yazı olmasın
+belirgin yazı istemiyorum
+belirgin yazıyı kapatmak istiyorum
+belirgin yazıyı kaldır
+belirgin yazı kapat
+belirgin yazıyı kapatma
+belirgin yazıyı durdurma
+belirgin yazıyı devre dışı bırakma
+belirgin yazıyı iptal etme
+belirgin yazı açık mı
+belirgin yazı kapalı mı
+belirgin yazı açık mı kapalı mı
+belirgin yazı aktif mi
+belirgin yazı çalışıyor mu
+belirgin yazı durumu ne
+belirgin yazı durumu nema
+belirgin yazı durumu neme
+geçiş efektleri açılsın
+geçiş efektleri açık olsun
+geçiş efektleri gelsin
+geçiş efektleri istiyorum
+geçiş efektleri aç
+hareketli geçişleri aç
+hareketli geçişleri başlat
+hareketli geçişleri çalıştır
+hareketli geçişleri devreye sok
+hareketli geçişleri devreye al
+hareketli geçişler açılsın
+hareketli geçişler açık olsun
+hareketli geçişler gelsin
+hareketli geçişler istiyorum
+geçiş efektleri açma
+hareketli geçişleri açma
+hareketli geçişleri başlatma
+hareketli geçişleri çalıştırma
+geçiş efektleri kapansın
+geçiş efektleri kapalı olsun
+geçiş efektleri olmasın
+geçiş efektleri istemiyorum
+geçiş efektleri kapat
+hareketli geçişleri kapat
+hareketli geçişleri durdur
+hareketli geçişleri devre dışı bırak
+hareketli geçişleri iptal et
+hareketli geçişler kapansın
+hareketli geçişler kapalı olsun
+hareketli geçişler olmasın
+hareketli geçişler istemiyorum
+hareketli geçişleri kapatmak istiyorum
+geçiş efektleri kapatma
+hareketli geçişleri kapatma
+hareketli geçişleri durdurma
+hareketli geçişleri devre dışı bırakma
+geçiş efektleri açık mı
+geçiş efektleri kapalı mı
+geçiş efektleri açık mı kapalı mı
+geçiş efektleri aktif mi
+geçiş efektleri çalışıyor mu
+geçiş efektleri durumu ne
+hareketli geçişler açık mı
+hareketli geçişler kapalı mı
+hareketli geçişler açık mı kapalı mı
+hareketli geçişler aktif mi
+hareketli geçişler çalışıyor mu
+hareketli geçişler durumu ne
+geçişler açık mı
+geçişler kapalı mı
+geçiş efektleri durumu nema
+geçiş efektleri durumu neme
+hareketli geçişler durumu nema
+hareketli geçişler durumu neme
+tek kanal sesi aç
+tek kanal sesi başlat
+tek kanal sesi çalıştır
+tek kanal sesi devreye sok
+tek kanal sesi devreye al
+tek kanal sese geç
+tek kanal sese al
+tek kanal ses açılsın
+tek kanal ses açık olsun
+tek kanal sese dön
+tek kanal ses gelsin
+tek kanal ses istiyorum
+tek kanal sesi açmak istiyorum
+tek kanal ses aç
+tek kanal sesi açma
+tek kanal sesi başlatma
+tek kanal sesi çalıştırma
+tek kanal sesi devreye sokma
+tek kanal sesi kapat
+tek kanal sesi durdur
+tek kanal sesi devre dışı bırak
+tek kanal sesi iptal et
+tek kanal ses kapansın
+tek kanal ses kapalı olsun
+tek kanal ses olmasın
+tek kanal ses istemiyorum
+tek kanal sesi kapatmak istiyorum
+tek kanal sesi kaldır
+tek kanal ses kapat
+mono sesi kapat
+mono sesi durdur
+mono sesi devre dışı bırak
+tek kanal sesi kapatma
+tek kanal sesi durdurma
+tek kanal sesi devre dışı bırakma
+tek kanal sesi iptal etme
+tek kanal ses açık mı
+tek kanal ses kapalı mı
+tek kanal ses açık mı kapalı mı
+tek kanal ses aktif mi
+tek kanal ses çalışıyor mu
+tek kanal ses durumu ne
+mono ses açık mı
+mono ses kapalı mı
+mono ses açık mı kapalı mı
+mono ses aktif mi
+mono ses çalışıyor mu
+mono ses durumu ne
+mono ses özelliği açık mı
+mono ses özelliği kapalı mı
+tek kanal ses durumu nema
+tek kanal ses durumu neme
+mono ses durumu nema
+mono ses durumu neme
+açılır bildirimleri aç
+açılır bildirimleri başlat
+açılır bildirimleri çalıştır
+açılır bildirimleri devreye sok
+açılır bildirimleri devreye al
+açılır bildirimler açılsın
+açılır bildirimler açık olsun
+açılır bildirimler gelsin
+açılır bildirimler istiyorum
+açılır bildirimleri açmak istiyorum
+açılır bildirimler aç
+ekranın üstünde çıkan bildirimleri aç
+ekranın üstünde çıkan bildirimleri başlat
+ekranın üstünde çıkan bildirimleri çalıştır
+açılır bildirimleri açma
+açılır bildirimleri başlatma
+açılır bildirimleri çalıştırma
+açılır bildirimleri devreye sokma
+açılır bildirimleri kapat
+açılır bildirimleri durdur
+açılır bildirimleri devre dışı bırak
+açılır bildirimleri iptal et
+açılır bildirimler kapansın
+açılır bildirimler kapalı olsun
+açılır bildirimler olmasın
+açılır bildirimler istemiyorum
+açılır bildirimleri kapatmak istiyorum
+açılır bildirimleri kaldır
+açılır bildirimler kapat
+ekranın üstünde çıkan bildirimleri kapat
+ekranın üstünde çıkan bildirimleri durdur
+ekranın üstünde çıkan bildirimleri devre dışı bırak
+açılır bildirimleri kapatma
+açılır bildirimleri durdurma
+açılır bildirimleri devre dışı bırakma
+açılır bildirimleri iptal etme
+açılır bildirimler açık mı
+açılır bildirimler kapalı mı
+açılır bildirimler açık mı kapalı mı
+açılır bildirimler aktif mi
+açılır bildirimler çalışıyor mu
+açılır bildirimler durumu ne
+ekranın üstünde çıkan bildirimler açık mı
+ekranın üstünde çıkan bildirimler kapalı mı
+ekranın üstünde çıkan bildirimler açık mı kapalı mı
+ekranın üstünde çıkan bildirimler aktif mi
+ekranın üstünde çıkan bildirimler çalışıyor mu
+ekranın üstünde çıkan bildirimler durumu ne
+üstten düşen bildirimler açık mı
+üstten düşen bildirimler kapalı mı
+açılır bildirimler durumu nema
+açılır bildirimler durumu neme
+ekranın üstünde çıkan bildirimler durumu nema
+ekranın üstünde çıkan bildirimler durumu neme
+balon bildirimleri aç
+balon bildirimleri başlat
+balon bildirimleri çalıştır
+balon bildirimleri devreye sok
+balon bildirimleri devreye al
+balon bildirimler açılsın
+balon bildirimler açık olsun
+balon bildirimler gelsin
+balon bildirimler istiyorum
+balon bildirimleri açmak istiyorum
+balon bildirimler aç
+balon bildirimleri açma
+balon bildirimleri başlatma
+balon bildirimleri çalıştırma
+balon bildirimleri devreye sokma
+balon bildirimleri kapat
+balon bildirimleri durdur
+balon bildirimleri devre dışı bırak
+balon bildirimleri iptal et
+balon bildirimler kapansın
+balon bildirimler kapalı olsun
+balon bildirimler olmasın
+balon bildirimler istemiyorum
+balon bildirimleri kapatmak istiyorum
+balon bildirimleri kaldır
+balon bildirimler kapat
+balon bildirimleri kapatma
+balon bildirimleri durdurma
+balon bildirimleri devre dışı bırakma
+balon bildirimleri iptal etme
+balon bildirimler açık mı
+balon bildirimler kapalı mı
+balon bildirimler açık mı kapalı mı
+balon bildirimler aktif mi
+balon bildirimler çalışıyor mu
+balon bildirimler durumu ne
+balon bildirimler durumu nema
+balon bildirimler durumu neme
+bildirim noktalarını aç
+bildirim noktalarını başlat
+bildirim noktalarını çalıştır
+bildirim noktalarını devreye sok
+bildirim noktalarını devreye al
+bildirim noktalarına geç
+bildirim noktalarına al
+bildirim noktaları açılsın
+bildirim noktaları açık olsun
+bildirim noktalarına dön
+bildirim noktaları gelsin
+bildirim noktaları istiyorum
+bildirim noktalarını açmak istiyorum
+bildirim noktaları aç
+bildirim noktalarını açma
+bildirim noktalarını başlatma
+bildirim noktalarını çalıştırma
+bildirim noktalarını devreye sokma
+bildirim noktalarını kapat
+bildirim noktalarını durdur
+bildirim noktalarını devre dışı bırak
+bildirim noktalarını iptal et
+bildirim noktalarından çık
+bildirim noktalarından çıkar
+bildirim noktaları kapansın
+bildirim noktaları kapalı olsun
+bildirim noktaları olmasın
+bildirim noktaları istemiyorum
+bildirim noktalarını kapatmak istiyorum
+bildirim noktalarını kaldır
+bildirim noktaları kapat
+uygulama noktalarını kapat
+bildirim noktalarını kapatma
+bildirim noktalarını durdurma
+bildirim noktalarını devre dışı bırakma
+bildirim noktalarını iptal etme
+bildirim noktaları açık mı
+bildirim noktaları kapalı mı
+bildirim noktaları açık mı kapalı mı
+bildirim noktaları aktif mi
+bildirim noktaları çalışıyor mu
+bildirim noktaları durumu ne
+uygulama noktaları açık mı
+uygulama noktaları kapalı mı
+uygulama noktaları açık mı kapalı mı
+uygulama noktaları aktif mi
+uygulama noktaları çalışıyor mu
+uygulama noktaları durumu ne
+bildirim noktaları durumu nema
+bildirim noktaları durumu neme
+uygulama noktaları durumu nema
+uygulama noktaları durumu neme
+tek el modunu aç
+tek el modunu başlat
+tek el modunu çalıştır
+tek el modunu devreye sok
+tek el modunu devreye al
+tek el moduna geç
+tek el moduna al
+tek el modu açılsın
+tek el modu açık olsun
+tek el moduna dön
+tek el modu gelsin
+tek el modu istiyorum
+tek el modunu açmak istiyorum
+tek el modu aç
+tek el modunu açma
+tek el modunu başlatma
+tek el modunu çalıştırma
+tek el modunu devreye sokma
+tek el modunu kapat
+tek el modunu durdur
+tek el modunu devre dışı bırak
+tek el modunu iptal et
+tek el modu kapansın
+tek el modu kapalı olsun
+tek el modu olmasın
+tek el modu istemiyorum
+tek el modunu kapatmak istiyorum
+tek el modunu kaldır
+tek el modu kapat
+tek elle kullanımı kapat
+tek elle kullanımı durdur
+tek elle kullanımı devre dışı bırak
+tek el modunu kapatma
+tek el modunu durdurma
+tek el modunu devre dışı bırakma
+tek el modunu iptal etme
+tek el modu açık mı
+tek el modu kapalı mı
+tek el modu açık mı kapalı mı
+tek el modu aktif mi
+tek el modu çalışıyor mu
+tek el modu durumu ne
+tek elle kullanım açık mı
+tek elle kullanım kapalı mı
+tek elle kullanım açık mı kapalı mı
+tek elle kullanım aktif mi
+tek elle kullanım çalışıyor mu
+tek elle kullanım durumu ne
+tek elle kullanım modu açık mı
+tek elle kullanım modu kapalı mı
+tek el modu durumu nema
+tek el modu durumu neme
+tek elle kullanım durumu nema
+tek elle kullanım durumu neme
+her zaman açık ekranı aç
+her zaman açık ekranı başlat
+her zaman açık ekranı çalıştır
+her zaman açık ekranı devreye sok
+her zaman açık ekranı devreye al
+her zaman açık ekrana geç
+her zaman açık ekrana al
+her zaman açık ekran açılsın
+her zaman açık ekran açık olsun
+her zaman açık ekrana dön
+her zaman açık ekran gelsin
+her zaman açık ekran istiyorum
+her zaman açık ekranı açmak istiyorum
+her zaman açık ekran aç
+her zaman açık ekranı açma
+her zaman açık ekranı başlatma
+her zaman açık ekranı çalıştırma
+her zaman açık ekranı devreye sokma
+her zaman açık ekranı kapat
+her zaman açık ekranı durdur
+her zaman açık ekranı devre dışı bırak
+her zaman açık ekranı iptal et
+her zaman açık ekrandan çık
+her zaman açık ekrandan çıkar
+her zaman açık ekran kapansın
+her zaman açık ekran kapalı olsun
+her zaman açık ekran olmasın
+her zaman açık ekran istemiyorum
+her zaman açık ekranı kapatmak istiyorum
+her zaman açık ekranı kaldır
+her zaman açık ekran kapat
+sürekli açık ekranı kapat
+her zaman açık ekranı kapatma
+her zaman açık ekranı durdurma
+her zaman açık ekranı devre dışı bırakma
+her zaman açık ekranı iptal etme
+her zaman açık ekran açık mı
+her zaman açık ekran kapalı mı
+her zaman açık ekran açık mı kapalı mı
+her zaman açık ekran aktif mi
+her zaman açık ekran çalışıyor mu
+her zaman açık ekran durumu ne
+sürekli açık ekran açık mı
+sürekli açık ekran kapalı mı
+sürekli açık ekran açık mı kapalı mı
+sürekli açık ekran aktif mi
+sürekli açık ekran çalışıyor mu
+sürekli açık ekran durumu ne
+kilit ekranında saatin hep görünmesi açık mı
+kilit ekranında saatin hep görünmesi kapalı mı
+her zaman açık ekran durumu nema
+her zaman açık ekran durumu neme
+sürekli açık ekran durumu nema
+sürekli açık ekran durumu neme
+çift dokunarak uyandırma açılsın
+çift dokunarak uyandırma açık olsun
+çift dokunarak uyandırma gelsin
+çift dokunarak uyandırma istiyorum
+çift dokunarak uyandırma aç
+çift dokunma özelliğini aç
+çift dokunma özelliğini başlat
+çift dokunma özelliğini çalıştır
+çift dokunma özelliğini devreye sok
+çift dokunma özelliğini devreye al
+çift dokunma özelliğine geç
+çift dokunma özelliğine al
+çift dokunma özelliği açılsın
+çift dokunma özelliği açık olsun
+çift dokunarak uyandırma açma
+çift dokunma özelliğini açma
+çift dokunma özelliğini başlatma
+çift dokunma özelliğini çalıştırma
+çift dokunarak uyandırma kapansın
+çift dokunarak uyandırma kapalı olsun
+çift dokunarak uyandırma olmasın
+çift dokunarak uyandırma istemiyorum
+çift dokunarak uyandırma kapat
+çift dokunma özelliğini kapat
+çift dokunma özelliğini durdur
+çift dokunma özelliğini devre dışı bırak
+çift dokunma özelliğini iptal et
+çift dokunma özelliğinden çık
+çift dokunma özelliğinden çıkar
+çift dokunma özelliği kapansın
+çift dokunma özelliği kapalı olsun
+çift dokunma özelliği olmasın
+çift dokunarak uyandırma kapatma
+çift dokunma özelliğini kapatma
+çift dokunma özelliğini durdurma
+çift dokunma özelliğini devre dışı bırakma
+çift dokunarak uyandırma açık mı
+çift dokunarak uyandırma kapalı mı
+çift dokunarak uyandırma açık mı kapalı mı
+çift dokunarak uyandırma aktif mi
+çift dokunarak uyandırma çalışıyor mu
+çift dokunarak uyandırma durumu ne
+çift dokunma özelliği açık mı
+çift dokunma özelliği kapalı mı
+çift dokunma özelliği açık mı kapalı mı
+çift dokunma özelliği aktif mi
+çift dokunma özelliği çalışıyor mu
+çift dokunma özelliği durumu ne
+çift dokunarak uyandırma durumu nema
+çift dokunarak uyandırma durumu neme
+çift dokunma özelliği durumu nema
+çift dokunma özelliği durumu neme
+arama titremesi açılsın
+arama titremesi açık olsun
+arama titremesi gelsin
+arama titremesi istiyorum
+arama titremesi aç
+zil titremesi açılsın
+zil titremesi açık olsun
+zil titremesi gelsin
+zil titremesi istiyorum
+zil titremesi aç
+arama titremesi açma
+zil titremesi açma
+arama titremesi kapansın
+arama titremesi kapalı olsun
+arama titremesi olmasın
+arama titremesi istemiyorum
+arama titremesi kapat
+zil titremesi kapansın
+zil titremesi kapalı olsun
+zil titremesi olmasın
+zil titremesi istemiyorum
+zil titremesi kapat
+arama titremesi kapatma
+zil titremesi kapatma
+arama titremesi açık mı
+arama titremesi kapalı mı
+arama titremesi açık mı kapalı mı
+arama titremesi aktif mi
+arama titremesi çalışıyor mu
+arama titremesi durumu ne
+zil titremesi açık mı
+zil titremesi kapalı mı
+zil titremesi açık mı kapalı mı
+zil titremesi aktif mi
+zil titremesi çalışıyor mu
+zil titremesi durumu ne
+arama titremesi durumu nema
+arama titremesi durumu neme
+zil titremesi durumu nema
+zil titremesi durumu neme
+arka planda ağ tarama açılsın
+arka planda ağ tarama açık olsun
+arka planda ağ tarama gelsin
+arka planda ağ tarama istiyorum
+arka planda ağ tarama aç
+ağ taraması açılsın
+ağ taraması açık olsun
+ağ taraması gelsin
+ağ taraması istiyorum
+ağ taraması aç
+sürekli ağ aramayı aç
+sürekli ağ aramayı başlat
+sürekli ağ aramayı çalıştır
+sürekli ağ aramayı devreye sok
+arka planda ağ tarama açma
+ağ taraması açma
+sürekli ağ aramayı açma
+sürekli ağ aramayı başlatma
+arka planda ağ tarama kapansın
+arka planda ağ tarama kapalı olsun
+arka planda ağ tarama olmasın
+arka planda ağ tarama istemiyorum
+arka planda ağ tarama kapat
+ağ taraması kapansın
+ağ taraması kapalı olsun
+ağ taraması olmasın
+ağ taraması istemiyorum
+ağ taraması kapat
+sürekli ağ aramayı kapat
+sürekli ağ aramayı durdur
+sürekli ağ aramayı devre dışı bırak
+sürekli ağ aramayı iptal et
+arka planda ağ tarama kapatma
+ağ taraması kapatma
+sürekli ağ aramayı kapatma
+sürekli ağ aramayı durdurma
+arka planda ağ tarama açık mı
+arka planda ağ tarama kapalı mı
+arka planda ağ tarama açık mı kapalı mı
+arka planda ağ tarama aktif mi
+arka planda ağ tarama çalışıyor mu
+arka planda ağ tarama durumu ne
+ağ taraması açık mı
+ağ taraması kapalı mı
+ağ taraması açık mı kapalı mı
+ağ taraması aktif mi
+ağ taraması çalışıyor mu
+ağ taraması durumu ne
+sürekli ağ arama açık mı
+sürekli ağ arama kapalı mı
+arka planda ağ tarama durumu nema
+arka planda ağ tarama durumu neme
+ağ taraması durumu nema
+ağ taraması durumu neme
+akıllı pil özelliğini aç
+akıllı pil özelliğini başlat
+akıllı pil özelliğini çalıştır
+akıllı pil özelliğini devreye sok
+akıllı pil özelliğini devreye al
+akıllı pil özelliğine geç
+akıllı pil özelliğine al
+akıllı pil özelliği açılsın
+akıllı pil özelliği açık olsun
+akıllı pil özelliğine dön
+akıllı pil özelliği gelsin
+akıllı pil özelliği istiyorum
+akıllı pil özelliğini açmak istiyorum
+akıllı pil özelliği aç
+akıllı pil özelliğini açma
+akıllı pil özelliğini başlatma
+akıllı pil özelliğini çalıştırma
+akıllı pil özelliğini devreye sokma
+akıllı pil özelliğini kapat
+akıllı pil özelliğini durdur
+akıllı pil özelliğini devre dışı bırak
+akıllı pil özelliğini iptal et
+akıllı pil özelliğinden çık
+akıllı pil özelliğinden çıkar
+akıllı pil özelliği kapansın
+akıllı pil özelliği kapalı olsun
+akıllı pil özelliği olmasın
+akıllı pil özelliği istemiyorum
+akıllı pil özelliğini kapatmak istiyorum
+akıllı pil özelliğini kaldır
+akıllı pil özelliği kapat
+akıllı pili kapat
+akıllı pil özelliğini kapatma
+akıllı pil özelliğini durdurma
+akıllı pil özelliğini devre dışı bırakma
+akıllı pil özelliğini iptal etme
+akıllı pil özelliği açık mı
+akıllı pil özelliği kapalı mı
+akıllı pil özelliği açık mı kapalı mı
+akıllı pil özelliği aktif mi
+akıllı pil özelliği çalışıyor mu
+akıllı pil özelliği durumu ne
+akıllı pil açık mı
+akıllı pil kapalı mı
+akıllı pil açık mı kapalı mı
+akıllı pil aktif mi
+akıllı pil çalışıyor mu
+akıllı pil durumu ne
+akıllı pil yönetimi açık mı
+akıllı pil yönetimi kapalı mı
+akıllı pil özelliği durumu nema
+akıllı pil özelliği durumu neme
+akıllı pil durumu nema
+akıllı pil durumu neme
+saatte saniyeye geç
+saatte saniyeye al
+saatte saniye açılsın
+saatte saniye açık olsun
+saatte saniyeye dön
+saatte saniye gelsin
+saatte saniye istiyorum
+saatte saniye aç
+saniye göstergesini aç
+saniye göstergesini başlat
+saniye göstergesini çalıştır
+saniye göstergesini devreye sok
+saniye göstergesini devreye al
+saniye göstergesi açılsın
+saatte saniyeye geçme
+saatte saniyeye alma
+saatte saniyeye dönme
+saatte saniye açma
+saatte saniye kapansın
+saatte saniye kapalı olsun
+saatte saniye olmasın
+saatte saniye istemiyorum
+saatte saniye kapat
+saniye göstergesini kapat
+saniye göstergesini durdur
+saniye göstergesini devre dışı bırak
+saniye göstergesini iptal et
+saniye göstergesi kapansın
+saniye göstergesi kapalı olsun
+saniye göstergesi olmasın
+saniye göstergesi istemiyorum
+saniye göstergesini kapatmak istiyorum
+saatte saniye kapatma
+saniye göstergesini kapatma
+saniye göstergesini durdurma
+saniye göstergesini devre dışı bırakma
+saatte saniye açık mı
+saatte saniye kapalı mı
+saatte saniye açık mı kapalı mı
+saatte saniye aktif mi
+saatte saniye çalışıyor mu
+saatte saniye durumu ne
+saniye göstergesi açık mı
+saniye göstergesi kapalı mı
+saniye göstergesi açık mı kapalı mı
+saniye göstergesi aktif mi
+saniye göstergesi çalışıyor mu
+saniye göstergesi durumu ne
+saatte saniyenin görünmesi açık mı
+saatte saniyenin görünmesi kapalı mı
+saatte saniye durumu nema
+saatte saniye durumu neme
+saniye göstergesi durumu nema
+saniye göstergesi durumu neme
+altyazıya geç
+altyazıya al
+altyazıya dön
+canlı altyazıya geç
+canlı altyazıya al
+canlı altyazıya dön
+video altyazısı açılsın
+video altyazısı açık olsun
+video altyazısı gelsin
+video altyazısı istiyorum
+video altyazısı aç
+alt yazıyı aç
+alt yazıyı başlat
+alt yazıyı çalıştır
+altyazıya geçme
+altyazıya alma
+altyazıya dönme
+canlı altyazıya geçme
+video altyazısı kapansın
+video altyazısı kapalı olsun
+video altyazısı olmasın
+video altyazısı istemiyorum
+video altyazısı kapat
+alt yazıyı kapat
+alt yazıyı durdur
+alt yazıyı devre dışı bırak
+alt yazıyı iptal et
+alt yazıdan çık
+alt yazıdan çıkar
+alt yazı kapansın
+alt yazı kapalı olsun
+alt yazı olmasın
+video altyazısı kapatma
+alt yazıyı kapatma
+alt yazıyı durdurma
+alt yazıyı devre dışı bırakma
+video altyazısı açık mı
+video altyazısı kapalı mı
+video altyazısı açık mı kapalı mı
+video altyazısı aktif mi
+video altyazısı çalışıyor mu
+video altyazısı durumu ne
+alt yazı açık mı
+alt yazı kapalı mı
+alt yazı açık mı kapalı mı
+alt yazı aktif mi
+alt yazı çalışıyor mu
+alt yazı durumu ne
+video altyazısı durumu nema
+video altyazısı durumu neme
+alt yazı durumu nema
+alt yazı durumu neme
+ekran büyütmeye geç
+ekran büyütmeye al
+ekran büyütme açılsın
+ekran büyütme açık olsun
+ekran büyütmeye dön
+ekran büyütme gelsin
+ekran büyütme istiyorum
+ekran büyütme aç
+büyütme özelliğini aç
+büyütme özelliğini başlat
+büyütme özelliğini çalıştır
+büyütme özelliğini devreye sok
+büyütme özelliğini devreye al
+büyütme özelliğine geç
+ekran büyütmeye geçme
+ekran büyütmeye alma
+ekran büyütmeye dönme
+ekran büyütme açma
+ekran büyütme kapansın
+ekran büyütme kapalı olsun
+ekran büyütme olmasın
+ekran büyütme istemiyorum
+ekran büyütme kapat
+büyütme özelliğini kapat
+büyütme özelliğini durdur
+büyütme özelliğini devre dışı bırak
+büyütme özelliğini iptal et
+büyütme özelliğinden çık
+büyütme özelliğinden çıkar
+büyütme özelliği kapansın
+büyütme özelliği kapalı olsun
+büyütme özelliği olmasın
+ekran büyütme kapatma
+büyütme özelliğini kapatma
+büyütme özelliğini durdurma
+büyütme özelliğini devre dışı bırakma
+ekran büyütme açık mı
+ekran büyütme kapalı mı
+ekran büyütme açık mı kapalı mı
+ekran büyütme aktif mi
+ekran büyütme çalışıyor mu
+ekran büyütme durumu ne
+büyütme özelliği açık mı
+büyütme özelliği kapalı mı
+büyütme özelliği açık mı kapalı mı
+büyütme özelliği aktif mi
+büyütme özelliği çalışıyor mu
+büyütme özelliği durumu ne
+yakınlaştırma özelliği açık mı
+yakınlaştırma özelliği kapalı mı
+ekran büyütme durumu nema
+ekran büyütme durumu neme
+büyütme özelliği durumu nema
+büyütme özelliği durumu neme
+otomatik saati aç
+otomatik saati başlat
+otomatik saati çalıştır
+otomatik saati devreye sok
+otomatik saati devreye al
+otomatik saate geç
+otomatik saate al
+otomatik saat açılsın
+otomatik saat açık olsun
+otomatik saate dön
+otomatik saat gelsin
+otomatik saat istiyorum
+otomatik saati açmak istiyorum
+otomatik saat aç
+otomatik saati açma
+otomatik saati başlatma
+otomatik saati çalıştırma
+otomatik saati devreye sokma
+otomatik saati kapat
+otomatik saati durdur
+otomatik saati devre dışı bırak
+otomatik saati iptal et
+otomatik saat kapansın
+otomatik saat kapalı olsun
+otomatik saat olmasın
+otomatik saat istemiyorum
+otomatik saati kapatmak istiyorum
+otomatik saati kaldır
+otomatik saat kapat
+otomatik tarih ve saati kapat
+otomatik tarih ve saati durdur
+otomatik tarih ve saati devre dışı bırak
+otomatik saati kapatma
+otomatik saati durdurma
+otomatik saati devre dışı bırakma
+otomatik saati iptal etme
+otomatik saat açık mı
+otomatik saat kapalı mı
+otomatik saat açık mı kapalı mı
+otomatik saat aktif mi
+otomatik saat çalışıyor mu
+otomatik saat durumu ne
+otomatik tarih ve saat açık mı
+otomatik tarih ve saat kapalı mı
+otomatik tarih ve saat açık mı kapalı mı
+otomatik tarih ve saat aktif mi
+otomatik tarih ve saat çalışıyor mu
+otomatik tarih ve saat durumu ne
+otomatik saat durumu nema
+otomatik saat durumu neme
+otomatik tarih ve saat durumu nema
+otomatik tarih ve saat durumu neme
+ekran koruyucu açılsın
+ekran koruyucu açık olsun
+ekran koruyucu gelsin
+ekran koruyucu istiyorum
+ekran koruyucu aç
+ekran koruyucusu açılsın
+ekran koruyucusu açık olsun
+ekran koruyucusu gelsin
+ekran koruyucusu istiyorum
+ekran koruyucusu aç
+koruyucu ekranı aç
+koruyucu ekranı başlat
+koruyucu ekranı çalıştır
+koruyucu ekranı devreye sok
+ekran koruyucu açma
+ekran koruyucusu açma
+koruyucu ekranı açma
+koruyucu ekranı başlatma
+ekran koruyucu kapansın
+ekran koruyucu kapalı olsun
+ekran koruyucu olmasın
+ekran koruyucu istemiyorum
+ekran koruyucu kapat
+ekran koruyucusu kapansın
+ekran koruyucusu kapalı olsun
+ekran koruyucusu olmasın
+ekran koruyucusu istemiyorum
+ekran koruyucusu kapat
+koruyucu ekranı kapat
+koruyucu ekranı durdur
+koruyucu ekranı devre dışı bırak
+koruyucu ekranı iptal et
+ekran koruyucu kapatma
+ekran koruyucusu kapatma
+koruyucu ekranı kapatma
+koruyucu ekranı durdurma
+ekran koruyucu açık mı
+ekran koruyucu kapalı mı
+ekran koruyucu açık mı kapalı mı
+ekran koruyucu aktif mi
+ekran koruyucu çalışıyor mu
+ekran koruyucu durumu ne
+ekran koruyucusu açık mı
+ekran koruyucusu kapalı mı
+ekran koruyucusu açık mı kapalı mı
+ekran koruyucusu aktif mi
+ekran koruyucusu çalışıyor mu
+ekran koruyucusu durumu ne
+koruyucu ekran açık mı
+koruyucu ekran kapalı mı
+ekran koruyucu durumu nema
+ekran koruyucu durumu neme
+ekran koruyucusu durumu nema
+ekran koruyucusu durumu neme
+engelli ayarlarına gir
+engelli ayarlarına git
+engelli ayarlarına bak
+engelli ayarları aç
+engelli ayarları göster
+engelli ayarları nerede
+engelli ayarları
+engelli ayarları açılsın
+engelli ayarlarına gitmek istiyorum
+engelli ayarlarına girelim
+erişim ayarlarına gir
+erişim ayarlarına git
+erişim ayarlarına bak
+erişim ayarları aç
+engelli ayarlarına girme
+engelli ayarlarına gitme
+engelli ayarlarına bakma
+engelli ayarları açma
+renk ve hareket ayarlarına gir
+renk ve hareket ayarlarına git
+renk ve hareket ayarlarına bak
+renk ve hareket ayarları aç
+renk ve hareket ayarları göster
+renk ve hareket ayarları nerede
+renk ve hareket ayarları
+renk ve hareket ayarları açılsın
+renk ve hareket ayarlarına gitmek istiyorum
+renk ve hareket ayarlarına girelim
+renk ayarlarına gir
+renk ayarlarına git
+renk ayarlarına bak
+renk ayarları aç
+renk ve hareket ayarlarına girme
+renk ve hareket ayarlarına gitme
+renk ve hareket ayarlarına bakma
+renk ve hareket ayarları açma
+renk düzeltme ayarlarına gir
+renk düzeltme ayarlarına git
+renk düzeltme ayarlarına bak
+renk düzeltme ayarları aç
+renk düzeltme ayarları göster
+renk düzeltme ayarları nerede
+renk düzeltme ayarları
+renk düzeltme ayarları açılsın
+renk düzeltme ayarlarına gitmek istiyorum
+renk düzeltme ayarlarına girelim
+renk körlüğü ayarlarına gir
+renk körlüğü ayarlarına git
+renk körlüğü ayarlarına bak
+renk körlüğü ayarları aç
+renk düzeltme ayarlarına girme
+renk düzeltme ayarlarına gitme
+renk düzeltme ayarlarına bakma
+renk düzeltme ayarları açma
+hesaplar sayfasını aç
+hesaplar sayfasını göster
+hesaplar sayfasına gir
+hesaplar sayfasına git
+hesaplar sayfasına bak
+hesaplar sayfası aç
+hesaplar sayfası göster
+hesaplar sayfası nerede
+hesaplar sayfası
+hesaplar sayfasını
+hesaplar sayfası açılsın
+hesaplar sayfasını açmak istiyorum
+hesaplar sayfasını görmek istiyorum
+hesaplar sayfasını bul
+hesaplar sayfasını açma
+hesaplar sayfasını gösterme
+hesaplar sayfasına girme
+hesaplar sayfasına gitme
+medya ayarlarına gir
+medya ayarlarına git
+medya ayarlarına bak
+medya ayarları aç
+medya ayarları göster
+medya ayarları nerede
+medya ayarları
+medya ayarları açılsın
+medya ayarlarına gitmek istiyorum
+medya ayarlarına girelim
+medya kontrol ayarlarına gir
+medya kontrol ayarlarına git
+medya kontrol ayarlarına bak
+medya kontrol ayarları aç
+medya ayarlarına girme
+medya ayarlarına gitme
+medya ayarlarına bakma
+medya ayarları açma
+bildirim erişimi ayarlarına gir
+bildirim erişimi ayarlarına git
+bildirim erişimi ayarlarına bak
+bildirim erişimi ayarları aç
+bildirim erişimi ayarları göster
+bildirim erişimi ayarları nerede
+bildirim erişimi ayarları
+bildirim erişimi ayarları açılsın
+bildirim erişimi ayarlarına gitmek istiyorum
+bildirim erişimi ayarlarına girelim
+bildirim erişimi ayarlarına girme
+bildirim erişimi ayarlarına gitme
+bildirim erişimi ayarlarına bakma
+bildirim erişimi ayarları açma
+güç menüsü ayarlarına gir
+güç menüsü ayarlarına git
+güç menüsü ayarlarına bak
+güç menüsü ayarları aç
+güç menüsü ayarları göster
+güç menüsü ayarları nerede
+güç menüsü ayarları
+güç menüsü ayarları açılsın
+güç menüsü ayarlarına gitmek istiyorum
+güç menüsü ayarlarına girelim
+kapatma menüsü ayarlarına gir
+kapatma menüsü ayarlarına git
+kapatma menüsü ayarlarına bak
+kapatma menüsü ayarları aç
+güç menüsü ayarlarına girme
+güç menüsü ayarlarına gitme
+güç menüsü ayarlarına bakma
+güç menüsü ayarları açma
+parlaklık ayarlarına gir
+parlaklık ayarlarına git
+parlaklık ayarlarına bak
+parlaklık ayarları aç
+parlaklık ayarları göster
+parlaklık ayarları nerede
+parlaklık ayarları
+parlaklık ayarları açılsın
+parlaklık ayarlarına gitmek istiyorum
+parlaklık ayarlarına girelim
+otomatik parlaklık ayarlarına gir
+otomatik parlaklık ayarlarına git
+otomatik parlaklık ayarlarına bak
+otomatik parlaklık ayarları aç
+parlaklık ayarlarına girme
+parlaklık ayarlarına gitme
+parlaklık ayarlarına bakma
+parlaklık ayarları açma
+uygulama bildirim ayarlarına gir
+uygulama bildirim ayarlarına git
+uygulama bildirim ayarlarına bak
+uygulama bildirim ayarları aç
+uygulama bildirim ayarları göster
+uygulama bildirim ayarları nerede
+uygulama bildirim ayarları
+uygulama bildirim ayarları açılsın
+uygulama bildirim ayarlarına gitmek istiyorum
+uygulama bildirim ayarlarına girelim
+hangi uygulamalar bildirim gönderiyor sayfasını aç
+hangi uygulamalar bildirim gönderiyor sayfasını göster
+hangi uygulamalar bildirim gönderiyor sayfasına gir
+hangi uygulamalar bildirim gönderiyor sayfasına git
+uygulama bildirim ayarlarına girme
+uygulama bildirim ayarlarına gitme
+uygulama bildirim ayarlarına bakma
+uygulama bildirim ayarları açma
+erişim noktası ayarlarına gir
+erişim noktası ayarlarına git
+erişim noktası ayarlarına bak
+erişim noktası ayarları aç
+erişim noktası ayarları göster
+erişim noktası ayarları nerede
+erişim noktası ayarları
+erişim noktası ayarları açılsın
+erişim noktası ayarlarına gitmek istiyorum
+erişim noktası ayarlarına girelim
+erişim noktası adlarını aç
+erişim noktası adlarını göster
+erişim noktası adları aç
+erişim noktası adları göster
+erişim noktası ayarlarına girme
+erişim noktası ayarlarına gitme
+erişim noktası ayarlarına bakma
+erişim noktası ayarları açma
+bellek kullanımını aç
+bellek kullanımını göster
+bellek kullanımına gir
+bellek kullanımına git
+bellek kullanımına bak
+bellek kullanımı aç
+bellek kullanımı göster
+bellek kullanımı nerede
+bellek kullanımı
+bellek kullanımını
+bellek kullanımı açılsın
+bellek kullanımını açmak istiyorum
+bellek kullanımını görmek istiyorum
+bellek kullanımını bul
+bellek kullanımını açma
+bellek kullanımını gösterme
+bellek kullanımına girme
+bellek kullanımına gitme
+döndürme ayarlarına gir
+döndürme ayarlarına git
+döndürme ayarlarına bak
+döndürme ayarları aç
+döndürme ayarları göster
+döndürme ayarları nerede
+döndürme ayarları
+döndürme ayarları açılsın
+döndürme ayarlarına gitmek istiyorum
+döndürme ayarlarına girelim
+ekran döndürme ayarlarına gir
+ekran döndürme ayarlarına git
+ekran döndürme ayarlarına bak
+ekran döndürme ayarları aç
+döndürme ayarlarına girme
+döndürme ayarlarına gitme
+döndürme ayarlarına bakma
+döndürme ayarları açma
+pil tasarrufu ayarlarına gir
+pil tasarrufu ayarlarına git
+pil tasarrufu ayarlarına bak
+pil tasarrufu ayarları aç
+pil tasarrufu ayarları göster
+pil tasarrufu ayarları nerede
+pil tasarrufu ayarları
+pil tasarrufu ayarları açılsın
+pil tasarrufu ayarlarına gitmek istiyorum
+pil tasarrufu ayarlarına girelim
+güç tasarrufu ayarlarına gir
+güç tasarrufu ayarlarına git
+güç tasarrufu ayarlarına bak
+güç tasarrufu ayarları aç
+pil tasarrufu ayarlarına girme
+pil tasarrufu ayarlarına gitme
+pil tasarrufu ayarlarına bakma
+pil tasarrufu ayarları açma
+pil tasarrufu planını aç
+pil tasarrufu planını göster
+pil tasarrufu planına gir
+pil tasarrufu planına git
+pil tasarrufu planına bak
+pil tasarrufu planı aç
+pil tasarrufu planı göster
+pil tasarrufu planı nerede
+pil tasarrufu planı
+pil tasarrufu planını
+pil tasarrufu planı açılsın
+pil tasarrufu planını açmak istiyorum
+pil tasarrufu planını görmek istiyorum
+pil tasarrufu planını bul
+pil tasarrufu planını açma
+pil tasarrufu planını gösterme
+pil tasarrufu planına girme
+pil tasarrufu planına gitme
+pil ayarlarına gir
+pil ayarlarına git
+pil ayarlarına bak
+pil ayarları aç
+pil ayarları göster
+pil ayarları nerede
+pil ayarları
+pil ayarları açılsın
+pil ayarlarına gitmek istiyorum
+pil ayarlarına girelim
+batarya ayarlarına gir
+batarya ayarlarına git
+batarya ayarlarına bak
+batarya ayarları aç
+pil ayarlarına girme
+pil ayarlarına gitme
+pil ayarlarına bakma
+pil ayarları açma
+pil kullanımını aç
+pil kullanımını göster
+pil kullanımına gir
+pil kullanımına git
+pil kullanımına bak
+pil kullanımı aç
+pil kullanımı göster
+pil kullanımı nerede
+pil kullanımı
+pil kullanımını
+pil kullanımı açılsın
+pil kullanımını açmak istiyorum
+pil kullanımını görmek istiyorum
+pil kullanımını bul
+pil kullanımını açma
+pil kullanımını gösterme
+pil kullanımına girme
+pil kullanımına gitme
+bluetooth ayarlarına gir
+bluetooth ayarlarına git
+bluetooth ayarlarına bak
+bluetooth ayarları aç
+bluetooth ayarları göster
+bluetooth ayarları nerede
+bluetooth ayarları
+bluetooth ayarları açılsın
+bluetooth ayarlarına gitmek istiyorum
+bluetooth ayarlarına girelim
+bağlı cihazları aç
+bağlı cihazları göster
+bağlı cihazlar aç
+bağlı cihazlar göster
+bluetooth ayarlarına girme
+bluetooth ayarlarına gitme
+bluetooth ayarlarına bakma
+bluetooth ayarları açma
+yeni bluetooth cihazı eşleştirme aç
+yeni bluetooth cihazı eşleştirme göster
+yeni bluetooth cihazı eşleştirme nerede
+yeni bluetooth cihazı eşleştirme
+yeni bluetooth cihazı eşleştirme açılsın
+kulaklık eşleştirme aç
+kulaklık eşleştirme göster
+kulaklık eşleştirme nerede
+kulaklık eşleştirme
+kulaklık eşleştirme açılsın
+kulaklık bağlama sayfasını aç
+kulaklık bağlama sayfasını göster
+kulaklık bağlama sayfasına gir
+kulaklık bağlama sayfasına git
+yeni bluetooth cihazı eşleştirme açma
+yeni bluetooth cihazı eşleştirme gösterme
+kulaklık eşleştirme açma
+kulaklık eşleştirme gösterme
+daha önce bağlanan cihazları aç
+daha önce bağlanan cihazları göster
+daha önce bağlanan cihazlar aç
+daha önce bağlanan cihazlar göster
+daha önce bağlanan cihazlar nerede
+daha önce bağlanan cihazlar
+daha önce bağlanan cihazları
+daha önce bağlanan cihazlar açılsın
+daha önce bağlanan cihazları açmak istiyorum
+daha önce bağlanan cihazları görmek istiyorum
+daha önce bağlanan cihazları bul
+daha önce bağlanan cihazları istiyorum
+daha önce bağlanan cihazları değiştir
+eski bluetooth cihazları aç
+daha önce bağlanan cihazları açma
+daha önce bağlanan cihazları gösterme
+daha önce bağlanan cihazlar açma
+daha önce bağlanan cihazlar gösterme
+ekranı televizyona yansıtmaya gir
+ekranı televizyona yansıtmaya git
+ekranı televizyona yansıtmaya bak
+ekranı televizyona yansıtmaya gitmek istiyorum
+ekranı televizyona yansıtmaya girelim
+yayınlama ayarlarına gir
+yayınlama ayarlarına git
+yayınlama ayarlarına bak
+yayınlama ayarları aç
+yayınlama ayarları göster
+yayınlama ayarları nerede
+yayınlama ayarları
+yayınlama ayarları açılsın
+yayınlama ayarlarına gitmek istiyorum
+ekranı televizyona yansıtmaya girme
+ekranı televizyona yansıtmaya gitme
+ekranı televizyona yansıtmaya bakma
+yayınlama ayarlarına girme
+sohbet ayarlarına gir
+sohbet ayarlarına git
+sohbet ayarlarına bak
+sohbet ayarları aç
+sohbet ayarları göster
+sohbet ayarları nerede
+sohbet ayarları
+sohbet ayarları açılsın
+sohbet ayarlarına gitmek istiyorum
+sohbet ayarlarına girelim
+sohbet bildirimi ayarlarına gir
+sohbet bildirimi ayarlarına git
+sohbet bildirimi ayarlarına bak
+sohbet bildirimi ayarları aç
+sohbet ayarlarına girme
+sohbet ayarlarına gitme
+sohbet ayarlarına bakma
+sohbet ayarları açma
+karanlık tema ayarlarına gir
+karanlık tema ayarlarına git
+karanlık tema ayarlarına bak
+karanlık tema ayarları aç
+karanlık tema ayarları göster
+karanlık tema ayarları nerede
+karanlık tema ayarları
+karanlık tema ayarları açılsın
+karanlık tema ayarlarına gitmek istiyorum
+karanlık tema ayarlarına girelim
+tema ayarlarına gir
+tema ayarlarına git
+tema ayarlarına bak
+tema ayarları aç
+karanlık tema ayarlarına girme
+karanlık tema ayarlarına gitme
+karanlık tema ayarlarına bakma
+karanlık tema ayarları açma
+veri tasarrufu ayarlarına gir
+veri tasarrufu ayarlarına git
+veri tasarrufu ayarlarına bak
+veri tasarrufu ayarları aç
+veri tasarrufu ayarları göster
+veri tasarrufu ayarları nerede
+veri tasarrufu ayarları
+veri tasarrufu ayarları açılsın
+veri tasarrufu ayarlarına gitmek istiyorum
+veri tasarrufu ayarlarına girelim
+veri tasarrufu ayarlarına girme
+veri tasarrufu ayarlarına gitme
+veri tasarrufu ayarlarına bakma
+veri tasarrufu ayarları açma
+veri kullanımını aç
+veri kullanımını göster
+veri kullanımına gir
+veri kullanımına git
+veri kullanımına bak
+veri kullanımı aç
+veri kullanımı göster
+veri kullanımı nerede
+veri kullanımı
+veri kullanımını
+veri kullanımı açılsın
+veri kullanımını açmak istiyorum
+veri kullanımını görmek istiyorum
+veri kullanımını bul
+veri kullanımını açma
+veri kullanımını gösterme
+veri kullanımına girme
+veri kullanımına gitme
+tarih ve saat ayarlarına gir
+tarih ve saat ayarlarına git
+tarih ve saat ayarlarına bak
+tarih ve saat ayarları aç
+tarih ve saat ayarları göster
+tarih ve saat ayarları nerede
+tarih ve saat ayarları
+tarih ve saat ayarları açılsın
+tarih ve saat ayarlarına gitmek istiyorum
+tarih ve saat ayarlarına girelim
+saat ayarlarına gir
+saat ayarlarına git
+saat ayarlarına bak
+saat ayarları aç
+tarih ve saat ayarlarına girme
+tarih ve saat ayarlarına gitme
+tarih ve saat ayarlarına bakma
+tarih ve saat ayarları açma
+telefon hakkında sayfasını aç
+telefon hakkında sayfasını göster
+telefon hakkında sayfasına gir
+telefon hakkında sayfasına git
+telefon hakkında sayfasına bak
+telefon hakkında sayfası aç
+telefon hakkında sayfası göster
+telefon hakkında sayfası nerede
+telefon hakkında sayfası
+telefon hakkında sayfasını
+telefon hakkında sayfası açılsın
+telefon hakkında sayfasını açmak istiyorum
+telefon hakkında sayfasını görmek istiyorum
+telefon hakkında sayfasını bul
+telefon hakkında sayfasını açma
+telefon hakkında sayfasını gösterme
+telefon hakkında sayfasına girme
+telefon hakkında sayfasına gitme
+ekran ayarlarına gir
+ekran ayarlarına git
+ekran ayarlarına bak
+ekran ayarları aç
+ekran ayarları göster
+ekran ayarları nerede
+ekran ayarları
+ekran ayarları açılsın
+ekran ayarlarına gitmek istiyorum
+ekran ayarlarına girelim
+görüntü ayarlarına gir
+görüntü ayarlarına git
+görüntü ayarlarına bak
+görüntü ayarları aç
+ekran ayarlarına girme
+ekran ayarlarına gitme
+ekran ayarlarına bakma
+ekran ayarları açma
+ekran koruyucu ayarlarına gir
+ekran koruyucu ayarlarına git
+ekran koruyucu ayarlarına bak
+ekran koruyucu ayarları aç
+ekran koruyucu ayarları göster
+ekran koruyucu ayarları nerede
+ekran koruyucu ayarları
+ekran koruyucu ayarları açılsın
+ekran koruyucu ayarlarına gitmek istiyorum
+ekran koruyucu ayarlarına girelim
+ekran koruyucu ayarlarına girme
+ekran koruyucu ayarlarına gitme
+ekran koruyucu ayarlarına bakma
+ekran koruyucu ayarları açma
+parmak izi ayarlarına gir
+parmak izi ayarlarına git
+parmak izi ayarlarına bak
+parmak izi ayarları aç
+parmak izi ayarları göster
+parmak izi ayarları nerede
+parmak izi ayarları
+parmak izi ayarları açılsın
+parmak izi ayarlarına gitmek istiyorum
+parmak izi ayarlarına girelim
+parmak izi eklemeyi aç
+parmak izi eklemeyi göster
+parmak izi eklemeye gir
+parmak izi eklemeye git
+parmak izi ayarlarına girme
+parmak izi ayarlarına gitme
+parmak izi ayarlarına bakma
+parmak izi ayarları açma
+haftanın ilk günü ayarını aç
+haftanın ilk günü ayarını göster
+haftanın ilk günü ayarı aç
+haftanın ilk günü ayarı göster
+haftanın ilk günü ayarı nerede
+haftanın ilk günü ayarı
+haftanın ilk günü ayarını
+haftanın ilk günü ayarı açılsın
+haftanın ilk günü ayarını açmak istiyorum
+haftanın ilk günü ayarını görmek istiyorum
+haftanın ilk günü ayarını bul
+haftanın ilk günü ayarını istiyorum
+haftanın ilk günü ayarını değiştir
+haftanın ilk günü ayarını açma
+haftanın ilk günü ayarını gösterme
+haftanın ilk günü ayarı açma
+haftanın ilk günü ayarı gösterme
+klavye ayarlarına gir
+klavye ayarlarına git
+klavye ayarlarına bak
+klavye ayarları aç
+klavye ayarları göster
+klavye ayarları nerede
+klavye ayarları
+klavye ayarları açılsın
+klavye ayarlarına gitmek istiyorum
+klavye ayarlarına girelim
+ekran klavyesini aç
+ekran klavyesini göster
+ekran klavyesi aç
+ekran klavyesi göster
+klavye ayarlarına girme
+klavye ayarlarına gitme
+klavye ayarlarına bakma
+klavye ayarları açma
+işitme cihazları aç
+işitme cihazları göster
+işitme cihazları nerede
+işitme cihazları
+işitme cihazları açılsın
+işitme cihazı ayarlarına gir
+işitme cihazı ayarlarına git
+işitme cihazı ayarlarına bak
+işitme cihazı ayarları aç
+işitme cihazı ayarları göster
+işitme cihazı ayarları nerede
+işitme cihazı ayarları
+işitme cihazı ayarları açılsın
+işitme cihazı ayarlarına gitmek istiyorum
+işitme cihazları açma
+işitme cihazları gösterme
+işitme cihazı ayarlarına girme
+işitme cihazı ayarlarına gitme
+pil kısıtlamaları aç
+pil kısıtlamaları göster
+pil kısıtlamaları nerede
+pil kısıtlamaları
+pil kısıtlamaları açılsın
+pil sınırlamalarını aç
+pil sınırlamalarını göster
+pil sınırlamalarını
+pil sınırlamalarını açmak istiyorum
+pil sınırlamalarını görmek istiyorum
+pil sınırlamalarını bul
+pil sınırlamalarını istiyorum
+pil sınırlamalarını değiştir
+pil kısıtlamaları açma
+pil kısıtlamaları gösterme
+pil sınırlamalarını açma
+pil sınırlamalarını gösterme
+depolama ayarlarına gir
+depolama ayarlarına git
+depolama ayarlarına bak
+depolama ayarları aç
+depolama ayarları göster
+depolama ayarları nerede
+depolama ayarları
+depolama ayarları açılsın
+depolama ayarlarına gitmek istiyorum
+depolama ayarlarına girelim
+depolama alanını aç
+depolama alanını göster
+depolama alanına gir
+depolama alanına git
+depolama ayarlarına girme
+depolama ayarlarına gitme
+depolama ayarlarına bakma
+depolama ayarları açma
+dil ayarlarına gir
+dil ayarlarına git
+dil ayarlarına bak
+dil ayarları aç
+dil ayarları göster
+dil ayarları nerede
+dil ayarları
+dil ayarları açılsın
+dil ayarlarına gitmek istiyorum
+dil ayarlarına girelim
+telefonun dilini değiştirmeyi aç
+telefonun dilini değiştirmeyi göster
+telefonun dilini değiştirmeye gir
+telefonun dilini değiştirmeye git
+dil ayarlarına girme
+dil ayarlarına gitme
+dil ayarlarına bakma
+dil ayarları açma
+konum ayarlarına gir
+konum ayarlarına git
+konum ayarlarına bak
+konum ayarları aç
+konum ayarları göster
+konum ayarları nerede
+konum ayarları
+konum ayarları açılsın
+konum ayarlarına gitmek istiyorum
+konum ayarlarına girelim
+konum izinleri aç
+konum izinleri göster
+konum izinleri nerede
+konum izinleri
+konum ayarlarına girme
+konum ayarlarına gitme
+konum ayarlarına bakma
+konum ayarları açma
+konum tarama ayarlarına gir
+konum tarama ayarlarına git
+konum tarama ayarlarına bak
+konum tarama ayarları aç
+konum tarama ayarları göster
+konum tarama ayarları nerede
+konum tarama ayarları
+konum tarama ayarları açılsın
+konum tarama ayarlarına gitmek istiyorum
+konum tarama ayarlarına girelim
+konum tarama ayarlarına girme
+konum tarama ayarlarına gitme
+konum tarama ayarlarına bakma
+konum tarama ayarları açma
+kilit ekranı ayarlarına gir
+kilit ekranı ayarlarına git
+kilit ekranı ayarlarına bak
+kilit ekranı ayarları aç
+kilit ekranı ayarları göster
+kilit ekranı ayarları nerede
+kilit ekranı ayarları
+kilit ekranı ayarları açılsın
+kilit ekranı ayarlarına gitmek istiyorum
+kilit ekranı ayarlarına girelim
+kilit ekranı ayarlarına girme
+kilit ekranı ayarlarına gitme
+kilit ekranı ayarlarına bakma
+kilit ekranı ayarları açma
+uygulama ayarlarına gir
+uygulama ayarlarına git
+uygulama ayarlarına bak
+uygulama ayarları aç
+uygulama ayarları göster
+uygulama ayarları nerede
+uygulama ayarları
+uygulama ayarları açılsın
+uygulama ayarlarına gitmek istiyorum
+uygulama ayarlarına girelim
+yüklü uygulamaları aç
+yüklü uygulamaları göster
+yüklü uygulamalara gir
+yüklü uygulamalara git
+uygulama ayarlarına girme
+uygulama ayarlarına gitme
+uygulama ayarlarına bakma
+uygulama ayarları açma
+varsayılan uygulamaları aç
+varsayılan uygulamaları göster
+varsayılan uygulamalara gir
+varsayılan uygulamalara git
+varsayılan uygulamalara bak
+varsayılan uygulamalar aç
+varsayılan uygulamalar göster
+varsayılan uygulamalar nerede
+varsayılan uygulamalar
+varsayılan uygulamaları
+varsayılan uygulamalar açılsın
+varsayılan uygulamaları açmak istiyorum
+varsayılan uygulamaları görmek istiyorum
+varsayılan uygulamaları bul
+varsayılan uygulamaları açma
+varsayılan uygulamaları gösterme
+varsayılan uygulamalara girme
+varsayılan uygulamalara gitme
+bilinmeyen kaynaklar sayfasını aç
+bilinmeyen kaynaklar sayfasını göster
+bilinmeyen kaynaklar sayfasına gir
+bilinmeyen kaynaklar sayfasına git
+bilinmeyen kaynaklar sayfasına bak
+bilinmeyen kaynaklar sayfası aç
+bilinmeyen kaynaklar sayfası göster
+bilinmeyen kaynaklar sayfası nerede
+bilinmeyen kaynaklar sayfası
+bilinmeyen kaynaklar sayfasını
+bilinmeyen kaynaklar sayfası açılsın
+bilinmeyen kaynaklar sayfasını açmak istiyorum
+bilinmeyen kaynaklar sayfasını görmek istiyorum
+bilinmeyen kaynaklar sayfasını bul
+bilinmeyen kaynaklar sayfasını açma
+bilinmeyen kaynaklar sayfasını gösterme
+bilinmeyen kaynaklar sayfasına girme
+bilinmeyen kaynaklar sayfasına gitme
+sim kart ayarlarına gir
+sim kart ayarlarına git
+sim kart ayarlarına bak
+sim kart ayarları aç
+sim kart ayarları göster
+sim kart ayarları nerede
+sim kart ayarları
+sim kart ayarları açılsın
+sim kart ayarlarına gitmek istiyorum
+sim kart ayarlarına girelim
+hat ayarlarına gir
+hat ayarlarına git
+hat ayarlarına bak
+hat ayarları aç
+sim kart ayarlarına girme
+sim kart ayarlarına gitme
+sim kart ayarlarına bakma
+sim kart ayarları açma
+mobil ağ ayarlarına gir
+mobil ağ ayarlarına git
+mobil ağ ayarlarına bak
+mobil ağ ayarları aç
+mobil ağ ayarları göster
+mobil ağ ayarları nerede
+mobil ağ ayarları
+mobil ağ ayarları açılsın
+mobil ağ ayarlarına gitmek istiyorum
+mobil ağ ayarlarına girelim
+operatör ayarlarına gir
+operatör ayarlarına git
+operatör ayarlarına bak
+operatör ayarları aç
+mobil ağ ayarlarına girme
+mobil ağ ayarlarına gitme
+mobil ağ ayarlarına bakma
+mobil ağ ayarları açma
+internet ayarlarına gir
+internet ayarlarına git
+internet ayarlarına bak
+internet ayarları aç
+internet ayarları göster
+internet ayarları nerede
+internet ayarları
+internet ayarları açılsın
+internet ayarlarına gitmek istiyorum
+internet ayarlarına girelim
+internet bağlantısı ayarlarına gir
+internet bağlantısı ayarlarına git
+internet bağlantısı ayarlarına bak
+internet bağlantısı ayarları aç
+internet ayarlarına girme
+internet ayarlarına gitme
+internet ayarlarına bakma
+internet ayarları açma
+gece ışığı ayarlarına gir
+gece ışığı ayarlarına git
+gece ışığı ayarlarına bak
+gece ışığı ayarları aç
+gece ışığı ayarları göster
+gece ışığı ayarları nerede
+gece ışığı ayarları
+gece ışığı ayarları açılsın
+gece ışığı ayarlarına gitmek istiyorum
+gece ışığı ayarlarına girelim
+mavi ışık ayarlarına gir
+mavi ışık ayarlarına git
+mavi ışık ayarlarına bak
+mavi ışık ayarları aç
+gece ışığı ayarlarına girme
+gece ışığı ayarlarına gitme
+gece ışığı ayarlarına bakma
+gece ışığı ayarları açma
+bildirim geçmişini aç
+bildirim geçmişini göster
+bildirim geçmişine gir
+bildirim geçmişine git
+bildirim geçmişine bak
+bildirim geçmişi aç
+bildirim geçmişi göster
+bildirim geçmişi nerede
+bildirim geçmişi
+bildirim geçmişini
+bildirim geçmişi açılsın
+bildirim geçmişini açmak istiyorum
+bildirim geçmişini görmek istiyorum
+bildirim geçmişini bul
+bildirim geçmişini açma
+bildirim geçmişini gösterme
+bildirim geçmişine girme
+bildirim geçmişine gitme
+bildirim ayarlarına gir
+bildirim ayarlarına git
+bildirim ayarlarına bak
+bildirim ayarları aç
+bildirim ayarları göster
+bildirim ayarları nerede
+bildirim ayarları
+bildirim ayarları açılsın
+bildirim ayarlarına gitmek istiyorum
+bildirim ayarlarına girelim
+bildirim tercihlerini aç
+bildirim tercihlerini göster
+bildirim tercihlerine gir
+bildirim tercihlerine git
+bildirim ayarlarına girme
+bildirim ayarlarına gitme
+bildirim ayarlarına bakma
+bildirim ayarları açma
+resim içinde resim ayarlarına gir
+resim içinde resim ayarlarına git
+resim içinde resim ayarlarına bak
+resim içinde resim ayarları aç
+resim içinde resim ayarları göster
+resim içinde resim ayarları nerede
+resim içinde resim ayarları
+resim içinde resim ayarları açılsın
+resim içinde resim ayarlarına gitmek istiyorum
+resim içinde resim ayarlarına girelim
+küçük pencere ayarlarına gir
+küçük pencere ayarlarına git
+küçük pencere ayarlarına bak
+küçük pencere ayarları aç
+resim içinde resim ayarlarına girme
+resim içinde resim ayarlarına gitme
+resim içinde resim ayarlarına bakma
+resim içinde resim ayarları açma
+gizlilik ayarlarına gir
+gizlilik ayarlarına git
+gizlilik ayarlarına bak
+gizlilik ayarları aç
+gizlilik ayarları göster
+gizlilik ayarları nerede
+gizlilik ayarları
+gizlilik ayarları açılsın
+gizlilik ayarlarına gitmek istiyorum
+gizlilik ayarlarına girelim
+gizlilik sayfasını aç
+gizlilik sayfasını göster
+gizlilik sayfasına gir
+gizlilik sayfasına git
+gizlilik ayarlarına girme
+gizlilik ayarlarına gitme
+gizlilik ayarlarına bakma
+gizlilik ayarları açma
+güvenlik ayarlarına gir
+güvenlik ayarlarına git
+güvenlik ayarlarına bak
+güvenlik ayarları aç
+güvenlik ayarları göster
+güvenlik ayarları nerede
+güvenlik ayarları
+güvenlik ayarları açılsın
+güvenlik ayarlarına gitmek istiyorum
+güvenlik ayarlarına girelim
+güvenlik sayfasını aç
+güvenlik sayfasını göster
+güvenlik sayfasına gir
+güvenlik sayfasına git
+güvenlik ayarlarına girme
+güvenlik ayarlarına gitme
+güvenlik ayarlarına bakma
+güvenlik ayarları açma
+bölge ayarlarına gir
+bölge ayarlarına git
+bölge ayarlarına bak
+bölge ayarları aç
+bölge ayarları göster
+bölge ayarları nerede
+bölge ayarları
+bölge ayarları açılsın
+bölge ayarlarına gitmek istiyorum
+bölge ayarlarına girelim
+bölgesel tercihleri aç
+bölgesel tercihleri göster
+bölgesel tercihler aç
+bölgesel tercihler göster
+bölge ayarlarına girme
+bölge ayarlarına gitme
+bölge ayarlarına bakma
+bölge ayarları açma
+sıcaklık birimi ayarını aç
+sıcaklık birimi ayarını göster
+sıcaklık birimi ayarı aç
+sıcaklık birimi ayarı göster
+sıcaklık birimi ayarı nerede
+sıcaklık birimi ayarı
+sıcaklık birimi ayarını
+sıcaklık birimi ayarı açılsın
+sıcaklık birimi ayarını açmak istiyorum
+sıcaklık birimi ayarını görmek istiyorum
+sıcaklık birimi ayarını bul
+sıcaklık birimi ayarını istiyorum
+sıcaklık birimi ayarını değiştir
+derece ayarını aç
+sıcaklık birimi ayarını açma
+sıcaklık birimi ayarını gösterme
+sıcaklık birimi ayarı açma
+sıcaklık birimi ayarı gösterme
+alarm izinleri aç
+alarm izinleri göster
+alarm izinleri nerede
+alarm izinleri
+alarm izinleri açılsın
+alarm ve hatırlatıcı izinleri aç
+alarm ve hatırlatıcı izinleri göster
+alarm ve hatırlatıcı izinleri nerede
+alarm ve hatırlatıcı izinleri
+alarm ve hatırlatıcı izinleri açılsın
+alarm izinleri açma
+alarm izinleri gösterme
+alarm ve hatırlatıcı izinleri açma
+alarm ve hatırlatıcı izinleri gösterme
+ekran zaman aşımı ayarını aç
+ekran zaman aşımı ayarını göster
+ekran zaman aşımı ayarı aç
+ekran zaman aşımı ayarı göster
+ekran zaman aşımı ayarı nerede
+ekran zaman aşımı ayarı
+ekran zaman aşımı ayarını
+ekran zaman aşımı ayarı açılsın
+ekran zaman aşımı ayarını açmak istiyorum
+ekran zaman aşımı ayarını görmek istiyorum
+ekran zaman aşımı ayarını bul
+ekran zaman aşımı ayarını istiyorum
+ekran zaman aşımı ayarını değiştir
+ekran kapanma süresi ayarını aç
+ekran zaman aşımı ayarını açma
+ekran zaman aşımı ayarını gösterme
+ekran zaman aşımı ayarı açma
+ekran zaman aşımı ayarı gösterme
+ses ayarlarına gir
+ses ayarlarına git
+ses ayarlarına bak
+ses ayarları aç
+ses ayarları göster
+ses ayarları nerede
+ses ayarları
+ses ayarları açılsın
+ses ayarlarına gitmek istiyorum
+ses ayarlarına girelim
+zil sesi ayarlarına gir
+zil sesi ayarlarına git
+zil sesi ayarlarına bak
+zil sesi ayarları aç
+ses ayarlarına girme
+ses ayarlarına gitme
+ses ayarlarına bakma
+ses ayarları açma
+rahatsız etme ayarlarına gir
+rahatsız etme ayarlarına git
+rahatsız etme ayarlarına bak
+rahatsız etme ayarları aç
+rahatsız etme ayarları göster
+rahatsız etme ayarları nerede
+rahatsız etme ayarları
+rahatsız etme ayarları açılsın
+rahatsız etme ayarlarına gitmek istiyorum
+rahatsız etme ayarlarına girelim
+rahatsız etme ayarlarına girme
+rahatsız etme ayarlarına gitme
+rahatsız etme ayarlarına bakma
+rahatsız etme ayarları açma
+internet paylaşımı aç
+internet paylaşımı göster
+internet paylaşımı nerede
+internet paylaşımı
+internet paylaşımı açılsın
+kişisel erişim noktasını aç
+kişisel erişim noktasını göster
+kişisel erişim noktasına gir
+kişisel erişim noktasına git
+kişisel erişim noktasına bak
+kişisel erişim noktası aç
+kişisel erişim noktası göster
+kişisel erişim noktası nerede
+kişisel erişim noktası
+internet paylaşımı açma
+internet paylaşımı gösterme
+kişisel erişim noktasını açma
+kişisel erişim noktasını gösterme
+paylaşım şifresi sayfasını aç
+paylaşım şifresi sayfasını göster
+paylaşım şifresi sayfasına gir
+paylaşım şifresi sayfasına git
+paylaşım şifresi sayfasına bak
+paylaşım şifresi sayfası aç
+paylaşım şifresi sayfası göster
+paylaşım şifresi sayfası nerede
+paylaşım şifresi sayfası
+paylaşım şifresi sayfasını
+paylaşım şifresi sayfası açılsın
+paylaşım şifresi sayfasını açmak istiyorum
+paylaşım şifresi sayfasını görmek istiyorum
+paylaşım şifresi sayfasını bul
+paylaşım şifresi sayfasını açma
+paylaşım şifresi sayfasını gösterme
+paylaşım şifresi sayfasına girme
+paylaşım şifresi sayfasına gitme
+yazı boyutu ayarlarına gir
+yazı boyutu ayarlarına git
+yazı boyutu ayarlarına bak
+yazı boyutu ayarları aç
+yazı boyutu ayarları göster
+yazı boyutu ayarları nerede
+yazı boyutu ayarları
+yazı boyutu ayarları açılsın
+yazı boyutu ayarlarına gitmek istiyorum
+yazı boyutu ayarlarına girelim
+yazı ayarlarına gir
+yazı ayarlarına git
+yazı ayarlarına bak
+yazı ayarları aç
+yazı boyutu ayarlarına girme
+yazı boyutu ayarlarına gitme
+yazı boyutu ayarlarına bakma
+yazı boyutu ayarları açma
+kullanım erişimi ayarlarına gir
+kullanım erişimi ayarlarına git
+kullanım erişimi ayarlarına bak
+kullanım erişimi ayarları aç
+kullanım erişimi ayarları göster
+kullanım erişimi ayarları nerede
+kullanım erişimi ayarları
+kullanım erişimi ayarları açılsın
+kullanım erişimi ayarlarına gitmek istiyorum
+kullanım erişimi ayarlarına girelim
+kullanım verisi izinleri aç
+kullanım verisi izinleri göster
+kullanım verisi izinleri nerede
+kullanım verisi izinleri
+kullanım erişimi ayarlarına girme
+kullanım erişimi ayarlarına gitme
+kullanım erişimi ayarlarına bakma
+kullanım erişimi ayarları açma
+kişisel sözlüğü aç
+kişisel sözlüğü göster
+kişisel sözlük aç
+kişisel sözlük göster
+kişisel sözlük nerede
+kişisel sözlük
+kişisel sözlüğü
+kişisel sözlük açılsın
+kişisel sözlüğü açmak istiyorum
+kişisel sözlüğü görmek istiyorum
+kişisel sözlüğü bul
+kişisel sözlüğü istiyorum
+kişisel sözlüğü değiştir
+kişisel sözlük ayarlarına gir
+kişisel sözlüğü açma
+kişisel sözlüğü gösterme
+kişisel sözlük açma
+kişisel sözlük gösterme
+kullanıcı ayarlarına gir
+kullanıcı ayarlarına git
+kullanıcı ayarlarına bak
+kullanıcı ayarları aç
+kullanıcı ayarları göster
+kullanıcı ayarları nerede
+kullanıcı ayarları
+kullanıcı ayarları açılsın
+kullanıcı ayarlarına gitmek istiyorum
+kullanıcı ayarlarına girelim
+kullanıcılar sayfasını aç
+kullanıcılar sayfasını göster
+kullanıcılar sayfasına gir
+kullanıcılar sayfasına git
+kullanıcı ayarlarına girme
+kullanıcı ayarlarına gitme
+kullanıcı ayarlarına bakma
+kullanıcı ayarları açma
+dijital asistan ayarlarına gir
+dijital asistan ayarlarına git
+dijital asistan ayarlarına bak
+dijital asistan ayarları aç
+dijital asistan ayarları göster
+dijital asistan ayarları nerede
+dijital asistan ayarları
+dijital asistan ayarları açılsın
+dijital asistan ayarlarına gitmek istiyorum
+dijital asistan ayarlarına girelim
+varsayılan asistan ayarını aç
+varsayılan asistan ayarını göster
+varsayılan asistan ayarı aç
+varsayılan asistan ayarı göster
+dijital asistan ayarlarına girme
+dijital asistan ayarlarına gitme
+dijital asistan ayarlarına bakma
+dijital asistan ayarları açma
+sanal ağ ayarlarına gir
+sanal ağ ayarlarına git
+sanal ağ ayarlarına bak
+sanal ağ ayarları aç
+sanal ağ ayarları göster
+sanal ağ ayarları nerede
+sanal ağ ayarları
+sanal ağ ayarları açılsın
+sanal ağ ayarlarına gitmek istiyorum
+sanal ağ ayarlarına girelim
+sanal ağ ayarlarına girme
+sanal ağ ayarlarına gitme
+sanal ağ ayarlarına bakma
+sanal ağ ayarları açma
+duvar kağıdı ayarlarına gir
+duvar kağıdı ayarlarına git
+duvar kağıdı ayarlarına bak
+duvar kağıdı ayarları aç
+duvar kağıdı ayarları göster
+duvar kağıdı ayarları nerede
+duvar kağıdı ayarları
+duvar kağıdı ayarları açılsın
+duvar kağıdı ayarlarına gitmek istiyorum
+duvar kağıdı ayarlarına girelim
+duvar kağıdını değiştirmeyi aç
+duvar kağıdını değiştirmeyi göster
+duvar kağıdını değiştirmeye gir
+duvar kağıdını değiştirmeye git
+duvar kağıdı ayarlarına girme
+duvar kağıdı ayarlarına gitme
+duvar kağıdı ayarlarına bakma
+duvar kağıdı ayarları açma
+wifi üzerinden arama ayarlarına gir
+wifi üzerinden arama ayarlarına git
+wifi üzerinden arama ayarlarına bak
+wifi üzerinden arama ayarları aç
+wifi üzerinden arama ayarları göster
+wifi üzerinden arama ayarları nerede
+wifi üzerinden arama ayarları
+wifi üzerinden arama ayarları açılsın
+wifi üzerinden arama ayarlarına gitmek istiyorum
+wifi üzerinden arama ayarlarına girelim
+wifi üzerinden arama ayarlarına girme
+wifi üzerinden arama ayarlarına gitme
+wifi üzerinden arama ayarlarına bakma
+wifi üzerinden arama ayarları açma
+kayıtlı ağları aç
+kayıtlı ağları göster
+kayıtlı ağlar aç
+kayıtlı ağlar göster
+kayıtlı ağlar nerede
+kayıtlı ağlar
+kayıtlı ağları
+kayıtlı ağlar açılsın
+kayıtlı ağları açmak istiyorum
+kayıtlı ağları görmek istiyorum
+kayıtlı ağları bul
+kayıtlı ağları istiyorum
+kayıtlı ağları değiştir
+eski ağları aç
+kayıtlı ağları açma
+kayıtlı ağları gösterme
+kayıtlı ağlar açma
+kayıtlı ağlar gösterme
+wifi ayarlarına gir
+wifi ayarlarına git
+wifi ayarlarına bak
+wifi ayarları aç
+wifi ayarları göster
+wifi ayarları nerede
+wifi ayarları
+wifi ayarları açılsın
+wifi ayarlarına gitmek istiyorum
+wifi ayarlarına girelim
+yakındaki ağları aç
+yakındaki ağları göster
+yakındaki ağlar aç
+yakındaki ağlar göster
+wifi ayarlarına girme
+wifi ayarlarına gitme
+wifi ayarlarına bakma
+wifi ayarları açma
+ağ ayarlarına gir
+ağ ayarlarına git
+ağ ayarlarına bak
+ağ ayarları aç
+ağ ayarları göster
+ağ ayarları nerede
+ağ ayarları
+ağ ayarları açılsın
+ağ ayarlarına gitmek istiyorum
+ağ ayarlarına girelim
+bağlantı ayarlarına gir
+bağlantı ayarlarına git
+bağlantı ayarlarına bak
+bağlantı ayarları aç
+ağ ayarlarına girme
+ağ ayarlarına gitme
+ağ ayarlarına bakma
+ağ ayarları açma
+diğer uygulamaların üzerinde gösterme izni aç
+diğer uygulamaların üzerinde gösterme izni göster
+diğer uygulamaların üzerinde gösterme izni nerede
+diğer uygulamaların üzerinde gösterme izni
+diğer uygulamaların üzerinde gösterme izni açılsın
+diğer uygulamaların üzerinde gösterme izni açma
+diğer uygulamaların üzerinde gösterme izni gösterme
+tek el modu ayarlarına gir
+tek el modu ayarlarına git
+tek el modu ayarlarına bak
+tek el modu ayarları aç
+tek el modu ayarları göster
+tek el modu ayarları nerede
+tek el modu ayarları
+tek el modu ayarları açılsın
+tek el modu ayarlarına gitmek istiyorum
+tek el modu ayarlarına girelim
+tek el modu ayarlarına girme
+tek el modu ayarlarına gitme
+tek el modu ayarlarına bakma
+tek el modu ayarları açma
+alt tuş ayarlarına gir
+alt tuş ayarlarına git
+alt tuş ayarlarına bak
+alt tuş ayarları aç
+alt tuş ayarları göster
+alt tuş ayarları nerede
+alt tuş ayarları
+alt tuş ayarları açılsın
+alt tuş ayarlarına gitmek istiyorum
+alt tuş ayarlarına girelim
+alt tuş ayarlarına girme
+alt tuş ayarlarına gitme
+alt tuş ayarlarına bakma
+alt tuş ayarları açma
+hareket ayarlarına gir
+hareket ayarlarına git
+hareket ayarlarına bak
+hareket ayarları aç
+hareket ayarları göster
+hareket ayarları nerede
+hareket ayarları
+hareket ayarları açılsın
+hareket ayarlarına gitmek istiyorum
+hareket ayarlarına girelim
+hareket ayarlarına girme
+hareket ayarlarına gitme
+hareket ayarlarına bakma
+hareket ayarları açma
+metin okuma ayarlarına gir
+metin okuma ayarlarına git
+metin okuma ayarlarına bak
+metin okuma ayarları aç
+metin okuma ayarları göster
+metin okuma ayarları nerede
+metin okuma ayarları
+metin okuma ayarları açılsın
+metin okuma ayarlarına gitmek istiyorum
+metin okuma ayarlarına girelim
+yazıyı sese çevirme ayarlarına gir
+yazıyı sese çevirme ayarlarına git
+yazıyı sese çevirme ayarlarına bak
+yazıyı sese çevirme ayarları aç
+metin okuma ayarlarına girme
+metin okuma ayarlarına gitme
+metin okuma ayarlarına bakma
+metin okuma ayarları açma
+tüm ses düzeyleri aç
+tüm ses düzeyleri göster
+tüm ses düzeyleri nerede
+tüm ses düzeyleri
+tüm ses düzeyleri açılsın
+bütün ses ayarlarına gir
+bütün ses ayarlarına git
+bütün ses ayarlarına bak
+bütün ses ayarları aç
+bütün ses ayarları göster
+bütün ses ayarları nerede
+bütün ses ayarları
+bütün ses ayarları açılsın
+bütün ses ayarlarına gitmek istiyorum
+tüm ses düzeyleri açma
+tüm ses düzeyleri gösterme
+bütün ses ayarlarına girme
+bütün ses ayarlarına gitme
+müziği devam ettir
+şarkıyı devam ettir
+çalmaya devam et
+videoyu devam ettir
+videoyu oynat
+müziği oynat
+kaldığı yerden devam et
+müziğe devam et
+müzik devam etsin
+müziği devam ettirme
+şarkıyı devam ettirme
+çalmaya devam etme
+videoyu devam ettirme
+müziği durdur
+şarkıyı durdur
+videoyu durdur
+müziğe ara ver
+müziği sustur
+müzik dursun
+video dursun
+şarkı dursun
+müzik kapansın
+müziği kapat
+şarkıyı kapat
+müziği kes
+şarkıyı kes
+müziği bitir
+müziği durdurma
+şarkıyı durdurma
+videoyu durdurma
+müziğe ara verme
+sonraki şarkı
+şarkıyı değiştir
+şarkıyı geç
+bir sonraki parça
+bu şarkıyı atla
+başka şarkı çal
+sıradaki şarkı
+sıradaki parçaya geç
+sonrakine geç
+bunu geç
+ileriki şarkı
+öbür şarkı
+değiştir şu şarkıyı
+şarkıyı değiştirme
+şarkıyı geçme
+bu şarkıyı atlama
+başka şarkı çalma
+önceki şarkı
+bir önceki parça
+şarkıyı başa sar
+şarkıyı baştan çal
+bir geri şarkı
+şarkıyı baştan başlat
+baştan çal
+şarkıyı başa sarma
+şarkıyı baştan çalma
+şarkıyı baştan başlatma
+ileri sar
+videoyu ileri sar
+şarkıyı ileri sar
+biraz ileri sar
+filmi ileri sar
+ileriye sar
+ileri sarma
+videoyu ileri sarma
+şarkıyı ileri sarma
+biraz ileri sarma
+geri sar
+videoyu geri sar
+şarkıyı geri sar
+biraz geri sar
+filmi geri sar
+geriye sar
+geri sarma
+videoyu geri sarma
+şarkıyı geri sarma
+biraz geri sarma
+bildirimleri göster
+bildirimlerimi aç
+bildirimleri gösterme
+bildirimlerimi açma
+hızlı ayarları aç
+hızlı ayarları göster
+hızlı ayarlar
+hızlı ayarları açma
+hızlı ayarları gösterme
+hızlı ayarları kapat
+hızlı ayarları kapatma
+ekranı aç
+ekranı uyandır
+telefonu uyandır
+ekranı yak
+ekranı açma
+ekranı uyandırma
+telefonu uyandırma
+ekranı yakma
+önceki uygulamaya geç
+önceki uygulamaya dön
+son uygulamaya dön
+bir önceki uygulamayı aç
+önceki uygulamaya geçme
+önceki uygulamaya dönme
+son uygulamaya dönme
+bir önceki uygulamayı açma
+arka planı temizle
+belleği temizle
+belleği boşalt
+telefonu rahatlat
+açık uygulamaları temizle
+bütün uygulamaları kapat
+açık uygulamaları kapat
+telefon kasıyor
+ram temizle
+telefonu hızlandır
+açık olan uygulamaları kapat
+tüm uygulamaları kapat
+arkada çalışanları kapat
+arka planı temizleme
+belleği temizleme
+belleği boşaltma
+telefonu rahatlatma
+satır atla
+yeni satır
+enter tuşuna bas
+satır atlama
+enter tuşuna basma
+son harfi sil
+bir harf sil
+son karakteri sil
+son yazdığımı sil
+harfi sil
+son harfi silme
+bir harf silme
+son karakteri silme
+son yazdığımı silme
+yapıştır
+buraya yapıştır
+yazıyı yapıştır
+metni yapıştır
+yapıştır buraya
+yapıştırma
+buraya yapıştırma
+yazıyı yapıştırma
+metni yapıştırma
+hepsini seç
+tümünü seç
+yazının tamamını seç
+bütün yazıyı seç
+hepsini seçme
+tümünü seçme
+yazının tamamını seçme
+bütün yazıyı seçme
+yazdığımı geri al
+son yazdığımı geri al
+yazıyı geri al
+yazdığımı geri alma
+son yazdığımı geri alma
+yazıyı geri alma
+en başa git
+sayfanın başına git
+en üste çık
+başa dön
+sayfanın üstüne çık
+en başa gitme
+sayfanın başına gitme
+en üste çıkma
+başa dönme
+en sona git
+sayfanın sonuna git
+en alta in
+sayfanın altına in
+sayfanın dibine in
+en sona gitme
+sayfanın sonuna gitme
+en alta inme
+sayfanın altına inme
+çağrıyı cevapla
+aramayı cevapla
+telefona cevap ver
+gelen aramayı aç
+çağrıyı aç
+telefonu cevapla
+aramayı aç
+aramayı kabul et
+çağrıyı kabul et
+telefonu aç arıyorlar
+çağrıya cevap ver
+aramaya cevap ver
+çağrıyı cevaplama
+aramayı cevaplama
+telefona cevap verme
+gelen aramayı açma
+çağrıyı reddet
+aramayı reddet
+çağrıyı kapat
+aramayı bitir
+görüşmeyi bitir
+görüşmeyi sonlandır
+aramayı sonlandır
+çağrıyı sonlandır
+telefonu yüzüne kapat
+konuşmayı bitir
+meşgule al
+aramayı meşgule at
+çağrıyı reddetme
+aramayı reddetme
+çağrıyı kapatma
+aramayı bitirme
+kendimi çekmek istiyorum
+ön kameraya geç
+kendi fotoğrafımı çek
+ön kamera ile fotoğraf çek
+ön kamera açılsın
+ön kameraya geçme
+kendi fotoğrafımı çekme
+ön kamera ile fotoğraf çekme
+video çek
+video kaydet
+video çekmek istiyorum
+video kamerasını aç
+video çekelim
+video kaydı başlat
+video çekeceğim
+video çekme
+video kaydetme
+video kamerasını açma
+video kaydı başlatma
+şimdi çek
+fotoğrafı şimdi çek
+şimdi çekme
+fotoğrafı şimdi çekme
+alarm listesini aç
+alarm listesini açma
+sayaç ne kadar kaldı
+tuş takımını aç
+telefon uygulamasını aç
+numara çevir
+numara gireceğim
+arama yapacağım
+numara çevirmek istiyorum
+birini arayacağım
+tuş takımını açma
+telefon uygulamasını açma
+numara çevirme
+indirilen dosyaları göster
+indirdiğim dosyalar
+indirdiğim dosyaları aç
+indirilen dosyaları gösterme
+indirdiğim dosyaları açma
+yeni kişi ekle
+rehbere kişi ekle
+rehbere numara ekle
+yeni numara kaydet
+yeni kişi kaydet
+kişi ekle
+yeni bir numara ekle
+rehbere birini kaydet
+numara kaydet
+kişi kaydetmek istiyorum
+yeni kişi ekleme
+rehbere kişi ekleme
+rehbere numara ekleme
+yeni numara kaydetme
+takvime etkinlik ekle
+yeni etkinlik oluştur
+takvime not ekle
+randevu ekle
+takvime randevu ekle
+takvime ekle
+toplantı ekle
+yeni randevu oluştur
+takvime kaydet
+yarına randevu ekle
+etkinlik ekle
+takvime randevu yaz
+randevu yaz
+takvime etkinlik ekleme
+yeni etkinlik oluşturma
+takvime not ekleme
+randevu ekleme
+yeni mesaj yazacağım
+yeni mesaj oluştur
+kısa mesaj göndereceğim
+mesaj göndermek istiyorum
+mesaj at
+sms gönder
+mesaj yazacağım
+mesaj atacağım
+mesaj yazmak istiyorum
+mesaj atmak istiyorum
+yeni mesaj oluşturma
+mesaj atma
+sms gönderme
+duvar kağıdı seç
+yeni duvar kağıdı seçmek istiyorum
+duvar kağıdı değiştir
+duvar kağıdını değiştir
+arka plan resmi seç
+duvar kağıdı seçme
+duvar kağıdı değiştirme
+duvar kağıdını değiştirme
+arka plan resmi seçme
+ses kaydı yapacağım
+ses kaydetmek istiyorum
+ses kaydı uygulamasını aç
+ses kaydı al
+ses kaydı başlat
+sesimi kaydet
+ses kaydet
+ses kaydı alacağım
+ses kaydına başla
+sesimi kaydetmek istiyorum
+ses kaydı uygulamasını açma
+ses kaydı alma
+ses kaydı başlatma
+sesimi kaydetme
+güncelleme var mı
+telefonu güncelle
+yeni güncelleme gelmiş mi
+sistem güncellemesi var mı
+telefonu güncelleme
+ekran on beş saniyede kapansın
+ekran süresini on beş saniye yap
+ekran kapanma süresini on beş saniye yap
+ekran on beş saniye açık kalsın
+ekran on beş saniye sonra kapansın
+ekran kapanma süresi on beş saniye olsun
+ekran süresini on beş saniye yapma
+ekran kapanma süresini on beş saniye yapma
+ekran otuz saniyede kapansın
+ekran süresini otuz saniye yap
+ekran yarım dakikada kapansın
+ekran otuz saniye açık kalsın
+ekran otuz saniye sonra kapansın
+ekran kapanma süresi otuz saniye olsun
+ekran süresini otuz saniye yapma
+ekran bir dakikada kapansın
+ekran süresini bir dakika yap
+ekran kapanma süresini bir dakika yap
+ekran bir dakika açık kalsın
+ekran bir dakika sonra kapansın
+ekran kapanma süresi bir dakika olsun
+ekran süresini bir dakika yapma
+ekran kapanma süresini bir dakika yapma
+ekran iki dakikada kapansın
+ekran süresini iki dakika yap
+ekran kapanma süresini iki dakika yap
+ekran iki dakika açık kalsın
+ekran iki dakika sonra kapansın
+ekran kapanma süresi iki dakika olsun
+ekran süresini iki dakika yapma
+ekran kapanma süresini iki dakika yapma
+ekran beş dakikada kapansın
+ekran süresini beş dakika yap
+ekran kapanma süresini beş dakika yap
+ekran beş dakika açık kalsın
+ekran beş dakika sonra kapansın
+ekran kapanma süresi beş dakika olsun
+ekran süresini beş dakika yapma
+ekran kapanma süresini beş dakika yapma
+ekran on dakikada kapansın
+ekran süresini on dakika yap
+ekran kapanma süresini on dakika yap
+ekran on dakika açık kalsın
+ekran on dakika sonra kapansın
+ekran kapanma süresi on dakika olsun
+ekran süresini on dakika yapma
+ekran kapanma süresini on dakika yapma
+ekran otuz dakikada kapansın
+ekran süresini otuz dakika yap
+ekran yarım saatte kapansın
+ekran otuz dakika açık kalsın
+ekran yarım saat açık kalsın
+ekran çabuk kapanıyor
+ekran kapanma süresi otuz dakika olsun
+ekran süresini otuz dakika yapma
+yazılar küçük olsun
+yazılar çok büyük
+yazıları küçük yap
+yazıları küçük
+yazıları küçük yapma
+yazıları normal yap
+yazı boyutunu normale döndür
+yazılar normal boyutta olsun
+yazılar eski haline dönsün
+yazı boyutunu sıfırla
+yazıları normal yapma
+yazı boyutunu normale döndürme
+yazı boyutunu sıfırlama
+yazılar büyük olsun
+yazıları okuyamıyorum
+yazılar çok küçük
+yazılar büyüsün
+yazıları göremiyorum
+yazılar küçük kalıyor
+daha büyük yazı istiyorum
+harfler çok küçük
+harfler küçük
+yazıları en büyük yap
+yazılar kocaman olsun
+yazı boyutunu en büyük yap
+yazılar en büyük olsun
+yazıları en büyük yapma
+yazı boyutunu en büyük yapma
+zil sesini aç
+zil sesini yükselt
+zil sesini artır
+telefonun zil sesini aç
+telefonun çaldığını duymuyorum
+zil sesi az
+zil sesini açma
+zil sesini artırma
+telefonun zil sesini açma
+zil sesini kıs
+zil sesini azalt
+zil çok yüksek
+zil sesi çok yüksek
+telefonun zil sesini kıs
+zil sesini kısma
+zil sesini azaltma
+telefonun zil sesini kısma
+zil sesini sonuna kadar aç
+zil sesini en yüksek yap
+zil sesi en yüksek olsun
+zil sesini sonuna kadar açma
+zil sesini en yüksek yapma
+zil sesini yarıya indir
+zil sesini orta yap
+zil sesini yarı yap
+zil sesini yarıya indirme
+zil sesini orta yapma
+zil sesini yarı yapma
+alarm sesini aç
+alarm sesini yükselt
+alarm sesini artır
+alarmı duymuyorum
+alarm sesi az
+alarm sesini açma
+alarm sesini artırma
+alarm sesini kıs
+alarm sesini azalt
+alarm sesi çok yüksek
+alarm sesini kısma
+alarm sesini azaltma
+alarm sesini sonuna kadar aç
+alarm sesini en yüksek yap
+alarm sesini en sona getir
+alarm sesi en yüksek olsun
+alarm sesini sonuna kadar açma
+alarm sesini en yüksek yapma
+alarm sesini en sona getirme
+alarm sesini yarıya indir
+alarm sesini orta yap
+alarm sesini yarıya indirme
+alarm sesini orta yapma
+bildirim sesini aç
+bildirim sesini yükselt
+bildirim sesini artır
+bildirimleri duymuyorum
+bildirim sesini açma
+bildirim sesini artırma
+bildirim sesini kıs
+bildirim sesini azalt
+bildirim sesi çok yüksek
+bildirim sesini kısma
+bildirim sesini azaltma
+bildirim sesini sonuna kadar aç
+bildirim sesini en yüksek yap
+bildirim sesini sonuna kadar açma
+bildirim sesini en yüksek yapma
+bildirim sesini kapat
+bildirimleri sessize al
+bildirimler ses çıkarmasın
+bildirim sesi istemiyorum
+bildirimleri sustur
+bildirim sesi çıkmasın
+bildirim sesini kapatma
+bildirimleri sessize alma
+bildirimleri susturma
+görüşme sesini aç
+görüşme sesini yükselt
+arama sesini yükselt
+karşıdakinin sesini yükselt
+karşıdakinin sesi az geliyor
+görüşme sesini açma
+görüşme sesini kıs
+görüşme sesini azalt
+arama sesini kıs
+görüşme sesini kısma
+görüşme sesini azaltma
+arama sesini kısma
+görüşme sesini sonuna kadar aç
+görüşme sesini en yüksek yap
+görüşme sesini sonuna kadar açma
+görüşme sesini en yüksek yapma
+telefonu titremeye al
+titreme moduna geç
+telefonu titremeye alma
+titreme moduna geçme
+sesli moda geç
+sesli moda al
+telefonu sesli yap
+sessiz moddan çık
+sessizi kapat
+telefonun sesini geri aç
+sessiz modu kapat
+telefon sesli olsun
+sesli moda geçme
+sesli moda alma
+telefonu sesli yapma
+sessiz moddan çıkma
+zil sesini kapat
+zil sesi istemiyorum
+telefon sessiz olsun
+zil sesini kapatma
+bugünün tarihi ne
+bugün ayın kaçı
+tarihi söyle
+bugün tarih ne
+bugün ne tarih
+ayın kaçındayız
+bugünün tarihini söyle
+tarih ne
+bugünkü tarih ne
+bugünkü tarihi söyle
+bugünün tarihi nema
+bugünün tarihi neme
+tarihi söyleme
+bugün tarih nema
+bugün günlerden ne
+bugün hangi gün
+günlerden ne
+bugün günlerden hangisi
+günü söyle
+bugün cuma mı
+bugün pazartesi mi
+bugün pazar mı
+bugün günlerden nema
+bugün günlerden neme
+günlerden nema
+günlerden neme
+bu yıl kaç
+yıl kaç
+hangi yıl
+bu yıl kaçma
+yıl kaçma
+hangi yılma
+bu ay hangi ay
+şu an hangi ay
+yarın günlerden ne
+yarın hangi gün
+yarın ayın kaçı
+yarın ne günü
+yarın hangi güne denk geliyor
+yarının tarihi ne
+yarın ayın kaçı oluyor
+yarın günlerden nema
+yarın günlerden neme
+yarın ne günüme
+yarının tarihi nema
+dün günlerden neydi
+dün hangi gündü
+dün ne günüydü
+dünün tarihi neydi
+bu hafta kaçıncı hafta
+yılın kaçıncı haftası
+yılbaşına kaç gün kaldı
+yılbaşına ne kadar var
+yeni yıla kaç gün var
+yılbaşı ne zaman
+yeni yıla ne kadar kaldı
+yıl sonuna kaç gün var
+yılbaşına ne kadar varma
+yeni yıla kaç gün varma
+yıl sonuna kaç gün varma
+telefon kaç derece
+pil sıcaklığı kaç
+telefonun sıcaklığı ne
+telefon ısındı mı
+telefon sıcak mı
+pil kaç derece
+telefon çok ısındı mı
+telefon neden sıcak
+pil sıcak mı
+telefonun derecesi kaç
+cihaz sıcaklığı ne
+telefon ısındı mı çok
+pil sıcaklığı kaçma
+telefonun sıcaklığı nema
+telefonun sıcaklığı neme
+telefonun derecesi kaçma
+pil sağlığı nasıl
+batarya sağlığı nasıl
+pil sağlam mı
+pil sağlığı kaç
+pil bozuk mu
+pil sağlığı kaçma
+pil voltajı kaç
+pil gerilimi kaç
+pil voltajı kaçma
+pil gerilimi kaçma
+telefon şarj oluyor mu
+şarj oluyor mu
+şarj doluyor mu
+şarj kablosu takılı mı
+ne kadar boş alan var
+telefonda ne kadar yer var
+boş hafıza ne kadar
+depolama doldu mu
+boş yer var mı
+ne kadar yerim kaldı
+hafızada ne kadar yer var
+telefon doldu mu
+telefonda boş alan kaldı mı
+boş alan ne kadar
+ne kadar boş alan varma
+telefonda ne kadar yer varma
+hafızada ne kadar yer varma
+ne kadar yer dolu
+ne kadar yer kullanıyorum
+ne kadar boş bellek var
+boş ram ne kadar
+kullanılabilir bellek ne kadar
+bellekte ne kadar yer var
+boşta ne kadar bellek var
+boşta ne kadar ram var
+ne kadar boş bellek varma
+bellekte ne kadar yer varma
+boşta ne kadar bellek varma
+boşta ne kadar ram varma
+toplam bellek ne kadar
+telefonun belleği ne kadar
+hangi ağa bağlıyım
+hangi internete bağlıyım
+bağlı olduğum ağ hangisi
+wifi adı ne
+hangi internete bağlandım
+nereye bağlıyım
+wifi adı nema
+wifi adı neme
+ip adresim ne
+yerel ağ adresim ne
+ağ adresimi söyle
+ip adresini söyle
+ip adresi ne
+ip adresim kaç
+ip adresim nema
+ip adresim neme
+yerel ağ adresim nema
+yerel ağ adresim neme
+internet var mı
+internete bağlı mıyım
+internet bağlantısı var mı
+internet çalışıyor mu
+internet bağlı mı
+internete bağlı mı
+internet geliyor mu
+internet kesik mi
+hangi android sürümü var
+android sürümü kaç
+telefonun sürümü ne
+android kaç
+kaçıncı android bu
+android versiyonu ne
+hangi android sürümü varma
+android sürümü kaçma
+telefonun sürümü nema
+telefonun sürümü neme
+sistem sürümü ne
+yazılım sürümü kaç
+sistem versiyonu ne
+yazılım versiyonu ne
+sistem sürümü nema
+sistem sürümü neme
+yazılım sürümü kaçma
+sistem versiyonu nema
+güvenlik güncellemesi hangi tarihli
+telefonun modeli ne
+bu telefon hangi model
+hangi telefonu kullanıyorum
+telefonum hangi model
+telefonun markası ne
+telefonun adı ne
+bu telefonun modeli ne
+bu hangi telefon
+telefonun modeli nedir
+telefonun modeli nema
+telefonun modeli neme
+telefonun markası nema
+telefonun markası neme
+telefon ne zamandır açık
+telefon kaç saattir açık
+ne zamandır kapanmadı
+telefon ne kadar süredir açık
+telefon en son ne zaman açıldı
+telefon kaç gündür açık
+ekranın boyutu ne
+ekran kaça kaç
+ekranın boyutu nema
+ekranın boyutu neme
+ekran kaça kaçma
+parlaklık yüzde kaç
+parlaklık kaçta
+ekran parlaklığı ne kadar
+parlaklık seviyesi ne
+parlaklık ne kadar
+ekran parlaklığı kaç
+parlaklık yüzde kaçma
+parlaklık seviyesi nema
+parlaklık seviyesi neme
+ekran parlaklığı kaçma
+ses yüzde kaç
+ses kaçta
+ses seviyesi ne kadar
+ses düzeyi kaç
+ses ne kadar
+ses seviyesi kaç
+sesin seviyesi ne
+ses yüzde kaçma
+ses düzeyi kaçma
+ses seviyesi kaçma
+sesin seviyesi nema
+kaç uygulama yüklü
+telefonda kaç uygulama var
+kaç tane uygulamam var
+toplam kaç uygulama var
+kaç uygulamam var
+telefonda kaç uygulama varma
+kaç tane uygulamam varma
+toplam kaç uygulama varma
+kaç uygulamam varma
+sıradaki alarm ne zaman
+alarm saat kaçta çalacak
+kurulu alarm var mı
+alarm kurulu mu
+sonraki alarm ne zaman
+alarm kaçta
+alarm kaça kurulu
+yarın alarm kurulu mu
+yarın sabah alarm var mı
+telefon sessizde mi
+zil modu ne
+telefon sesli mi
+telefon sessiz modda mı
+telefonun sesi açık mı
+zil modu nema
+zil modu neme
+hangi operatörü kullanıyorum
+hattım hangi operatör
+sim kart takılı mı
+hangi hattı kullanıyorum
+hattım ne
+operatör ne
+hattım nema
+hattım neme
+operatör nema
+operatör neme
+işlemci sıcaklığı kaç
+işlemci kaç derece
+işlemci ısındı mı
+işlemci sıcak mı
+işlemci sıcaklığı kaçma
+zar at
+bir zar at
+zar atar mısın
+bana zar at
+zar salla
+zar atalım
+zar atma
+bir zar atma
+bana zar atma
+zar sallama
+çift zar at
+iki zar at
+iki tane zar salla
+çift zar atma
+iki zar atma
+iki tane zar sallama
+yazı tura at
+yazı mı tura mı
+yazı tura atalım
+havaya para at
+yazı tura
+para at yazı mı tura mı
+yazı tura yap
+yazı tura atar mısın
+yazı tura atma
+havaya para atma
+yazı tura yapma
+rastgele bir sayı söyle
+bir sayı tut
+rastgele sayı seç
+yüze kadar bir sayı söyle
+bana bir sayı söyle
+bir sayı seç
+rastgele sayı ver
+aklından bir sayı tut
+kafandan bir sayı söyle
+rastgele bir sayı söyleme
+bir sayı tutma
+rastgele sayı seçme
+yüze kadar bir sayı söyleme
+evet mi hayır mı
+sence yapayım mı
+benim yerime karar ver
+karar veremiyorum
+yapayım mı yapmayayım mı
+evet ya da hayır de
+sen karar ver
+benim yerime karar verme
+evet ya da hayır deme
+sen karar verme
+merhaba
+selam
+selamlar
+hey
+merhabalar
+selam asistan
+günaydın
+hayırlı sabahlar
+sana da günaydın
+iyi geceler
+iyi uykular
+ben yatıyorum
+iyi geceler sana
+yatıyorum ben
+iyi akşamlar
+hayırlı akşamlar
+nasılsın
+ne haber
+naber
+iyi misin
+keyfin nasıl
+nasıl gidiyor
+nasılsın bugün
+merhaba nasılsın
+günün nasıl geçiyor
+selam nasılsın
+teşekkür ederim
+teşekkürler
+sağ ol
+eline sağlık
+çok teşekkürler
+teşekkür ederim sana
+sağ olasın
+çok teşekkür ederim
+eyvallah
+sağ olma
+adın ne
+senin adın ne
+ismin ne
+sen kimsin
+kimsin sen
+ismini söyle
+adını söyle
+sana ne diyeyim
+adın nema
+adın neme
+senin adın nema
+senin adın neme
+neler yapabilirsin
+ne yapabiliyorsun
+ne işe yararsın
+hangi komutları biliyorsun
+bana yardım et
+neler yapıyorsun
+neler biliyorsun
+komutları söyle
+bana neler yapabilirsin
+bana yardım eder misin
+yardım et
+bana yardım etme
+komutları söyleme
+yardım etme
+internetsiz çalışıyor musun
+internet gerekiyor mu
+internet olmadan çalışır mısın
+beni duyuyor musun
+orada mısın
+dinliyor musun
+burada mısın
+sana söylüyorum
+ama sana söylüyorum
+sana diyorum
+duyuyor musun beni
+sesimi duyuyor musun
+aferin
+bravo
+harikasın
+çok iyisin
+güzel iş
+tebrikler
+çok güzel oldu
+özür dilerim
+kusura bakma
+pardon
+görüşürüz
+hoşça kal
+güle güle
+kendine iyi bak
+sonra görüşürüz
+hoşça kal asistan
+hoşça kalma
+kendine iyi bakma
+hava durumu
+hava nasıl
+bugün hava nasıl olacak
+yağmur yağacak mı
+hava kaç derece
+bugün yağmur var mı
+hava durumunu göster
+havaya bak
+bugünkü hava
+dışarıda hava nasıl
+hava durumuma
+hava durumunu gösterme
+havaya bakma
+yarın hava nasıl olacak
+yarın yağmur var mı
+yarınki hava durumu
+yarın hava nasıl
+yarın hava kaç derece
+yarın yağmur yağar mı
+yarın hava durumu
+yarın kar yağacak mı
+yarınki hava durumuma
+yarın hava durumuma
+haberleri göster
+son dakika haberleri
+bugün haberlerde ne var
+gündemde ne var
+haberlere bak
+son haberler
+haberleri aç
+haberler ne
+gündem ne
+haberleri gösterme
+bugün haberlerde ne varma
+gündemde ne varma
+haberlere bakma
+döviz ne kadar oldu
+döviz kurlarını göster
+döviz kurlarını gösterme
+dolar kaç lira
+dolar ne kadar
+dolar kuru
+dolar kaç oldu
+bugün dolar kaç lira
+dolar bugün ne kadar
+dolar ne oldu
+dolar kuruma
+euro kaç lira
+euro ne kadar
+euro kuru
+euro kaç oldu
+bugün euro kaç lira
+euro kuruma
+altın fiyatları
+gram altın ne kadar
+altın kaç lira
+çeyrek altın ne kadar
+altın ne kadar
+bugün altın kaç lira
+altın fiyatlarına bak
+altın fiyatlarına bakma
+bugün hangi maçlar var
+maç sonuçları
+bugünkü maçlar
+bu akşam maç var mı
+bugün maç var mı
+maçlar kaç kaç
+maç kaçta
+maç kaç kaç
+akşam kimin maçı var
+bugün hangi maçlar varma
+maçlar kaç kaçma
+maç kaç kaçma
+akşam kimin maçı varma
+puan durumu
+lig sıralaması
+süper lig puan durumu
+ligde kim birinci
+puan tablosu
+ligde durum ne
+süper lig sıralaması
+süper ligde kim önde
+puan durumuma
+süper lig puan durumuma
+ligde durum nema
+ligde durum neme
+nöbetçi eczane
+açık eczane var mı
+bu gece hangi eczane açık
+yakında açık eczane var mı
+nöbetçi eczane nerede
+nöbetçi eczane hangisi
+namaz vakitleri
+ezan ne zaman okunacak
+ezan saati
+akşam ezanı kaçta
+namaz kaçta
+ezana ne kadar var
+akşam namazı kaçta
+ezan kaçta okunuyor
+bugün ezan kaçta
+namaz saatleri
+ezan vakitleri
+ezan saatime
+ezana ne kadar varma
+trafik nasıl
+yol durumu nasıl
+trafik yoğun mu
+yollar açık mı
+trafik var mı
+yollar kalabalık mı
+trafiğe bak
+trafiğe bakma
+son depremler
+deprem mi oldu
+az önce deprem oldu mu
+deprem oldu mu
+nerede deprem oldu
+deprem haberleri
+hangi filmler vizyonda
+televizyonda ne var
+bu akşam televizyonda ne var
+yayın akışı
+televizyonda bugün ne var
+bu akşam hangi dizi var
+televizyon programı
+televizyonda ne varma
+bu akşam televizyonda ne varma
+televizyonda bugün ne varma
+bu akşam hangi dizi varma
+benzin kaç lira
+benzin fiyatları
+akaryakıt fiyatları
+bugün benzin kaç lira
+benzin ne kadar
+mazot kaç lira
+burç yorumları
+burçlara bak
+burçlara bakma
+yemek tarifi bul
+kolay yemek tarifleri
+akşama ne yapsam
+ne yemek yapayım
+bana yemek tarifi ver
+akşama ne yemek yapsam
+yemek tarifi bulma
+bana yemek tarifi verme
+yakınlarda restoran var mı
+yakındaki restoranlar
+nerede yemek yiyebilirim
+yakında nerede yemek yenir
+yakındaki lokantalar
+açık lokanta var mı
+resmi tatiller ne zaman
+bayram ne zaman
+sıradaki tatil ne zaman
+bayrama kaç gün var
+bayrama ne kadar kaldı
+bu yıl tatiller ne zaman
+bayrama kaç gün varma
+kapatma
+açma
+durdurma
+gösterme
+istemiyorum

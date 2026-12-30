@@ -1,0 +1,61 @@
+# Zor liste: motor yazıldıktan sonra eklendi, ilk sonuç 49/60. Devrik, uzun ve oda konuşmaları.
+aç şu feneri | TORCH on
+kapat artık şu ışığı | TORCH off
+feneri yaksana bir | TORCH on
+rica etsem feneri açar mısın | TORCH on
+bir zahmet sesi kıs | VOLUME_DOWN
+kıs şunun sesini | VOLUME_DOWN
+sesi biraz daha kısabilir misin lütfen | VOLUME_DOWN
+sesin çıkmıyor | VOLUME_UP
+sesi yüz yap | VOLUME_SET 100
+sesi yüzde ona çek | VOLUME_SET 10
+parlaklığı biraz arttırsana | BRIGHTNESS_UP
+ekran karanlık | BRIGHTNESS_UP
+ekranı biraz karart | BRIGHTNESS_DOWN
+wifi açık mı | -
+wifi'yi aç bluetooth'u kapat | WIFI on; BLUETOOTH off
+internete bağlan | WIFI on
+kaç yüzde şarjım kaldı | BATTERY
+şarj durumu nedir | BATTERY
+telefonun şarjı kaç | BATTERY
+saat kaç söyler misin | TIME
+ekran görüntüsü alsana | SCREENSHOT
+ana menüye dön | HOME
+geri | BACK
+mesajlarıma bak | OPEN com.android.messaging
+rehberi göster | OPEN com.android.contacts
+müzik çalar mısın | OPEN org.lineageos.twelve
+instagram'a girsene | APP instagram
+youtube'a girip aşağı kaydır | APP youtube; SCROLL asagi
+sola kaydır | SCROLL sola
+ikinci numaraya bas | TAP 2
+iptal'e dokunuver | TAP iptal
+kırk beş dakika sonra uyandır beni | TIMER 2700
+bir dakika tut | TIMER 60
+iki saat sonra hatırlat | TIMER 7200
+sabah altıya alarm kur | ALARM 6:00
+öğlen ikide alarm kur | ALARM 14:00
+yarın sabah sekize çeyrek kala uyandır | ALARM 7:45
+gece on bire alarm kur | ALARM 23:00
+saat dokuz buçukta uyandır | ALARM 9:30
+ekranı aç kapat | -
+ses kaydını aç | RUN kaydedici
+ışıkları açık unutmuşsun | -
+televizyonun sesini kıs | -
+sesini çok seviyorum | -
+kamera çok pahalıymış | -
+şarj aletini getir | -
+yüzde elli indirim var | -
+uçak yedide kalkıyor | -
+telefonu bana ver | -
+telefonu kapat dedim ona | -
+saati kaybettim | -
+geri zekalı | -
+hesabı alabilir miyiz | -
+sayfayı çevir | -
+beni yarın ara | -
+fotoğraflar çok güzel çıkmış | -
+arabanın ışığını kapat | -
+çocuğu yedide uyandır | -
+radyoda ne çalıyor | -
+ayarları bozulmuş | -

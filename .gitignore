@@ -1,0 +1,13 @@
+*.log
+.DS_Store
+.env
+.env.local
+
+# Android signing
+flutter_app/android/key.properties
+*.jks
+*.keystore
+
+# Golden test leftovers
+flutter_app/tool/failures/
+flutter_app/test/failures/

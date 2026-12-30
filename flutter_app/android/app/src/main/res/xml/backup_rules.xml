@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- fullBackupContent rules for Android <=11 -->
+<!--
+  The Gemini key is bound to this phone. The Flutter file may still hold keys of the
+  gateway that older versions contained.
+-->
+<full-backup-content>
+    <include domain="sharedpref" path="." />
+    <exclude domain="sharedpref" path="FlutterSharedPreferences.xml" />
+    <exclude domain="sharedpref" path="assistant_secrets.xml" />
+</full-backup-content>

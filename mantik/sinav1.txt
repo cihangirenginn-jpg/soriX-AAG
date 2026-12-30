@@ -1,0 +1,89 @@
+kayınvalidem aramış görmemişim bile|zilac;zilson;bildirimgecmis
+hoca vaaza başladı telefon ötmesin|sessizzil;v.kapat;titresim;rahatsiz.on
+cebimde sallansın ama ses çıkarmasın|titresim
+toplantım bitti arayanı duyayım|normalzil;zilac;rahatsiz.off
+sabah uyanamadım alarm çok cılız|alarmac;alarmson
+alarm beni yataktan zıplatıyor|alarmkis
+her mesajda çın çın ötüyor bıktım|bildirimsus;bildirimkis;rahatsiz.on
+az önce bir bildirim kaydı okuyamadan gitti|bildirimgecmis
+karanlıkta ekrana bakmaktan gözlerim kızardı|geceisigi.on;parlak.azalt;karanlik.on
+sinemadayım ekran millete vuruyor|parlak.azalt;karanlik.on;sessizzil
+sahilde ekranda bir halt göremiyorum|parlak.artir
+otogardayım priz bulamadım|tasarruf.on
+kapının kilidini tutturamıyorum karanlıkta|fener.on
+ışık boşuna yanıyor telefonda|fener.off
+internetim bitmek üzere ayın yirmisi daha|veritasarruf.on;verikullanim
+hostes telefonları kapatın dedi|ucak.on;kapat
+bavulları bekliyoruz artık hattım gelsin|ucak.off
+babamın gözleri bozuk ekranı okuyamıyor|yazibuyuk;yazicokbuyuk
+bu harfler çocuk kitabı gibi kocaman|yazikucuk
+iki saatlik sınava çalışacağım kimse bulaşmasın|rahatsiz.on
+yan yatınca film de yan yatıyor|dondurme.off
+klibi geniş ekranda seyredeyim|dondurme.on
+arabanın teybine telefonu tanıtayım|bluetooth.on;bluetoothayar;eslestir
+içim şişti bu şarkıdan|sonraki
+bir evvelki parçaya geç|onceki
+kapı çaldı dizi beklesin|duraklat
+çayımı aldım kaldığım yerden sürsün|oynat
+sunucu fısıldıyor sanki|v.ac
+komşu duvara vurdu yine|v.kis;v.kapat
+elim yandı telefondan|pilsicaklik;islemcisicak
+bu oyunu indirsem telefon kaldırır mı yer var mı|bosalan;depolama
+kılıf bakıyorum telefonun adı neydi|model;hakkinda
+şarj aletini evde unuttum yeter mi bu|pil;pilkullanim;tasarruf.on
+telefon eskidi pil tutmuyor sanki|pilsaglik;pilkullanim
+şarja taktım ama doluyor mu bilmiyorum|sarjoluyormu;pil
+sandalet mi giysem bot mu|web.hava
+yarın sahile insek üşür müyüz|web.yarinhava
+bozdurmak istiyorum yeşillikleri dolar nasıl|web.dolar;web.doviz
+sünnete çeyrek götüreceğiz|web.altin
+depoyu dolduracağım ne tutar şimdi|web.benzin
+babamın tansiyon hapı bitti saat gece iki|web.eczane
+köprü kilit midir şimdi|web.trafik
+bizimkiler kaç attı|web.mac
+şampiyonluk yarışında neredeyiz|web.puan
+su bardağı titredi yer mi oynadı|web.deprem
+dolapta kabak var ne yapabilirim|web.tarif
+akşam ezanına ne kaldı|web.namaz
+dünyada neler oluyor bakayım|web.haber
+karnım aç dışarıda ne yesek buralarda|web.restoran
+akşam film izlemeye gitsek ne oynuyor|web.sinema
+bu gece hangi dizi var|web.televizyon
+yıldızlar bugün benim için ne diyor|web.burc
+uzun hafta sonu ne zaman var|web.resmitatil
+sabah beni kaçta dürteceksin|alarmlar;siradakialarm
+bembeyaz ekran gözümü deliyor|karanlik.on;parlak.azalt;geceisigi.on
+misafirlikteyim onların internetine gireyim|wifi.on;wifiayar
+arkadaşım benim internetimden girsin|hotspot;hotspot.on
+hangi modeme girmişim ben|agadi
+sayfalar açılmıyor internet kopuk mu|internetvarmi
+taksici beni bulamıyor haritada|konum.on
+kimse takip edemesin beni|konum.off;konumayar
+ekrandaki tarifi resim yapayım|goruntu
+anneannemin masalını kaydedeyim|kaydedici
+şu alet kaplumbağaya döndü|arkaplan
+kendi yüzümü çekeyim|selfie
+çocuk yürüyor hemen filme alayım|videocek
+yeni tanıştığım birinin numarasını yazayım|yenikisi
+indirdiğim fatura nereye gitti|indirilenler
+karar veremiyorum gideyim mi gitmeyeyim mi|evethayir
+halam ameliyat oldu|-
+bu sene kış erken geldi|-
+çorabımın teki yok|-
+hadi sofraya oturun|-
+fatura ödenmiş mi hanım|-
+dün gece rüyamda dedemi gördüm|-
+kedi koltuğu tırmalamış|-
+kahveyi az şekerli yap|-
+müdür bugün çok sinirliydi|-
+berbere gidip geleceğim|-
+radyodaki şarkıyı annem çok severdi|-
+kombi yine arıza verdi|-
+pilli oyuncak almış çocuğa|-
+bileti dün almıştım|-
+camları silmek lazım|-
+okulun duvarı yıkılmış|-
+ekmek almayı unuttum|-
+sen haklıydın galiba|-
+bulaşık makinesi çok ses çıkarıyor|-
+güneşin altında çok kaldım|-

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screen_service_label">soriX-AAG ekran kontrolü</string>
+    <string name="screen_service_description">Sohbet sırasında asistanın açık uygulamayı okumasını, dokunmasını ve yazmasını sağlar. Ekrandaki yazılar, ayrıca izin verirsen ekran görüntüsü de, Google Gemini\'ye gönderilir.</string>
+</resources>

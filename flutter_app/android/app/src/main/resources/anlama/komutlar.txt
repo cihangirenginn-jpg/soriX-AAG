@@ -1,0 +1,256 @@
+# The commands of the assistant. One per line: kind | id | what to run | answer | example phrases, separated by ;
+# T: switch. "what to run" is: on command >> off command >> command that prints the state >> the text it prints when on.
+#    The examples are names. On, off and "is it on" are made from them. A whole sentence starts with + for on, - for off.
+# P: a page of the settings, by intent action. The examples are names of the page.
+# S: shell command. I: information, see CatalogActions. A: a fixed answer. W: search on the internet. V: volume, stream:change.
+# Only constants belong here. Text the user said never becomes part of a command.
+T|dondurme|settings put system accelerometer_rotation 1 >> settings put system accelerometer_rotation 0 >> settings get system accelerometer_rotation >> 1|Ekran döndürme|ekran döndürmeyi;otomatik döndürmeyi;ekranın dönmesini;yan çevirmeyi;otomatik ekran döndürme;ekranı kendiliğinden döndürmeyi;-ekran dönmesin;-ekran yan dönmesin;+ekran dönsün;+ekranı otomatik döndür
+T|karanlik|cmd uimode night yes >> cmd uimode night no >> cmd uimode night >> yes|Karanlık tema|karanlık modu;karanlık temayı;koyu temayı;koyu modu;siyah temayı;gece temasını;siyah modu;gece modunu;koyu görünümü;karanlık görünümü;-aydınlık temaya geç;-beyaz temaya geç;-açık temaya geç;+her şey karanlık görünsün
+T|tasarruf|cmd power set-mode 1 >> cmd power set-mode 0 >> settings get global low_power >> 1|Pil tasarrufu|pil tasarrufunu;güç tasarrufunu;tasarruf modunu;batarya tasarrufunu;şarj tasarrufunu;şarj koruma modunu;pil koruma modunu;+pili koru;+şarj çabuk bitmesin
+T|rahatsiz|cmd notification set_dnd priority >> cmd notification set_dnd off >> settings get global zen_mode >> 1|Rahatsız etme|rahatsız etme modunu;rahatsız etmeyin modunu;rahatsız etme özelliğini;rahatsız edilmeme modunu;rahatsız etmeme modunu;sakin modu;+kimse beni rahatsız etmesin;+beni rahatsız etme;+beni rahatsız etmesinler;+rahatsız edilmek istemiyorum
+T|konum|cmd location set-location-enabled true >> cmd location set-location-enabled false >> cmd location is-location-enabled >> true|Konum|konumu;konum servisini;konum hizmetini;konum bilgisini;gps;yer bilgisini;konum özelliğini;konum takibini
+T|nfc|svc nfc enable >> svc nfc disable >> dumpsys nfc 2>/dev/null | sed -n 's/.*mState=//p' | head -1 >> on|Temassız özellik|temassız özelliği;temassız ödemeyi;nfc;nfc özelliğini;temas özelliğini;temaslı ödemeyi
+T|otoparlak|settings put system screen_brightness_mode 1 >> settings put system screen_brightness_mode 0 >> settings get system screen_brightness_mode >> 1|Otomatik parlaklık|otomatik parlaklığı;uyarlanabilir parlaklığı;akıllı parlaklığı;parlaklığın kendi ayarlanmasını;otomatik ışık ayarını;parlaklık otomatiğini;+parlaklık kendi ayarlansın
+T|geceisigi|settings put secure night_display_activated 1 >> settings put secure night_display_activated 0 >> settings get secure night_display_activated >> 1|Gece ışığı|gece ışığını;mavi ışık filtresini;göz koruma modunu;göz korumayı;sarı ekranı;sarı ışığı;gece ekranını;göz yormayan ekranı;+gece ışığını yak;-gece ışığını söndür
+T|ekstrakarart|settings put secure reduce_bright_colors_activated 1 >> settings put secure reduce_bright_colors_activated 0 >> settings get secure reduce_bright_colors_activated >> 1|Ekstra karartma|ekstra karartmayı;ekstra loş özelliğini;fazladan karartmayı;ekstra karartma özelliğini
+T|terscevir|settings put secure accessibility_display_inversion_enabled 1 >> settings put secure accessibility_display_inversion_enabled 0 >> settings get secure accessibility_display_inversion_enabled >> 1|Renkleri ters çevirme|renkleri ters çevirmeyi;ters renkleri;negatif renkleri;ters renk modunu;+renkleri ters çevir;-renkleri düzelt
+T|siyahbeyaz|settings put secure accessibility_display_daltonizer 0 && settings put secure accessibility_display_daltonizer_enabled 1 >> settings put secure accessibility_display_daltonizer_enabled 0 >> settings get secure accessibility_display_daltonizer_enabled >> 1|Siyah beyaz ekran|siyah beyaz ekranı;siyah beyaz modu;gri ekranı;renksiz modu;gri modu;gri tonlamayı;+ekranı siyah beyaz yap;-ekranı renkli yap
+T|dokunmasesi|settings put system sound_effects_enabled 1 >> settings put system sound_effects_enabled 0 >> settings get system sound_effects_enabled >> 1|Dokunma sesleri|dokunma seslerini;dokunma sesini;tıklama seslerini;tıklama sesini;-dokununca ses çıkmasın;-tuşlara basınca ses çıkmasın
+T|dokunmatitresim|settings put system haptic_feedback_enabled 1 >> settings put system haptic_feedback_enabled 0 >> settings get system haptic_feedback_enabled >> 1|Dokunma titreşimi|dokunma titreşimini;dokununca titremeyi;tuş titreşimini;-dokununca titremesin;-tuşlara basınca titremesin;-klavye titremesin;dokunma titremesini
+T|kilitsesi|settings put system lockscreen_sounds_enabled 1 >> settings put system lockscreen_sounds_enabled 0 >> settings get system lockscreen_sounds_enabled >> 1|Kilit sesi|kilit sesini;ekran kilidi sesini;kilitleme sesini
+T|sarjsesi|settings put secure charging_sounds_enabled 1 >> settings put secure charging_sounds_enabled 0 >> settings get secure charging_sounds_enabled >> 1|Şarj sesi|şarj sesini;şarja takma sesini;şarj olma sesini
+T|sarjtitresim|settings put secure charging_vibration_enabled 1 >> settings put secure charging_vibration_enabled 0 >> settings get secure charging_vibration_enabled >> 1|Şarj titreşimi|şarj titreşimini;şarja takınca titremeyi;şarj titremesini
+T|tusesi|settings put system dtmf_tone 1 >> settings put system dtmf_tone 0 >> settings get system dtmf_tone >> 1|Tuş takımı sesi|tuş takımı sesini;numara çevirme sesini;tuş seslerini
+T|dokunusgoster|settings put system show_touches 1 >> settings put system show_touches 0 >> settings get system show_touches >> 1|Dokunuşları gösterme|dokunuşları göstermeyi;dokunduğum yerleri göstermeyi;dokunma noktalarını
+T|uyanikkal|svc power stayon true >> svc power stayon false >> settings get global stay_on_while_plugged_in >> 15|Şarjda ekranın açık kalması|şarjdayken ekranın açık kalmasını;şarjda uyanık kalmayı;şarjda ekranı açık tutmayı;+şarjdayken ekran kapanmasın;+şarjda ekran açık kalsın;+şarj olurken ekran açık kalsın;-şarj olurken ekran kapansın
+T|veritasarruf|cmd netpolicy set restrict-background true >> cmd netpolicy set restrict-background false >> cmd netpolicy get restrict-background >> enabled|Veri tasarrufu|veri tasarrufunu;internet tasarrufunu;veri tasarrufu modunu;internet tasarruf modunu
+T|kalin|settings put secure font_weight_adjustment 300 >> settings put secure font_weight_adjustment 0 >> settings get secure font_weight_adjustment >> 300|Kalın yazı|kalın yazıyı;kalın yazı tipini;kalın harfleri;kalın fontu;+yazıları kalın yap
+T|kontrast|settings put secure high_text_contrast_enabled 1 >> settings put secure high_text_contrast_enabled 0 >> settings get secure high_text_contrast_enabled >> 1|Yüksek kontrast|yüksek kontrastı;yüksek kontrastlı yazıyı;kontrastlı yazıyı;belirgin yazıyı
+T|animasyon|for k in window_animation_scale transition_animation_scale animator_duration_scale; do settings put global $k 0.5; done >> for k in window_animation_scale transition_animation_scale animator_duration_scale; do settings put global $k 0; done >> settings get global window_animation_scale >> 0.5|Animasyonlar|animasyonları;geçiş efektlerini;ekran animasyonlarını;hareketli geçişleri;geçişleri;ekran geçişlerini;efektleri
+T|mono|settings put system master_mono 1 >> settings put system master_mono 0 >> settings get system master_mono >> 1|Tek kanal ses|tek kanal sesi;mono sesi;mono ses özelliğini
+T|acilirbildirim|settings put global heads_up_notifications_enabled 1 >> settings put global heads_up_notifications_enabled 0 >> settings get global heads_up_notifications_enabled >> 1|Açılır bildirimler|açılır bildirimleri;ekranın üstünde çıkan bildirimleri;üstten düşen bildirimleri
+T|baloncuk|settings put secure notification_bubbles 1 >> settings put secure notification_bubbles 0 >> settings get secure notification_bubbles >> 1|Sohbet baloncukları|sohbet baloncuklarını;bildirim baloncuklarını;baloncukları;balon bildirimleri
+T|bildirimnoktasi|settings put secure notification_badging 1 >> settings put secure notification_badging 0 >> settings get secure notification_badging >> 1|Bildirim noktaları|bildirim noktalarını;simgelerdeki noktaları;uygulama noktalarını
+T|tekel|settings put secure one_handed_mode_enabled 1 >> settings put secure one_handed_mode_enabled 0 >> settings get secure one_handed_mode_enabled >> 1|Tek el modu|tek el modunu;tek elle kullanımı;tek elle kullanım modunu;tek el kullanımını
+T|hepacik|settings put secure doze_always_on 1 >> settings put secure doze_always_on 0 >> settings get secure doze_always_on >> 1|Her zaman açık ekran|her zaman açık ekranı;sürekli açık ekranı;kilit ekranında saatin hep görünmesini
+T|ciftdokun|settings put secure double_tap_to_wake 1 >> settings put secure double_tap_to_wake 0 >> settings get secure double_tap_to_wake >> 1|Çift dokunarak uyandırma|çift dokunarak uyandırmayı;iki kere dokununca açılmasını;çift dokunma özelliğini;+iki kere dokununca ekran açılsın
+T|calarkentitre|settings put system vibrate_when_ringing 1 >> settings put system vibrate_when_ringing 0 >> settings get system vibrate_when_ringing >> 1|Çalarken titreşim|çalarken titreşimi;çalarken titremeyi;aramalarda titreşimi;zil çalarken titremeyi;+telefon çalarken titresin;-telefon çalarken titremesin;arama titremesini;zil titremesini
+T|wifitarama|settings put global wifi_scan_always_enabled 1 >> settings put global wifi_scan_always_enabled 0 >> settings get global wifi_scan_always_enabled >> 1|Sürekli kablosuz tarama|sürekli kablosuz taramayı;arka planda ağ taramayı;ağ taramasını;sürekli ağ aramayı
+T|uyarlipil|settings put global adaptive_battery_management_enabled 1 >> settings put global adaptive_battery_management_enabled 0 >> settings get global adaptive_battery_management_enabled | sed s/null/1/ >> 1|Uyarlanabilir pil|uyarlanabilir pili;akıllı pil özelliğini;akıllı pili;akıllı pil yönetimini
+T|saniye|settings put secure clock_seconds 1 >> settings put secure clock_seconds 0 >> settings get secure clock_seconds >> 1|Saatte saniye|saatte saniyeyi;saniye göstergesini;saatte saniyenin görünmesini;saatin saniyesini;saniyeyi;+saatte saniye görünsün;+saniyeler gözüksün;-saatte saniye görünmesin
+T|altyazi|settings put secure accessibility_captioning_enabled 1 >> settings put secure accessibility_captioning_enabled 0 >> settings get secure accessibility_captioning_enabled >> 1|Altyazılar|altyazıları;altyazıyı;altyazı özelliğini;canlı altyazıyı;video altyazısını;alt yazıyı
+T|buyutme|settings put secure accessibility_display_magnification_enabled 1 >> settings put secure accessibility_display_magnification_enabled 0 >> settings get secure accessibility_display_magnification_enabled >> 1|Ekran büyütme|ekran büyütmeyi;büyütme özelliğini;yakınlaştırma özelliğini;ekran büyütecini;büyüteci;ekran merceğini
+T|otosaat|settings put global auto_time 1 >> settings put global auto_time 0 >> settings get global auto_time >> 1|Otomatik saat|otomatik saati;saatin kendi ayarlanmasını;otomatik tarih ve saati
+T|ekrankoruyucu|settings put secure screensaver_enabled 1 >> settings put secure screensaver_enabled 0 >> settings get secure screensaver_enabled >> 1|Ekran koruyucu|ekran koruyucuyu;ekran koruyucusunu;koruyucu ekranı
+P|erisim|android.settings.ACCESSIBILITY_SETTINGS|Erişilebilirlik ayarları|erişilebilirlik ayarlarını;erişilebilirliği;engelli ayarlarını;erişim ayarlarını
+P|renkhareket|android.settings.ACCESSIBILITY_COLOR_MOTION_SETTINGS|Renk ve hareket ayarları|renk ve hareket ayarlarını;renk ayarlarını
+P|renkduzelt|com.android.settings.ACCESSIBILITY_COLOR_SPACE_SETTINGS|Renk düzeltme ayarları|renk düzeltme ayarlarını;renk körlüğü ayarlarını
+P|hesaplar|android.settings.SYNC_SETTINGS|Hesap ayarları|hesaplar sayfasını;hesap ayarlarını;eşitleme ayarlarını;senkronizasyon ayarlarını
+P|medyakontrol|android.settings.ACTION_MEDIA_CONTROLS_SETTINGS|Medya ayarları|medya ayarlarını;medya kontrol ayarlarını
+P|bildirimerisim|android.settings.ACTION_NOTIFICATION_LISTENER_SETTINGS|Bildirim erişimi|bildirim erişimi ayarlarını;bildirimlere erişen uygulamaları
+P|gucmenusu|android.settings.ACTION_POWER_MENU_SETTINGS|Güç menüsü ayarları|güç menüsü ayarlarını;kapatma menüsü ayarlarını
+P|parlaklikayar|android.settings.ADAPTIVE_BRIGHTNESS_SETTINGS|Parlaklık ayarları|parlaklık ayarlarını;otomatik parlaklık ayarlarını
+P|uygbildirim|android.settings.ALL_APPS_NOTIFICATION_SETTINGS|Uygulama bildirimleri|uygulama bildirim ayarlarını;hangi uygulamalar bildirim gönderiyor sayfasını
+P|apn|android.settings.APN_SETTINGS|Erişim noktası adları|erişim noktası ayarlarını;erişim noktası adlarını;internet erişim noktasını
+P|bellek|android.settings.APP_MEMORY_USAGE|Bellek kullanımı|bellek kullanımını;hafıza kullanımını;bellek ayarlarını
+P|dondurmeayar|android.settings.AUTO_ROTATE_SETTINGS|Döndürme ayarları|döndürme ayarlarını;ekran döndürme ayarlarını
+P|tasarrufayar|android.settings.BATTERY_SAVER_SETTINGS|Pil tasarrufu ayarları|pil tasarrufu ayarlarını;güç tasarrufu ayarlarını
+P|tasarrufplan|com.android.settings.BATTERY_SAVER_SCHEDULE_SETTINGS|Pil tasarrufu planı|pil tasarrufu planını;pil tasarrufu zamanlamasını
+P|pilayar|android.intent.action.POWER_USAGE_SUMMARY|Pil ayarları|pil ayarlarını;batarya ayarlarını;şarj ayarlarını;pil sayfasını;pil durumu sayfasını
+P|pilkullanim|com.android.settings.battery.action.POWER_USAGE_ADVANCED|Pil kullanımı|pil kullanımını;pili ne harcıyor sayfasını;şarjı en çok harcayanları;pil tüketimini;şarjı ne bitiriyor sayfasını;pili bitiren uygulamaları;en çok pil harcayan uygulamaları;şarjı ne harcıyor
+P|bluetoothayar|android.settings.BLUETOOTH_SETTINGS|Bağlı cihazlar|bluetooth ayarlarını;bağlı cihazları;cihaz bağlantılarını
+P|eslestir|android.settings.BLUETOOTH_PAIRING_SETTINGS|Yeni cihaz eşleme|yeni bluetooth cihazı eşleştirmeyi;kulaklık eşleştirmeyi;yeni cihaz eşleme sayfasını;kulaklık bağlama sayfasını;kulaklık bağlamayı;yeni kulaklık tanıtmayı;hoparlör bağlamayı
+P|oncekicihaz|com.android.settings.PREVIOUSLY_CONNECTED_DEVICE|Önceki cihazlar|daha önce bağlanan cihazları;eski bluetooth cihazlarını;kayıtlı cihazları
+P|altyaziayar|android.settings.CAPTIONING_SETTINGS|Altyazı ayarları|altyazı ayarlarını;altyazı tercihlerini
+P|yansit|android.settings.CAST_SETTINGS|Yayınlama ayarları|ekran yansıtma ayarlarını;ekranı televizyona yansıtmayı;yayınlama ayarlarını;televizyona bağlanma sayfasını;görüntüyü televizyona aktarmayı;ekran paylaşmayı;televizyona yansıtmayı
+P|sohbetayar|android.settings.CONVERSATION_SETTINGS|Sohbet bildirimleri|sohbet ayarlarını;sohbet bildirimi ayarlarını;öncelikli sohbetleri
+P|temaayar|android.settings.DARK_THEME_SETTINGS|Karanlık tema ayarları|karanlık tema ayarlarını;tema ayarlarını;koyu tema ayarlarını
+P|veritasarrufayar|android.settings.DATA_SAVER_SETTINGS|Veri tasarrufu ayarları|veri tasarrufu ayarlarını
+P|verikullanim|android.settings.DATA_USAGE_SETTINGS|Veri kullanımı|veri kullanımını;internet kullanımını;ne kadar internet harcadım sayfasını;kota kullanımını;internet harcamasını;ne kadar internet kullandım
+P|tarihayar|android.settings.DATE_SETTINGS|Tarih ve saat ayarları|tarih ve saat ayarlarını;saat ayarlarını;tarih ayarlarını;saat dilimi ayarlarını;saati değiştirmeyi;tarihi değiştirmeyi
+P|hakkinda|android.settings.DEVICE_INFO_SETTINGS|Telefon hakkında|telefon hakkında sayfasını;cihaz bilgilerini;telefon bilgilerini
+P|ekranayar|android.settings.DISPLAY_SETTINGS|Ekran ayarları|ekran ayarlarını;görüntü ayarlarını
+P|koruyucuayar|android.settings.DREAM_SETTINGS|Ekran koruyucu ayarları|ekran koruyucu ayarlarını
+P|parmakizi|android.settings.FINGERPRINT_SETTINGS|Parmak izi ayarları|parmak izi ayarlarını;parmak izi eklemeyi;parmak izi sayfasını;yeni parmak izi kaydetmeyi;parmak izi tanıtmayı
+P|haftabasi|android.settings.FIRST_DAY_OF_WEEK_SETTINGS|Haftanın ilk günü|haftanın ilk günü ayarını
+P|klavye|android.settings.INPUT_METHOD_SETTINGS|Klavye ayarları|klavye ayarlarını;ekran klavyesini;klavye değiştirmeyi;başka klavyeye geçmeyi;klavyemi değiştirmeyi
+P|isitme|android.settings.HEARING_DEVICES_SETTINGS|İşitme cihazları|işitme cihazlarını;işitme cihazı ayarlarını
+P|piloptimize|android.settings.IGNORE_BATTERY_OPTIMIZATION_SETTINGS|Pil optimizasyonu|pil optimizasyonunu;pil kısıtlamalarını;pil optimizasyonu ayarlarını;pil sınırlamalarını
+P|depolama|android.settings.INTERNAL_STORAGE_SETTINGS|Depolama ayarları|depolama ayarlarını;depolama alanını;hafıza ayarlarını;depolama sayfasını;telefonda yer açmayı;hafıza temizliğini
+P|dil|android.settings.LOCALE_SETTINGS|Dil ayarları|dil ayarlarını;telefonun dilini değiştirmeyi;dil sayfasını
+P|konumayar|android.settings.LOCATION_SOURCE_SETTINGS|Konum ayarları|konum ayarlarını;konum izinlerini;hangi uygulamalar konumu kullanıyor sayfasını
+P|konumtarama|android.settings.LOCATION_SCANNING_SETTINGS|Konum tarama ayarları|konum tarama ayarlarını
+P|kilitayar|android.settings.LOCK_SCREEN_SETTINGS|Kilit ekranı ayarları|kilit ekranı ayarlarını;kilit ekranını düzenlemeyi
+P|uygulamalar|android.settings.MANAGE_APPLICATIONS_SETTINGS|Uygulama ayarları|uygulama ayarlarını;yüklü uygulamaları;uygulama listesini;uygulama yöneticisini;tüm uygulamaları;telefondaki uygulamaları;uygulama silme sayfasını
+P|varsayilan|android.settings.MANAGE_DEFAULT_APPS_SETTINGS|Varsayılan uygulamalar|varsayılan uygulamaları;varsayılan uygulama ayarlarını;varsayılan tarayıcıyı değiştirmeyi
+P|bilinmeyen|android.settings.MANAGE_UNKNOWN_APP_SOURCES|Bilinmeyen kaynaklar|bilinmeyen kaynaklar sayfasını;bilinmeyen uygulama ayarlarını
+P|sim|android.settings.MANAGE_ALL_SIM_PROFILES_SETTINGS|Hat ayarları|sim kart ayarlarını;hat ayarlarını;sim ayarlarını
+P|mobilag|android.settings.NETWORK_OPERATOR_SETTINGS|Mobil ağ ayarları|mobil ağ ayarlarını;operatör ayarlarını;mobil internet ayarlarını
+P|internetayar|android.settings.NETWORK_PROVIDER_SETTINGS|İnternet ayarları|internet ayarlarını;internet bağlantısı ayarlarını
+P|temassizodeme|android.settings.NFC_PAYMENT_SETTINGS|Temassız ödeme ayarları|temassız ödeme ayarlarını
+P|geceisigiayar|android.settings.NIGHT_DISPLAY_SETTINGS|Gece ışığı ayarları|gece ışığı ayarlarını;mavi ışık ayarlarını
+P|bildirimgecmis|android.settings.NOTIFICATION_HISTORY|Bildirim geçmişi|bildirim geçmişini;eski bildirimleri;kaçırdığım bildirimleri
+P|bildirimayar|android.settings.NOTIFICATION_SETTINGS|Bildirim ayarları|bildirim ayarlarını;bildirim tercihlerini
+P|resimicinde|android.settings.PICTURE_IN_PICTURE_SETTINGS|Resim içinde resim|resim içinde resim ayarlarını;küçük pencere ayarlarını
+P|gizlilik|android.settings.PRIVACY_SETTINGS|Gizlilik ayarları|gizlilik ayarlarını;gizlilik sayfasını;gizlilik panosunu
+P|guvenlik|android.settings.SECURITY_SETTINGS|Güvenlik ayarları|güvenlik ayarlarını;güvenlik sayfasını
+P|bolgesel|android.settings.REGIONAL_PREFERENCES_SETTINGS|Bölgesel tercihler|bölge ayarlarını;bölgesel tercihleri
+P|sicaklikbirim|android.settings.TEMPERATURE_UNIT_SETTINGS|Sıcaklık birimi|sıcaklık birimi ayarını;derece ayarını
+P|alarmizin|android.settings.REQUEST_SCHEDULE_EXACT_ALARM|Alarm izinleri|alarm izinlerini;alarm ve hatırlatıcı izinlerini
+P|ekransure|android.settings.SCREEN_TIMEOUT_SETTINGS|Ekran süresi ayarı|ekran zaman aşımı ayarını;ekran kapanma süresi ayarını
+P|sesayar|android.settings.SOUND_SETTINGS|Ses ayarları|ses ayarlarını;zil sesi ayarlarını;titreşim ayarlarını;zil sesini değiştirmeyi;zil sesini;zil sesi seçmeyi;melodiyi değiştirmeyi;zil sesimi değiştirmeyi
+P|modlar|android.settings.ZEN_MODE_SETTINGS|Rahatsız etme ayarları|rahatsız etme ayarlarını;mod ayarlarını
+P|hotspot|android.settings.TETHER_SETTINGS|İnternet paylaşımı|internet paylaşımını;hotspot ayarlarını;kişisel erişim noktasını;interneti paylaşmayı;taşınabilir erişim noktasını;internet paylaşmayı;internetimi paylaşmayı;başkasına internet vermeyi
+P|hotspotwifi|com.android.settings.WIFI_TETHER_SETTINGS|Kablosuz paylaşım ayarları|paylaşım şifresi sayfasını;kablosuz paylaşım ayarlarını;hotspot şifresini
+P|yaziboyutayar|android.settings.TEXT_READING_SETTINGS|Yazı boyutu ayarları|yazı boyutu ayarlarını;yazı ayarlarını;yazı tipi ayarlarını;ekran boyutu ayarlarını;yazı tipini;yazı fontunu değiştirmeyi
+P|kullanimerisim|android.settings.USAGE_ACCESS_SETTINGS|Kullanım erişimi|kullanım erişimi ayarlarını;kullanım verisi izinlerini
+P|sozluk|android.settings.USER_DICTIONARY_SETTINGS|Kişisel sözlük|kişisel sözlüğü;kişisel sözlük ayarlarını
+P|kullanicilar|android.settings.USER_SETTINGS|Kullanıcı ayarları|kullanıcı ayarlarını;kullanıcılar sayfasını;misafir kullanıcı ayarlarını
+P|asistanayar|android.settings.VOICE_INPUT_SETTINGS|Asistan ayarları|dijital asistan ayarlarını;varsayılan asistan ayarını
+P|vpn|android.settings.VPN_SETTINGS|VPN ayarları|vpn ayarlarını;sanal ağ ayarlarını
+P|duvarkagidi|android.settings.WALLPAPER_SETTINGS|Duvar kağıdı ayarları|duvar kağıdı ayarlarını;duvar kağıdını değiştirmeyi;arka plan resmini değiştirmeyi;arka plan resmi ayarlarını;arka planı değiştirmeyi;ekran resmini değiştirmeyi
+P|wifiarama|android.settings.WIFI_CALLING_SETTINGS|Kablosuz arama ayarları|kablosuz arama ayarlarını;wifi üzerinden arama ayarlarını
+P|wifikayitli|android.settings.WIFI_SAVED_NETWORK_SETTINGS|Kayıtlı ağlar|kayıtlı ağları;kayıtlı kablosuz ağları;eski ağları
+P|wifiayar|android.settings.WIFI_SETTINGS|Wi-Fi ayarları|wifi ayarlarını;kablosuz ayarlarını;kablosuz ağları;kablosuz ağ listesini;yakındaki ağları;etraftaki kablosuz ağları;başka ağa bağlanmayı;çevredeki ağları
+P|agayar|android.settings.WIRELESS_SETTINGS|Ağ ayarları|ağ ayarlarını;bağlantı ayarlarını;ağ ve internet ayarlarını
+P|ustunde|android.settings.action.MANAGE_OVERLAY_PERMISSION|Üstte görünme izni|diğer uygulamaların üzerinde gösterme iznini;üstte görünme izinlerini
+P|tekelayar|android.settings.action.ONE_HANDED_SETTINGS|Tek el modu ayarları|tek el modu ayarlarını
+P|gezinme|com.android.settings.NAVIGATION_MODE_SETTINGS|Gezinme modu|gezinme modu ayarlarını;gezinme tuşu ayarlarını;alt tuş ayarlarını
+P|hareketler|com.android.settings.GESTURE_NAVIGATION_SETTINGS|Hareket ayarları|hareket ayarlarını;hareketle gezinme ayarlarını
+P|konusmasentez|com.android.settings.TTS_SETTINGS|Metin okuma ayarları|metin okuma ayarlarını;metin seslendirme ayarlarını;yazıyı sese çevirme ayarlarını
+P|sespanel|android.settings.panel.action.VOLUME|Ses paneli|ses panelini;tüm ses düzeylerini;bütün ses ayarlarını
+P|internetpanel|android.settings.panel.action.INTERNET_CONNECTIVITY|İnternet paneli|internet panelini
+S|oynat|input keyevent 126|Oynatılıyor|müziği devam ettir;şarkıyı devam ettir;çalmaya devam et;videoyu devam ettir;videoyu oynat;müziği oynat;kaldığı yerden devam et;müziğe devam et;şarkıya devam et;videoya devam et;müzik devam etsin;durdurduğum müziği aç
+S|duraklat|input keyevent 127|Duraklatıldı|müziği durdur;şarkıyı durdur;müziği duraklat;videoyu durdur;videoyu duraklat;müziğe ara ver;çalmayı durdur;müziği sustur;müzik dursun;video dursun;şarkı dursun;müzik kapansın;müziği kapat;şarkıyı kapat;müziği kes;şarkıyı kes;müziği bitir
+S|sonraki|input keyevent 87|Sonraki parça|sonraki şarkı;sonraki şarkıya geç;şarkıyı değiştir;şarkıyı geç;bir sonraki parça;bu şarkıyı atla;başka şarkı çal;sıradaki şarkı;sıradaki şarkıya geç;sıradaki parçaya geç;diğer şarkıya geç;sonrakine geç;bunu geç;ileriki şarkı;öbür şarkı;öbür şarkıya geç;değiştir şu şarkıyı
+S|onceki|input keyevent 88|Önceki parça|önceki şarkı;önceki şarkıya dön;bir önceki parça;şarkıyı başa sar;son çalan şarkıya dön;geri şarkıya dön;şarkıyı baştan çal;demin çalan şarkıya dön;bir geri şarkı;şarkıyı baştan başlat;baştan çal
+S|ilerisar|input keyevent 90|İleri sarıldı|ileri sar;videoyu ileri sar;şarkıyı ileri sar;biraz ileri sar;filmi ileri sar;ileriye sar
+S|gerisar|input keyevent 89|Geri sarıldı|geri sar;videoyu geri sar;şarkıyı geri sar;biraz geri sar;filmi geri sar;geriye sar
+S|bildirimpaneli|cmd statusbar expand-notifications|Bildirimler açıldı|bildirim panelini aç;bildirim çubuğunu indir;bildirimleri göster;üst menüyü indir;bildirim ekranını aç;bildirimlere bak;bildirimlerimi aç;bildirimlerim neler;yukarıdaki paneli aç
+S|hizliayar|cmd statusbar expand-settings|Hızlı ayarlar açıldı|hızlı ayarları aç;hızlı ayarları göster;kısayol panelini aç;hızlı menüyü aç;hızlı ayarlar;hızlı ayar panelini aç
+S|panelkapat|cmd statusbar collapse|Panel kapandı|bildirim panelini kapat;paneli kapat;üst menüyü kapat;hızlı ayarları kapat;bildirim çubuğunu kaldır
+S|uyandirekran|input keyevent 224|Ekran açıldı|ekranı aç;ekranı uyandır;telefonu uyandır;ekranı yak
+S|oncekiuyg|input keyevent 187; sleep 0.6; input keyevent 187|Önceki uygulamaya geçildi|önceki uygulamaya geç;önceki uygulamaya dön;son uygulamaya dön;bir önceki uygulamayı aç
+S|arkaplan|am kill-all|Arka plan temizlendi|arka planı temizle;arka plandaki uygulamaları kapat;belleği temizle;belleği boşalt;telefonu rahatlat;açık uygulamaları temizle;bütün uygulamaları kapat;açık uygulamaları kapat;telefon kasıyor;telefon yavaşladı;ram temizle;telefonu hızlandır;açık olan uygulamaları kapat;tüm uygulamaları kapat;arkada çalışanları kapat
+S|entertusu|input keyevent 66|Onay tuşuna basıldı|satır atla;alt satıra geç;yeni satır;enter tuşuna bas
+S|harfsil|input keyevent 67|Bir harf silindi|son harfi sil;bir harf sil;son karakteri sil;son yazdığımı sil;harfi sil
+S|kopyala|input keycombination 113 31|Kopyalandı|kopyala;seçileni kopyala;yazıyı kopyala;bunu kopyala;şunu kopyala;metni kopyala;hepsini kopyala;yazının kopyasını al;kopyasını al
+S|yapistir|input keycombination 113 50|Yapıştırıldı|yapıştır;buraya yapıştır;kopyaladığımı yapıştır;yazıyı yapıştır;metni yapıştır;yapıştır buraya
+S|hepsinisec|input keycombination 113 29|Hepsi seçildi|hepsini seç;tümünü seç;yazının tamamını seç;bütün yazıyı seç
+S|yazigeri|input keycombination 113 54|Yazı geri alındı|yazdığımı geri al;son yazdığımı geri al;yazıyı geri al
+S|sayfabasi|input keyevent 122|Başa gidildi|en başa git;sayfanın başına git;en üste çık;başa dön;sayfanın üstüne çık
+S|sayfasonu|input keyevent 123|Sona gidildi|en sona git;sayfanın sonuna git;en alta in;sayfanın altına in;sayfanın dibine in
+S|cevapla|dumpsys telephony.registry 2>/dev/null | grep -q "mCallState=1" && input keyevent 5|Çağrı cevaplandı|çağrıyı cevapla;aramayı cevapla;telefona cevap ver;gelen aramayı aç;çağrıyı aç;telefonu cevapla;aramayı aç;aramayı kabul et;çağrıyı kabul et;telefonu aç arıyorlar;çağrıya cevap ver;aramaya cevap ver
+S|reddet|dumpsys telephony.registry 2>/dev/null | grep -qE "mCallState=[12]" && input keyevent 6|Çağrı kapatıldı|çağrıyı reddet;aramayı reddet;çağrıyı kapat;aramayı bitir;görüşmeyi bitir;görüşmeyi sonlandır;aramayı sonlandır;çağrıyı sonlandır;telefonu yüzüne kapat;konuşmayı bitir;meşgule al;aramayı meşgule at
+S|selfie|am start -a android.media.action.STILL_IMAGE_CAMERA --ei android.intent.extras.CAMERA_FACING 1 --ez android.intent.extra.USE_FRONT_CAMERA true|Ön kamera açıldı|ön kamerayı aç;selfie çek;özçekim yap;kendimi çekmek istiyorum;selfie kamerasını aç;ön kameraya geç;ön kamerayla çek;kendi fotoğrafımı çek;ön kamera ile fotoğraf çek;özçekim çek;ön kamera açılsın
+S|videocek|am start -a android.media.action.VIDEO_CAMERA|Video kamerası açıldı|video çek;video kaydet;video çekmek istiyorum;video kamerasını aç;kamerayı video modunda aç;video çekelim;videoya al;video kaydı başlat;kameradan video çek;video çekeceğim
+S|deklansor|input keyevent 27|Deklanşöre basıldı|deklanşöre bas;şimdi çek;fotoğrafı şimdi çek
+S|alarmlar|am start -a android.intent.action.SHOW_ALARMS|Alarmlar açıldı|alarmları göster;alarmlarımı göster;kurulu alarmlar;alarm listesini aç;alarmlarıma bak;alarmlarım neler;hangi alarmlar var;alarmları aç
+S|sayaclar|am start -a android.intent.action.SHOW_TIMERS|Sayaçlar açıldı|sayaçları göster;kurulu sayaçları göster;sayaç ne kadar kaldı;zamanlayıcıları göster;sayaçları aç;sayaca bak
+S|numaracevir|am start -a android.intent.action.DIAL|Tuş takımı açıldı|tuş takımını aç;numara çevirme ekranını aç;arama ekranını aç;telefon uygulamasını aç;telefon numarası çevireceğim;numara çevir;numara gireceğim;arama yapacağım;numara tuşlayacağım;numara çevirmek istiyorum;birini arayacağım
+S|indirilenler|am start -a android.intent.action.VIEW_DOWNLOADS|İndirilenler açıldı|indirilenleri aç;indirilen dosyaları göster;indirdiklerimi göster;indirilenler klasörünü aç;indirdiğim dosyalar;indirilenlere bak;indirdiğim dosyaları aç
+S|yenikisi|am start -a android.intent.action.INSERT -t vnd.android.cursor.dir/contact|Yeni kişi sayfası açıldı|yeni kişi ekle;rehbere kişi ekle;rehbere numara ekle;yeni numara kaydet;yeni kişi kaydet;kişi ekle;yeni bir numara ekle;rehbere birini kaydet;numara kaydet;numara kaydedeceğim;yeni kişi kaydedeceğim;kişi kaydetmek istiyorum
+S|yenietkinlik|am start -a android.intent.action.INSERT -t vnd.android.cursor.item/event|Yeni etkinlik sayfası açıldı|takvime etkinlik ekle;yeni etkinlik oluştur;takvime not ekle;randevu ekle;takvime randevu ekle;takvime ekle;toplantı ekle;yeni randevu oluştur;takvime kaydet;yarına randevu ekle;etkinlik ekle;takvime randevu yaz;randevu yaz
+S|yenimesaj|am start -a android.intent.action.SENDTO -d smsto:|Yeni mesaj sayfası açıldı|yeni mesaj yazacağım;yeni mesaj oluştur;kısa mesaj göndereceğim;mesaj göndermek istiyorum;mesaj at;sms gönder;mesaj yazacağım;mesaj atacağım;mesaj yazmak istiyorum;mesaj atmak istiyorum
+S|duvarkagidisec|am start -a android.intent.action.SET_WALLPAPER|Duvar kağıdı seçimi açıldı|duvar kağıdı seç;yeni duvar kağıdı seçmek istiyorum;duvar kağıdı değiştir;duvar kağıdını değiştir;arka plan resmi seç
+S|kaydedici|monkey -p org.lineageos.recorder -c android.intent.category.LAUNCHER 1|Ses kaydedici açıldı|ses kaydediciyi aç;ses kaydı yapacağım;ses kaydetmek istiyorum;ses kaydı uygulamasını aç;ses kaydı al;ses kaydı başlat;sesimi kaydet;ses kaydet;ses kaydı alacağım;ses kaydına başla;sesimi kaydetmek istiyorum
+S|guncelleme|am start -a android.settings.SYSTEM_UPDATE_SETTINGS|Güncelleme sayfası açıldı|sistem güncellemesini kontrol et;güncelleme var mı;yazılım güncellemesine bak;telefonu güncelle;yeni güncelleme gelmiş mi;sistem güncellemesi var mı;güncellemeleri denetle
+S|sure15|settings put system screen_off_timeout 15000|Ekran 15 saniyede kapanacak|ekran on beş saniyede kapansın;ekran süresini on beş saniye yap;ekran kapanma süresini on beş saniye yap;ekran on beş saniye açık kalsın;ekran on beş saniye sonra kapansın;ekran kapanma süresi on beş saniye olsun
+S|sure30|settings put system screen_off_timeout 30000|Ekran 30 saniyede kapanacak|ekran otuz saniyede kapansın;ekran süresini otuz saniye yap;ekran yarım dakikada kapansın;ekran otuz saniye açık kalsın;ekran otuz saniye sonra kapansın;ekran kapanma süresi otuz saniye olsun
+S|sure60|settings put system screen_off_timeout 60000|Ekran 1 dakikada kapanacak|ekran bir dakikada kapansın;ekran süresini bir dakika yap;ekran kapanma süresini bir dakika yap;ekran bir dakika açık kalsın;ekran bir dakika sonra kapansın;ekran kapanma süresi bir dakika olsun
+S|sure120|settings put system screen_off_timeout 120000|Ekran 2 dakikada kapanacak|ekran iki dakikada kapansın;ekran süresini iki dakika yap;ekran kapanma süresini iki dakika yap;ekran iki dakika açık kalsın;ekran iki dakika sonra kapansın;ekran kapanma süresi iki dakika olsun
+S|sure300|settings put system screen_off_timeout 300000|Ekran 5 dakikada kapanacak|ekran beş dakikada kapansın;ekran süresini beş dakika yap;ekran kapanma süresini beş dakika yap;ekran beş dakika açık kalsın;ekran beş dakika sonra kapansın;ekran kapanma süresi beş dakika olsun
+S|sure600|settings put system screen_off_timeout 600000|Ekran 10 dakikada kapanacak|ekran on dakikada kapansın;ekran süresini on dakika yap;ekran kapanma süresini on dakika yap;ekran on dakika açık kalsın;ekran on dakika sonra kapansın;ekran kapanma süresi on dakika olsun
+S|sure1800|settings put system screen_off_timeout 1800000|Ekran 30 dakikada kapanacak|ekran otuz dakikada kapansın;ekran süresini otuz dakika yap;ekran yarım saatte kapansın;ekran hemen kapanmasın;ekran otuz dakika açık kalsın;ekran yarım saat açık kalsın;ekran hiç kapanmasın;ekran çabuk kapanıyor;ekran kapanma süresi otuz dakika olsun
+S|yazikucuk|settings put system font_scale 0.85|Yazılar küçültüldü|yazıları küçült;yazıyı küçült;yazı boyutunu küçült;yazılar küçük olsun;yazılar çok büyük;harfleri küçült;yazılar küçülsün;yazıları küçük yap;yazıları küçük
+S|yazinormal|settings put system font_scale 1.0|Yazılar normal boyutta|yazıları normal yap;yazı boyutunu normale döndür;yazılar normal boyutta olsun;yazılar eski haline dönsün;yazı boyutunu sıfırla
+S|yazibuyuk|settings put system font_scale 1.15|Yazılar büyütüldü|yazıları büyüt;yazıyı büyüt;yazı boyutunu büyüt;yazılar büyük olsun;yazıları okuyamıyorum;yazılar çok küçük;harfleri büyüt;yazılar büyüsün;yazıları göremiyorum;yazılar küçük kalıyor;daha büyük yazı istiyorum;harfler çok küçük;harfler küçük
+S|yazicokbuyuk|settings put system font_scale 1.3|Yazılar en büyük boyutta|yazıları en büyük yap;yazılar kocaman olsun;yazı boyutunu en büyük yap;yazıları iyice büyüt;yazılar en büyük olsun
+V|zilac|2:+|Zil sesi|zil sesini aç;zil sesini yükselt;zil sesini artır;zili yükselt;telefon daha yüksek çalsın;zil sesi yükselsin;telefonun zil sesini aç;telefonun çaldığını duymuyorum;zil sesi az;zilin sesini yükselt;telefonun zilini yükselt;zil sesi artsın
+V|zilkis|2:-|Zil sesi|zil sesini kıs;zil sesini azalt;zili kıs;telefon daha sessiz çalsın;zil sesi azalsın;zil çok yüksek;zil sesi çok yüksek;telefonun zil sesini kıs;telefonun zilini kıs
+V|zilson|2:100|Zil sesi|zil sesini sonuna kadar aç;zil sesini en yüksek yap;zil sesini fulle;zil sesi en yüksek olsun
+V|zilyari|2:50|Zil sesi|zil sesini yarıya indir;zil sesini orta yap;zil sesini yarı yap
+V|alarmac|4:+|Alarm sesi|alarm sesini aç;alarm sesini yükselt;alarm sesini artır;alarm daha yüksek çalsın;alarm sesi yükselsin;alarmı duymuyorum;alarm sesi az;alarm sesi artsın
+V|alarmkis|4:-|Alarm sesi|alarm sesini kıs;alarm sesini azalt;alarm daha kısık çalsın;alarm sesi azalsın;alarm sesi çok yüksek
+V|alarmson|4:100|Alarm sesi|alarm sesini sonuna kadar aç;alarm sesini en yüksek yap;alarm sesini fulle;alarm sesini en sona getir;alarm sesi en yüksek olsun
+V|alarmyari|4:50|Alarm sesi|alarm sesini yarıya indir;alarm sesini orta yap
+V|bildirimac|5:+|Bildirim sesi|bildirim sesini aç;bildirim sesini yükselt;bildirim sesini artır;bildirim sesi yükselsin;bildirimleri duymuyorum;bildirim sesi artsın
+V|bildirimkis|5:-|Bildirim sesi|bildirim sesini kıs;bildirim sesini azalt;bildirim sesi azalsın;bildirim sesi çok yüksek
+V|bildirimson|5:100|Bildirim sesi|bildirim sesini sonuna kadar aç;bildirim sesini en yüksek yap
+V|bildirimsus|5:0|Bildirim sesi|bildirim sesini kapat;bildirimleri sessize al;bildirimler ses çıkarmasın;bildirim sesi istemiyorum;bildirimleri sustur;bildirim sesi çıkmasın
+V|aramaac|0:+|Görüşme sesi|görüşme sesini aç;görüşme sesini yükselt;arama sesini yükselt;karşıdakinin sesini yükselt;karşıdakini duyamıyorum;karşıdakinin sesi az geliyor
+V|aramakis|0:-|Görüşme sesi|görüşme sesini kıs;görüşme sesini azalt;arama sesini kıs
+V|aramason|0:100|Görüşme sesi|görüşme sesini sonuna kadar aç;görüşme sesini en yüksek yap
+V|titresim|mode:1|Telefon titreşimde|telefonu titreşime al;titreşim moduna geç;titreşim moduna al;titreşimi aç;sadece titresin;telefon titreşimde olsun;titreşime geç;telefonu titreşim moduna al;telefonu titremeye al;titreme moduna geç
+V|normalzil|mode:2|Telefon sesli|sesli moda geç;sesli moda al;telefonu sesliye al;telefonu sesli yap;sessizden çıkar;sessiz moddan çık;titreşimden çıkar;sessizi kapat;telefonun sesini geri aç;sessiz modu kapat;telefon sesli olsun;telefon sesli çalsın;telefon normal çalsın
+V|sessizzil|mode:0|Telefon sessizde|zili sessize al;zil sesini kapat;telefon hiç çalmasın;zil çalmasın;zili kapat;zil sesi istemiyorum;zili sustur;telefon sessiz olsun;telefon çalmasın
+I|tarih|tarih||bugünün tarihi ne;bugün ayın kaçı;tarihi söyle;bugün tarih ne;hangi tarihteyiz;bugün ne tarih;ayın kaçındayız;bugünün tarihini söyle;tarih ne;bugünkü tarih ne;bugünkü tarihi söyle
+I|gun|gun||bugün günlerden ne;bugün hangi gün;hangi gündeyiz;günlerden ne;bugün günlerden hangisi;günü söyle;bugün cuma mı;bugün pazartesi mi;bugün pazar mı
+I|yil|yil||hangi yıldayız;kaç yılındayız;bu yıl kaç;yıl kaç;hangi yıl
+I|ay|ay||hangi aydayız;bu ay hangi ay;şu an hangi ay
+I|yarin|yarin||yarın günlerden ne;yarın hangi gün;yarın ayın kaçı;yarın ne günü;yarın hangi güne denk geliyor;yarının tarihi ne;yarın ayın kaçı oluyor
+I|dun|dun||dün günlerden neydi;dün hangi gündü;dün ayın kaçıydı;dün ne günüydü;dünün tarihi neydi
+I|hafta|hafta||yılın kaçıncı haftasındayız;kaçıncı haftadayız;bu hafta kaçıncı hafta;yılın kaçıncı haftası
+I|yilbasi|yilbasi||yılbaşına kaç gün kaldı;yılbaşına ne kadar var;yeni yıla kaç gün var;yılbaşı ne zaman;yeni yıla ne kadar kaldı;yıl sonuna kaç gün var
+I|pilsicaklik|pilsicaklik||telefon kaç derece;pil sıcaklığı kaç;telefonun sıcaklığı ne;telefon ısındı mı;telefon sıcak mı;pil kaç derece;telefon çok ısındı mı;telefon neden sıcak;pil sıcak mı;telefonun derecesi kaç;cihaz sıcaklığı ne;telefonun ısısı ne kadar;telefonun ısısı kaç;pilin sıcaklığı kaç derece;telefon ısındı mı çok
+I|pilsaglik|pilsaglik||pil sağlığı nasıl;pilin sağlığı ne durumda;batarya sağlığı nasıl;pil sağlam mı;pil sağlığı kaç;pil bozuk mu;bataryanın sağlığı iyi mi
+I|pilvolt|pilvolt||pil voltajı kaç;pilin voltajı ne;pil gerilimi kaç
+I|sarjoluyormu|sarjoluyormu||telefon şarj oluyor mu;şarj oluyor mu;şarja takılı mı;şarjda mı;telefon şarjda mı;şarj doluyor mu;şarj kablosu takılı mı
+I|bosalan|bosalan||ne kadar boş alan var;kaç giga boş yer kaldı;telefonda ne kadar yer var;boş hafıza ne kadar;depolama doldu mu;boş yer var mı;ne kadar yerim kaldı;kaç gigabayt yer kaldı;hafızada ne kadar yer var;telefon doldu mu;telefonda boş alan kaldı mı;boş alan ne kadar
+I|dolualan|dolualan||ne kadar yer dolu;kaç giga kullanmışım;hafızanın ne kadarı dolu;kaç gigabayt dolu;ne kadar yer kullanıyorum
+I|bosbellek|bosbellek||ne kadar boş bellek var;boş ram ne kadar;kullanılabilir bellek ne kadar;bellekte ne kadar yer var;kaç gigabayt bellek boş;boşta ne kadar bellek var;boşta ne kadar ram var
+I|toplambellek|toplambellek||telefonun belleği kaç giga;toplam bellek ne kadar;kaç giga ram var;kaç gigabayt bellek var;telefonun belleği ne kadar
+I|agadi|agadi||hangi ağa bağlıyım;kablosuz ağın adı ne;hangi internete bağlıyım;hangi wifi ağındayım;hangi kablosuza bağlıyım;hangi ağdayım;bağlı olduğum ağ hangisi;wifi adı ne;hangi internete bağlandım;nereye bağlıyım
+I|ipadresi|ipadresi||ip adresim ne;yerel ağ adresim ne;ağ adresimi söyle;ip adresini söyle;ip adresi ne;ip adresim kaç
+I|internetvarmi|internetvarmi||internet var mı;internete bağlı mıyım;internet bağlantısı var mı;internet çalışıyor mu;internet bağlı mı;internete bağlı mı;internet geliyor mu;internet kesik mi
+I|androidsurum|androidsurum||hangi android sürümü var;android sürümü kaç;telefonun sürümü ne;android kaç;kaçıncı android bu;android versiyonu ne
+I|romsurum|romsurum||sistem sürümü ne;hangi rom yüklü;yazılım sürümü kaç;sistem versiyonu ne;yazılım versiyonu ne
+I|yama|yama||güvenlik yaması ne zaman;güvenlik güncellemesi hangi tarihli;son güvenlik yaması hangisi
+I|model|model||telefonun modeli ne;bu telefon hangi model;hangi telefonu kullanıyorum;telefonum hangi model;telefonun markası ne;telefonun adı ne;bu telefonun modeli ne;bu hangi telefon;telefonun modeli nedir
+I|acikkalma|acikkalma||telefon ne zamandır açık;telefon kaç saattir açık;ne zamandır kapanmadı;telefon ne kadar süredir açık;kaç saattir açıksın;telefon en son ne zaman açıldı;telefon kaç gündür açık
+I|cozunurluk|cozunurluk||ekran çözünürlüğü ne;ekran çözünürlüğü kaç;ekran kaç piksel;ekranın boyutu ne;ekran kaça kaç
+I|parlaklikkac|parlaklikkac||parlaklık yüzde kaç;parlaklık kaçta;ekran parlaklığı ne kadar;parlaklık seviyesi ne;parlaklık ne kadar;ekran parlaklığı kaç
+I|seskac|seskac||ses yüzde kaç;ses kaçta;ses seviyesi ne kadar;ses düzeyi kaç;ses ne kadar;ses seviyesi kaç;sesin seviyesi ne
+I|uygsayisi|uygsayisi||kaç uygulama yüklü;telefonda kaç uygulama var;kaç tane uygulamam var;toplam kaç uygulama var;kaç uygulamam var
+I|siradakialarm|siradakialarm||sıradaki alarm ne zaman;alarm saat kaçta çalacak;alarmım kaça kurulu;kurulu alarm var mı;yarın kaçta uyanacağım;alarm kurulu mu;alarmım var mı;sonraki alarm ne zaman;alarm kaçta;alarm kaça kurulu;yarın alarm kurulu mu;yarın sabah alarm var mı
+I|zilmodu|zilmodu||telefon sessizde mi;zil modu ne;telefon titreşimde mi;telefon sesli mi;telefon sessiz modda mı;telefonun sesi açık mı
+I|operator|operator||hangi operatörü kullanıyorum;hattım hangi operatör;operatörüm ne;sim kart takılı mı;hangi hattı kullanıyorum;hattım ne;operatör ne
+I|islemcisicak|islemcisicak||işlemci sıcaklığı kaç;işlemci kaç derece;işlemci ısındı mı;işlemcinin sıcaklığı ne;işlemci sıcak mı
+I|zaratma|zar||zar at;bir zar at;zar atar mısın;bana zar at;zar salla;zar atalım
+I|ciftzar|ciftzar||çift zar at;iki zar at;tavla zarı at;iki tane zar salla;zarları at
+I|yazitura|yazitura||yazı tura at;yazı mı tura mı;yazı tura atalım;havaya para at;yazı tura;para at yazı mı tura mı;yazı tura yap;yazı tura atar mısın
+I|rastgele|rastgele||rastgele bir sayı söyle;bir sayı tut;rastgele sayı seç;yüze kadar bir sayı söyle;bana bir sayı söyle;bir sayı seç;rastgele sayı ver;aklından bir sayı tut;kafandan bir sayı söyle
+I|evethayir|evethayir||evet mi hayır mı;sence yapayım mı;benim yerime karar ver;karar veremiyorum;yapayım mı yapmayayım mı;evet ya da hayır de;sen karar ver
+A|merhaba|-|Merhaba, dinliyorum|merhaba;selam;selamlar;hey;merhabalar;selam asistan
+A|gunaydin|-|Günaydın, güzel bir gün olsun|günaydın;hayırlı sabahlar;sana da günaydın
+A|iyigeceler|-|İyi geceler, tatlı rüyalar|iyi geceler;iyi uykular;ben yatıyorum;iyi geceler sana;yatıyorum ben
+A|iyiaksam|-|İyi akşamlar|iyi akşamlar;hayırlı akşamlar
+A|nasilsin|-|İyiyim, teşekkür ederim. Sana nasıl yardım edebilirim?|nasılsın;ne haber;naber;iyi misin;keyfin nasıl;nasıl gidiyor;nasılsın bugün;merhaba nasılsın;günün nasıl geçiyor;selam nasılsın
+A|tesekkur|-|Rica ederim|teşekkür ederim;teşekkürler;sağ ol;eline sağlık;çok teşekkürler;teşekkür ederim sana;sağ olasın;çok teşekkür ederim;eyvallah
+A|adin|-|Benim adım porsen iks|adın ne;senin adın ne;ismin ne;sen kimsin;kimsin sen;ismini söyle;adını söyle;sana ne diyeyim
+A|neyapar|-|Feneri, sesi, ekranı ve bağlantıları yönetirim, uygulama ve ayar açarım, alarm kurarım, telefonunla ilgili soruları cevaplarım|neler yapabilirsin;ne yapabiliyorsun;ne işe yararsın;hangi komutları biliyorsun;bana yardım et;neler yapıyorsun;neler biliyorsun;yapabildiklerini söyle;komutları söyle;bana neler yapabilirsin;bana yardım eder misin;yardım et
+A|internetgerek|-|Hayır, komutları telefonun içinde, internetsiz anlıyorum|internetsiz çalışıyor musun;internet gerekiyor mu;internet olmadan çalışır mısın
+A|dinliyormusun|-|Evet, buradayım|beni duyuyor musun;orada mısın;dinliyor musun;burada mısın;sana söylüyorum;ama sana söylüyorum;sana diyorum;duyuyor musun beni;sesimi duyuyor musun
+A|aferin|-|Teşekkür ederim, sevindim|aferin;bravo;harikasın;çok iyisin;süpersin;güzel iş;tebrikler;çok güzel oldu
+A|ozur|-|Önemli değil|özür dilerim;kusura bakma;pardon
+A|gorusuruz|-|Görüşmek üzere|görüşürüz;hoşça kal;güle güle;kendine iyi bak;sonra görüşürüz;hoşça kal asistan
+W|web.hava|bugün hava durumu|Hava durumu|hava durumu;hava nasıl;bugün hava nasıl olacak;dışarısı kaç derece;yağmur yağacak mı;hava kaç derece;bugün yağmur var mı;hava durumunu göster;havaya bak;bugünkü hava;dışarıda hava nasıl
+W|web.yarinhava|yarın hava durumu|Yarının hava durumu|yarın hava nasıl olacak;yarın yağmur var mı;yarınki hava durumu;yarın hava nasıl;yarın hava kaç derece;yarın yağmur yağar mı;yarın hava durumu;yarın kar yağacak mı
+W|web.haber|son dakika haberleri|Haberler|haberleri göster;son dakika haberleri;bugün haberlerde ne var;gündemde ne var;haberlere bak;son haberler;haberleri aç;haberler ne;gündem ne
+W|web.doviz|döviz kurları|Döviz kurları|döviz kurları;kurlar ne durumda;döviz ne kadar oldu;döviz kurlarını göster;kurlara bak
+W|web.dolar|dolar kaç lira|Dolar kuru|dolar kaç lira;dolar ne kadar;dolar kuru;dolar kaç oldu;bugün dolar kaç lira;dolar bugün ne kadar;dolar ne oldu;dolar kurunu göster
+W|web.euro|euro kaç lira|Euro kuru|euro kaç lira;euro ne kadar;euro kuru;euro kaç oldu;bugün euro kaç lira;euro kurunu göster
+W|web.altin|gram altın fiyatı|Altın fiyatı|altın fiyatları;gram altın ne kadar;altın kaç lira;çeyrek altın ne kadar;altın ne kadar;bugün altın kaç lira;altın fiyatlarına bak
+W|web.mac|bugünkü maçlar|Maçlar|bugün hangi maçlar var;maç sonuçları;bugünkü maçlar;bu akşam maç var mı;bugün maç var mı;maçlar kaç kaç;maç kaçta;maç kaç kaç;akşam kimin maçı var
+W|web.puan|süper lig puan durumu|Puan durumu|puan durumu;lig sıralaması;süper lig puan durumu;ligde kim birinci;puan tablosu;ligde durum ne;süper lig sıralaması;süper ligde kim önde
+W|web.eczane|bana yakın nöbetçi eczane|Nöbetçi eczaneler|nöbetçi eczane;nöbetçi eczaneleri bul;açık eczane var mı;bu gece hangi eczane açık;yakında açık eczane var mı;nöbetçi eczane nerede;nöbetçi eczane hangisi
+W|web.namaz|namaz vakitleri|Namaz vakitleri|namaz vakitleri;ezan ne zaman okunacak;ezan saati;akşam ezanı kaçta;namaz kaçta;ezana ne kadar var;akşam namazı kaçta;ezan kaçta okunuyor;bugün ezan kaçta;namaz saatleri;ezan vakitleri
+W|web.trafik|trafik yoğunluğu|Trafik|trafik nasıl;yol durumu nasıl;trafik yoğun mu;yollar açık mı;trafik var mı;yollar kalabalık mı;trafiğe bak
+W|web.deprem|son depremler|Son depremler|son depremler;deprem mi oldu;az önce deprem oldu mu;deprem oldu mu;nerede deprem oldu;deprem haberleri
+W|web.sinema|vizyondaki filmler|Vizyondaki filmler|vizyondaki filmler;sinemada ne var;sinemada hangi filmler var;sinemada ne oynuyor;hangi filmler vizyonda
+W|web.televizyon|bu akşam televizyonda ne var|Televizyon akışı|televizyonda ne var;bu akşam televizyonda ne var;yayın akışı;televizyonda bugün ne var;bu akşam hangi dizi var;televizyon programı
+W|web.benzin|benzin fiyatları|Benzin fiyatları|benzin kaç lira;benzin fiyatları;motorin ne kadar;akaryakıt fiyatları;bugün benzin kaç lira;benzin ne kadar;mazot kaç lira
+W|web.burc|günlük burç yorumları|Burç yorumları|burç yorumları;günlük burcum;bugün burcumda ne var;burcum ne diyor;burçlara bak
+W|web.tarif|kolay yemek tarifleri|Yemek tarifleri|yemek tarifi bul;bugün ne pişirsem;kolay yemek tarifleri;akşama ne pişirsem;akşama ne yapsam;ne yemek yapayım;bana yemek tarifi ver;akşama ne yemek yapsam
+W|web.restoran|yakınımdaki restoranlar|Yakındaki restoranlar|yakınlarda restoran var mı;yakındaki restoranlar;nerede yemek yiyebilirim;yakında nerede yemek yenir;yakındaki lokantalar;açık lokanta var mı
+W|web.resmitatil|bu yılki resmi tatiller|Resmî tatiller|resmi tatiller ne zaman;bayram ne zaman;sıradaki tatil ne zaman;bayrama kaç gün var;bayrama ne kadar kaldı;bu yıl tatiller ne zaman

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screen_service_label">soriX-AAG screen control</string>
+    <string name="screen_service_description">Lets the assistant read the open app, tap and type for you. While a Gemini conversation is running, the text on the screen, and screenshots if you allow them, are sent to Google Gemini.</string>
+</resources>

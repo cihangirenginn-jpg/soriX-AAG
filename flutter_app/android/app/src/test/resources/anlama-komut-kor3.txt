@@ -1,0 +1,81 @@
+# Son kör sınav: bütün ayarlar bittikten sonra, son eğitimden önce yazıldı. Eğitimde kullanılmaz.
+karanlık görünüme geçir | RUN karanlik.on
+gece modu açık mı | RUN karanlik.mi
+otomatik döndürme kapansın | RUN dondurme.off
+güç tasarrufundan çık | RUN tasarruf.off
+rahatsız etme açık mı | RUN rahatsiz.mi
+konum bilgisini kapat | RUN konum.off
+mavi ışık filtresi açılsın | RUN geceisigi.on
+dokunma titreşimini kapat | RUN dokunmatitresim.off
+veri tasarrufu açık mı | RUN veritasarruf.mi
+bildirim noktalarını kaldır | RUN bildirimnoktasi.off
+çift dokunma özelliğini aç | RUN ciftdokun.on
+yüksek kontrastlı yazıyı aç | RUN kontrast.on
+pil sayfasına gir | RUN pilayar
+ekran yansıtma ayarlarına git | RUN yansit
+gizlilik panosunu göster | RUN gizlilik
+internet paylaşımı sayfasını aç | RUN hotspot
+klavye ayarları nerede | RUN klavye
+güncel konum izinlerine bak | RUN konumayar
+rahatsız etme ayarlarına girer misin | RUN modlar
+arka plan resmini değiştirmek istiyorum | RUN duvarkagidi
+şarkıyı durdurur musun | RUN duraklat
+sıradaki şarkıyı çal | RUN sonraki
+bir önceki şarkıyı aç | RUN onceki
+hızlı ayarları açar mısın | RUN hizliayar
+telefon çok yavaşladı | RUN arkaplan
+şu metni kopyalar mısın | RUN kopyala
+gelen çağrıyı reddet | RUN reddet
+ön kamera açılsın | RUN selfie
+video kaydını başlat | RUN videocek
+indirilen dosyalara bakalım | RUN indirilenler
+takvime yeni randevu yaz | RUN yenietkinlik
+ses kaydını başlatır mısın | RUN kaydedici
+ekran beş dakika boyunca açık kalsın | RUN sure300
+yazılar daha büyük olsun | RUN yazibuyuk
+zil sesini iyice kıs | RUN zilkis
+telefonu titreşim moduna geçir | RUN titresim
+bugün hangi gündeyiz | RUN gun
+yarın ayın kaçı oluyor | RUN yarin
+pilin sıcaklığı kaç derece | RUN pilsicaklik
+telefonda boş alan kaldı mı | RUN bosalan
+hangi kablosuz ağa bağlıyım | RUN agadi
+internet şu an çalışıyor mu | RUN internetvarmi
+telefon kaç gündür açık | RUN acikkalma
+yarın sabah alarm kurulu mu | RUN siradakialarm
+bir zar atalım | RUN zaratma
+bana yardım eder misin | RUN neyapar
+yarın hava yağmurlu mu | RUN web.yarinhava
+bugün altın ne kadar olmuş | RUN web.altin
+yakındaki nöbetçi eczaneyi bul | RUN web.eczane
+akşam hangi maç var | RUN web.mac
+müziği duraklatma | -
+telefonu cevaplama | -
+bildirimleri gösterme | -
+arka planı temizleme | -
+yazıları büyütme | -
+bunu kopyalama | -
+şarkıyı değiştirme | -
+videoyu ileri sarma | -
+konum ayarlarını gösterme | -
+karanlık moda geçmesin | -
+kapanan dükkanın önünde bekle | -
+müzik öğretmeni gelmedi | -
+şarkıyı kim söylüyor | -
+bildirdiğim adrese gelsin | -
+konuyu uzatma | -
+alarmı ben kurmadım | -
+harf notum düşük | -
+klavyenin rengi güzel | -
+ekranda çizik var | -
+yazıhaneye uğra | -
+kopyala yapıştır yapmış ödevi | -
+hava atıyor herkese | -
+yarın hangi filme gidelim | -
+bugün kaç kişi geldi | -
+sayfayı kaybettim | -
+video kaset buldum | -
+rehberdeki numarayı bulamadım | -
+arkadaki plan çok güzel | -
+pilav pişirdim | -
+zilin bozuk senin | -

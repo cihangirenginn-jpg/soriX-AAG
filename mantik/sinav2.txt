@@ -1,0 +1,112 @@
+gözüm yoruldu bu beyazlıktan|karanlik.on;parlak.azalt;geceisigi.on
+merdivenlerde ışık yanmıyor|fener.on
+elimdeki ışık boşuna yanıyor|fener.off
+kızım aramış duymadım yine|zilac
+mahkeme salonundayım|sessizzil;rahatsiz.on;titresim
+gece oldu hâlâ mesaj geliyor uyuyamıyorum|rahatsiz.on;sessizzil;bildirimsus
+yazılar karınca gibi|yazibuyuk
+harfler kocaman olmuş sığmıyor|yazikucuk
+ekran kendi kendine yan dönüyor sinir oldum|dondurme.off
+videoyu yatay izleyeceğim ama dönmüyor|dondurme.on
+kulaklığım bağlanmıyor bir türlü|bluetooth.on;eslestir
+yeni aldığım kulaklığı tanıtacağım|eslestir;bluetooth.on
+bu parçadan sıkıldım|sonraki
+demin çalan güzeldi onu bir daha|onceki
+biri kapıya geldi müzik beklesin|duraklat
+müzik kaldığı yerden sürsün|oynat
+filmde ne dedikleri anlaşılmıyor|v.ac
+hoparlör kulağımı patlattı|v.kis
+bu telefonun markası modeli neydi|model
+akşama kadar dayanır mı bu şarj|pil
+bataryam eskimiş mi acaba|pilsaglik
+montumu alsam mı dışarısı nasıl|web.hava
+yarın piknik yapacağız yağar mı|web.yarinhava
+amerikaya para göndereceğim kur ne oldu|web.dolar
+almanyadan para gelecek kaç eder|web.euro
+gece gece ilaç lazım oldu|web.eczane
+köprü tıkalı mı şu an|web.trafik
+fenerin maçı kaçta bugün|web.mac
+sallandık mı az önce|web.deprem
+akşama ne pişirsem bilemedim|web.tarif
+sabah kaçta uyanacağım kurulu mu|alarmlar;siradakialarm
+navigasyon yerimi bulamıyor|konum.on
+evdeki internete bağlanayım|wifi.on
+modemden çıkayım faturalı hattı kullanacağım|wifi.off
+bu ekranı arkadaşıma göstereceğim resmini al|goruntu
+hocanın anlattıklarını sesli saklayayım|kaydedici
+telefon iyice ağırlaştı|arkaplan
+cebimde titresin yeter çalmasın|titresim
+artık eskisi gibi çalsın toplantı bitti|normalzil
+sabah alarmı duymayıp uyuyakaldım|alarmac
+alarm çok bağırıyor komşular uyanıyor|alarmkis
+dıt dıt mesaj sesinden bıktım|bildirimsus
+yanlışlıkla sildiğim bildirim neydi|bildirimgecmis
+kabloyu taktım ama doluyor mu|sarjoluyormu
+sayfalar açılmıyor hat mı yok|internetvarmi
+laptopa telefondan internet vereceğim|hotspot
+kendi yüzümü çekeceğim|selfie
+çocuğun gösterisini filme alacağım|videocek
+yeni tanıştığım birinin numarasını saklayacağım|yenikisi
+az önce indirdiğim pdf nerede|indirilenler
+kararsız kaldım sen söyle olsun mu olmasın mı|evethayir
+depoyu doldurmak kaça patlar|web.benzin
+ikindi ezanı kaçta|web.namaz
+memlekette neler oluyor|web.haber
+buralarda iyi kebapçı var mı|web.restoran
+hangi filmler gösterimde|web.sinema
+akşam hangi dizi var|web.televizyon
+yıldızlar benim için ne diyor|web.burc
+bu sene bayram kaç gün|web.resmitatil
+telefonum eski sürümde kaldı galiba|guncelleme
+uçak kalkıyor hostes uyardı|ucak.on
+uçaktan indim artık açılsın hatlar|ucak.off
+şarjım az kaldı uzun süre dayansın|tasarruf.on
+güneşin altında ekranı göremiyorum|parlak.artir
+gözümü yormasın yatmadan önce sarı olsun|geceisigi.on
+buradan çıkıp en başa gideyim|anaekran
+yanlış yere girdim bir önceki yere|geri
+arkada hangi uygulamalar duruyor|sonuyg
+az önce kullandığım programa döneyim|oncekiuyg;sonuyg
+çocuk kurcalamasın ekran sönsün|kilitle
+telefonuma parola koyacağım|kilitayar
+yasaklı siteye başka ülkeden gireceğim|vpn
+yukarıdan inen mesajları göreyim|bildirimpaneli
+arkadaki resimden sıkıldım değişsin|duvarkagidisec
+manzara çok güzel ölümsüzleştireyim|kamera
+geç mi kaldım acaba vakit ne|saat
+bugün günlerden ne ayın kaçı|tarih
+yemeği ocağa koydum süre tutacağım|sayaclar
+hesabı bölüşeceğiz kişi başı ne düşer|hesapmak
+ekran çabucak kararıyor okuyamıyorum|sure300;uyanikkal.on
+tarif okurken ekran hiç sönmesin|uyanikkal.on;sure300
+telefon ingilizce olmuş anlamıyorum|dil
+tuş takımını değiştireceğim|klavye
+yer kaplayan şeyleri göreyim|depolama
+şarjımı ne yiyor bu kadar|pilkullanim
+bu ay ne kadar internet harcadım|verikullanim
+filmi televizyona aktaracağım|yansit
+doktor randevumu unutmayayım bir yere yaz|yenietkinlik
+hangi uygulamalar yüklüydü telefonda|uygulamalar
+operatör hattımı değiştireceğim iki kart var|sim
+engellediğim bildirimleri düzenleyeceğim|bildirimayar
+telefona şifresiz parmağımla gireyim|parmakizi;kilitayar
+dün akşam teyzemler geldi|-
+bu ne biçim iş ya|-
+sen de haklısın aslında|-
+kapı çalıyor bakar mısın|-
+arabanın lastiği patlamış|-
+sofrayı topladın mı|-
+beşiktaşta oturuyorlar|-
+ayşe okuldan çıkmış geliyor|-
+bana bir kahve yapsana|-
+bu koltuk çok rahatmış|-
+kırmızı elbise sana çok yakışmış|-
+dedem köye gitti|-
+otobüs geç geldi bugün|-
+beni yanlış anladın galiba|-
+şekerim düştü tatlı yiyeyim|-
+muhasebeci faturaları istiyor|-
+yerleri sildim basma|-
+kombi bozuldu usta çağır|-
+sınavdan yetmiş aldım|-
+dişim ağrıyor uyuyamadım|-

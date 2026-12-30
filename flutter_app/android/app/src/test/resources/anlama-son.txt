@@ -1,0 +1,51 @@
+# Son ölçüm listesi: motor bittikten sonra yazıldı. İlk sonuç 40/50, sonra eksiklerin bir kısmı tamamlandı.
+feneri açıver bakalım | TORCH on
+şu lambayı söndürür müsün | TORCH off
+ortalık karanlık | TORCH on
+wifi'yi kapatır mısın | WIFI off
+bluetooth'u kapat da pil bitmesin | BLUETOOTH off
+uçak modunu aç | AIRPLANE on
+sesi iyice kıs | VOLUME_DOWN
+sesini yükselt biraz | VOLUME_UP
+sesi yüzde altmış beş yap | VOLUME_SET 65
+sesi kapatır mısın | MUTE
+ekran çok parlak gözüm ağrıdı | BRIGHTNESS_DOWN
+parlaklığı en aza indir | BRIGHTNESS_SET 10
+parlaklığı yetmiş yap | BRIGHTNESS_SET 70
+şarj yüzde kaç | BATTERY
+pil ne durumda | BATTERY
+saat kaça geldi | TIME
+ekranı kapatsana | LOCK
+ekran resmi al | SCREENSHOT
+ana ekrana geri dön | HOME
+önceki sayfaya git | BACK
+galeriyi gösterir misin | OPEN org.lineageos.glimpse
+hesap makinesine ihtiyacım var | OPEN com.android.calculator2
+whatsapp'a gir | APP whatsapp
+spotify'ı başlat | APP spotify
+feneri kapat ekranı kilitle | TORCH off; LOCK
+sesi kıs ve parlaklığı artır | VOLUME_DOWN; BRIGHTNESS_UP
+whatsapp'ı aç ve sohbetlere dokun | APP whatsapp; TAP sohbetler
+devam'a bas | TAP devam
+sağa kaydırır mısın | SCROLL saga
+on saniye say | TIMER 10
+kırk dakikaya sayaç kur | TIMER 2400
+yarın sekiz buçukta uyandır | ALARM 8:30
+sabah beşi yirmi geçe alarm kur | ALARM 5:20
+akşam dokuza alarm kur | ALARM 21:00
+internette en iyi pizza tarifi ara | WEB en iyi pizza tarifi
+mobil veri | ? MOBILE_DATA
+ışığı kapattın mı | -
+feneri nereye koydun | -
+sesini kes | MUTE
+telefonum çok yavaş | -
+kapat şu televizyonu | -
+ekranım kırıldı | -
+akşam yedide maç var | -
+pilav yaparken tuzu az koy | -
+arabayı çalıştır | -
+saatimi tamir ettir | -
+bluetooth kulaklık aldım | -
+alarm çalmadı bu sabah | -
+yarın erken kalkacağım | -
+geri dönüşüm kutusu dolu | -

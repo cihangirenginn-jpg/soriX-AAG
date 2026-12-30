@@ -1,0 +1,61 @@
+# Motordan önce yazıldı, geliştirirken bakılmadı. İlk sonuç 58/60.
+fenerimi yakabilir misin | TORCH on
+lambayı yak | TORCH on
+ışıkları kapat | TORCH off
+çok karanlık oldu burası | TORCH on
+şu feneri bir kapat | TORCH off
+wifi'yi kapatıver lütfen | WIFI off
+kablosuz interneti açar mısın | WIFI on
+bluetooth'u açsana | BLUETOOTH on
+mobil veriyi kapatabilir misin | MOBILE_DATA off
+uçak modunu devreye sok | AIRPLANE on
+sesi azıcık yükselt | VOLUME_UP
+hiç duymuyorum seni | VOLUME_UP
+ses fazla yüksek | VOLUME_DOWN
+sesi biraz düşürür müsün | VOLUME_DOWN
+sesi yetmişe getir | VOLUME_SET 70
+sesi en yükseğe getir | VOLUME_SET 100
+sessize al telefonu | MUTE
+ekranı göremiyorum çok karanlık | BRIGHTNESS_UP
+ekranın ışığını artırır mısın | BRIGHTNESS_UP
+ekran fazla parlak | BRIGHTNESS_DOWN
+parlaklığı yüzde otuza indir | BRIGHTNESS_SET 30
+pilim yüzde kaç | BATTERY
+ne kadar şarjım kaldı | BATTERY
+şu an saat kaç | TIME
+saatin kaç olduğunu söyle | TIME
+telefonu kilitler misin | LOCK
+ekran görüntüsü çek | SCREENSHOT
+ana ekrana gider misin | HOME
+geri döner misin | BACK
+kamerayı başlat | OPEN org.lineageos.aperture
+takvime bak | OPEN org.lineageos.etar
+galeriye gir | OPEN org.lineageos.glimpse
+instagram'ı açabilir misin | APP instagram
+telefonu yeniden başlat lütfen | REBOOT
+bluetooth ve wifi'yi aç | BLUETOOTH on; WIFI on
+feneri yak ve sesi sonuna kadar aç | TORCH on; VOLUME_SET 100
+sesi kısıp ekranı kapat | VOLUME_DOWN; LOCK
+ayarlara gir ekrana dokun | OPEN com.android.settings; TAP ekran
+gönder'e basar mısın | TAP gonder
+yedi numaraya dokunur musun | TAP 7
+yukarı kaydırsana | SCROLL yukari
+yirmi dakika sonra haber verir misin | TIMER 1200
+bir buçuk saat sonra uyandır | TIMER 5400
+on beş dakikalık zamanlayıcı başlat | TIMER 900
+sabah altı buçukta uyandır beni | ALARM 6:30
+dokuza yirmi kala alarm kur | ALARM 8:40
+yarın yedide alarm kur | ALARM 7:00
+internette dolar kaç lira ara | RUN web.dolar
+uçak modu | ? AIRPLANE
+fener | ? TORCH
+sesi açma | -
+uçak modunu kapatmanı istemiyorum | -
+telefonu yeniden başlatma | -
+pencereyi kapat | -
+bu film çok karanlık | -
+komşu çok bağırıyor | -
+saat sekizde evdeyim | -
+pilav yapmayı öğret | -
+şarkı söyle bana | -
+babam arabayı kilitledi mi | -

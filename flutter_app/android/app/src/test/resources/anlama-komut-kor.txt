@@ -1,0 +1,135 @@
+# Komut kataloğu için kör sınav. Model eğitilmeden önce yazıldı, eğitimde kullanılmaz.
+ekran yan dönmesin | RUN dondurme.off
+otomatik döndürmeyi devreye sok | RUN dondurme.on
+karanlık temaya geç | RUN karanlik.on
+telefonu koyu moda al | RUN karanlik.on
+karanlık mod açık mı | RUN karanlik.mi
+güç tasarrufunu çalıştır | RUN tasarruf.on
+pil tasarrufundan çık | RUN tasarruf.off
+rahatsız etme modunu açar mısın | RUN rahatsiz.on
+beni kimse rahatsız etmesin | RUN rahatsiz.on
+konumu kapatır mısın | RUN konum.off
+konum açık mı acaba | RUN konum.mi
+gece ışığını yakar mısın | RUN geceisigi.on
+mavi ışık filtresini kapat | RUN geceisigi.off
+dokunma seslerini kapatsana | RUN dokunmasesi.off
+tuşlara basınca titremesin | RUN dokunmatitresim.off
+veri tasarrufunu etkinleştir | RUN veritasarruf.on
+animasyonları kapat | RUN animasyon.off
+siyah beyaz moda geç | RUN siyahbeyaz.on
+bluetooth ayarlarına gir | RUN bluetoothayar
+wifi ayarlarını açar mısın | RUN wifiayar
+pil ayarlarını göster | RUN pilayar
+şarjı en çok ne harcıyor | RUN pilkullanim
+depolama ayarlarına git | RUN depolama
+ekran ayarlarını açsana | RUN ekranayar
+ses ayarlarına gir | RUN sesayar
+bildirim ayarları nerede | RUN bildirimayar
+gizlilik ayarlarını aç | RUN gizlilik
+güvenlik ayarlarına bak | RUN guvenlik
+parmak izi ayarlarına gir | RUN parmakizi
+klavye ayarlarını göster | RUN klavye
+dil ayarlarını aç | RUN dil
+internetimi paylaşmak istiyorum | RUN hotspot
+duvar kağıdını değiştirmek istiyorum | RUN duvarkagidi
+yüklü uygulamaları göster | RUN uygulamalar
+telefon hakkında sayfasına gir | RUN hakkinda
+tarih ve saat ayarlarını aç | RUN tarihayar
+bildirim geçmişine bak | RUN bildirimgecmis
+müziği duraklatır mısın | RUN duraklat
+şarkıyı durdursana | RUN duraklat
+sonraki şarkıyı çal | RUN sonraki
+bir önceki şarkıya geç | RUN onceki
+müziğe devam et | RUN oynat
+videoyu biraz ileri sar | RUN ilerisar
+bildirimleri gösterir misin | RUN bildirimpaneli
+hızlı ayarları indir | RUN hizliayar
+arka plandaki uygulamaları temizle | RUN arkaplan
+bunu kopyala | RUN kopyala
+buraya yapıştırır mısın | RUN yapistir
+bütün yazıyı seç | RUN hepsinisec
+sayfanın en başına çık | RUN sayfabasi
+gelen aramayı cevapla | RUN cevapla
+görüşmeyi kapat | RUN reddet
+ön kamerayla fotoğraf çek | RUN selfie
+video kaydetmek istiyorum | RUN videocek
+alarmlarımı gösterir misin | RUN alarmlar
+indirdiğim dosyaları göster | RUN indirilenler
+rehbere yeni kişi ekle | RUN yenikisi
+takvime toplantı ekle | RUN yenietkinlik
+ses kaydı almak istiyorum | RUN kaydedici
+ekran süresini beş dakikaya çıkar | RUN sure300
+ekran iki dakika sonra kapansın | RUN sure120
+yazıları biraz büyüt | RUN yazibuyuk
+yazılar çok küçük okuyamıyorum | RUN yazibuyuk
+zil sesini biraz yükselt | RUN zilac
+zil sesini sonuna kadar aç | RUN zilson
+alarm sesini kısar mısın | RUN alarmkis
+bildirim sesini kapatır mısın | RUN bildirimsus
+telefonu titreşime alır mısın | RUN titresim
+sessiz moddan çıkar telefonu | RUN normalzil
+bugün ayın kaçıydı | RUN tarih
+bugün günlerden neydi | RUN gun
+yarın hangi güne geliyor | RUN yarin
+yeni yıla kaç gün kaldı | RUN yilbasi
+telefon çok mu ısındı | RUN pilsicaklik
+pil sağlığı ne durumda | RUN pilsaglik
+telefon şarj oluyor mu şu an | RUN sarjoluyormu
+ne kadar boş yer kaldı | RUN bosalan
+hangi wifi'ye bağlıyım | RUN agadi
+internet bağlantım var mı | RUN internetvarmi
+telefonun android sürümü kaç | RUN androidsurum
+telefon ne kadar zamandır açık | RUN acikkalma
+parlaklık şu an yüzde kaç | RUN parlaklikkac
+ses şu an kaçta | RUN seskac
+sıradaki alarmım ne zaman | RUN siradakialarm
+bana bir zar atar mısın | RUN zaratma
+yazı tura atar mısın | RUN yazitura
+günaydın asistan | RUN gunaydin
+sana teşekkür ederim | RUN tesekkur
+neler yapabiliyorsun | RUN neyapar
+beni duyuyor musun | RUN dinliyormusun
+bugün hava nasıl | RUN web.hava
+yarın yağmur yağacak mı | RUN web.yarinhava
+dolar bugün kaç lira | RUN web.dolar
+son haberleri göster | RUN web.haber
+nöbetçi eczane nerede | RUN web.eczane
+bugün maç var mı | RUN web.mac
+akşam ezanı kaçta okunuyor | RUN web.namaz
+pil tasarrufunu aç ve parlaklığı kıs | RUN tasarruf.on; BRIGHTNESS_DOWN
+karanlık modu açıp sesi kıs | RUN karanlik.on; VOLUME_DOWN
+karanlıkta yürümeyi sevmem | -
+konumu bana mesaj at | -
+yeni bir klavye aldım | -
+şarkı sözlerini ezberledim | -
+haberleri izlemiyorum artık | -
+dün maça gittik | -
+doların yükselmesi kötü oldu | -
+babamın ses kaydı duruyor | -
+güvenlik görevlisi geldi | -
+depoya bak bakalım | -
+kamera çantasını getir | -
+uygulamayı sevmedim | -
+bu yazı çok güzel | -
+sayfanın köşesi yırtılmış | -
+video çok komikti | -
+alarm sesinden nefret ediyorum | -
+hava çok soğuktu dün | -
+eczaneden ilaç aldım | -
+altın yüzüğü kaybetmiş | -
+trafikte kaldık iki saat | -
+çocuklar parkta oynuyor | -
+yemeği ocaktan indir | -
+animasyon filmi izledik | -
+tasarruf etmemiz lazım | -
+parmağımı kestim | -
+rahatsız ettim kusura bakmayın | -
+telefonum evde kalmış | -
+bugün toplantı iptal oldu | -
+karanlık modu açma | -
+konumu kapatma sakın | -
+internet faturasını ödedin mi | -
+renkleri çok beğendim | -
+dil öğrenmek istiyorum | -
+bölge müdürü aradı | -
+hesabı öde çıkalım | -

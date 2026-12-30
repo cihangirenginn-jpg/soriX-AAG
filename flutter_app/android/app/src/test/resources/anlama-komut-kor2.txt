@@ -1,0 +1,164 @@
+# İkinci kör sınav: model ayarlandıktan sonra, yeniden eğitilmeden önce yazıldı. Eğitimde kullanılmaz.
+ekranı otomatik döndür | RUN dondurme.on
+ekran döndürme kapalı mı | RUN dondurme.mi
+gece temasını kaldır | RUN karanlik.off
+telefon karanlık moda geçsin | RUN karanlik.on
+batarya tasarrufunu başlatır mısın | RUN tasarruf.on
+pil tasarrufu açık mı | RUN tasarruf.mi
+rahatsız etmeyin modundan çık | RUN rahatsiz.off
+gps'i aç | RUN konum.on
+konum servisi çalışıyor mu | RUN konum.mi
+otomatik parlaklık kapansın | RUN otoparlak.off
+göz koruma modunu açar mısın | RUN geceisigi.on
+renkleri ters çevir | RUN terscevir.on
+gri ekrandan çıkar | RUN siyahbeyaz.off
+tıklama seslerini istemiyorum | RUN dokunmasesi.off
+kilit sesini kapatır mısın | RUN kilitsesi.off
+şarj sesi açık mı | RUN sarjsesi.mi
+internet tasarrufunu aç | RUN veritasarruf.on
+kalın yazıyı kapat | RUN kalin.off
+geçiş efektlerini kapatalım | RUN animasyon.off
+tek el modunu başlat | RUN tekel.on
+altyazıları açabilir misin | RUN altyazi.on
+ekran koruyucuyu devre dışı bırak | RUN ekrankoruyucu.off
+saatte saniye gözüksün | RUN saniye.on
+büyüteci aç | RUN buyutme.on
+erişilebilirlik sayfasını aç | RUN erisim
+hesap ayarlarına girelim | RUN hesaplar
+medya ayarlarını göster | RUN medyakontrol
+bellek kullanımına bakalım | RUN bellek
+kulaklığı eşleştirmek istiyorum | RUN eslestir
+ekranı televizyona yansıt | RUN yansit
+tema ayarlarına git | RUN temaayar
+ne kadar internet harcadım | RUN verikullanim
+saat dilimini değiştirmek istiyorum | RUN tarihayar
+cihaz bilgilerini göster | RUN hakkinda
+yeni parmak izi ekleyeceğim | RUN parmakizi
+klavyeyi değiştirmek istiyorum | RUN klavye
+telefonda yer açmak istiyorum | RUN depolama
+telefonun dilini değiştir | RUN dil
+konum ayarlarını aç | RUN konumayar
+kilit ekranı ayarlarına bak | RUN kilitayar
+uygulama yöneticisini aç | RUN uygulamalar
+varsayılan uygulamaları değiştir | RUN varsayilan
+sim kart ayarlarını göster | RUN sim
+mobil ağ ayarlarına gir | RUN mobilag
+eski bildirimleri göster | RUN bildirimgecmis
+zil sesimi değiştirmek istiyorum | RUN sesayar
+hotspot şifresini göster | RUN hotspotwifi
+yazı tipini değiştireceğim | RUN yaziboyutayar
+kayıtlı ağları göster | RUN wifikayitli
+çevredeki kablosuz ağları göster | RUN wifiayar
+şarkı kaldığı yerden devam etsin | RUN oynat
+müziği kes | RUN duraklat
+bu şarkıyı geç | RUN sonraki
+öbür şarkıya geç | RUN sonraki
+şarkıyı baştan başlat | RUN onceki
+videoyu geriye sar | RUN gerisar
+bildirim çubuğunu aç | RUN bildirimpaneli
+açık olan bütün uygulamaları kapat | RUN arkaplan
+son yazdığım harfi sil | RUN harfsil
+kopyaladığım yazıyı yapıştır | RUN yapistir
+sayfanın sonuna in | RUN sayfasonu
+telefonu aç arıyorlar | RUN cevapla
+aramayı kapatır mısın | RUN reddet
+selfie çekelim | RUN selfie
+kamerayı videoya al | RUN videocek
+hangi alarmlar kurulu | RUN alarmlar
+numara çevirmek istiyorum | RUN numaracevir
+bir numara kaydedeceğim | RUN yenikisi
+cumaya randevu ekle | RUN yenietkinlik
+mesaj yazmak istiyorum | RUN yenimesaj
+yazılım güncellemesi var mı | RUN guncelleme
+ekran on dakika açık kalsın | RUN sure600
+ekran kapanma süresi otuz saniye olsun | RUN sure30
+harfler çok küçük | RUN yazibuyuk
+yazı boyutunu normale getir | RUN yazinormal
+telefonun zilini yükselt | RUN zilac
+alarm sesi çok yüksek kıs | RUN alarmkis
+alarm sesini en sona getir | RUN alarmson
+bildirim sesi biraz artsın | RUN bildirimac
+telefon sadece titresin | RUN titresim
+telefon artık sesli çalsın | RUN normalzil
+telefon çalmasın | RUN sessizzil
+bugünkü tarih nedir | RUN tarih
+bugün cuma mı günlerden ne | RUN gun
+hangi aydayız şimdi | RUN ay
+dün neydi günlerden | RUN dun
+yılbaşına kaç gün var | RUN yilbasi
+telefonun ısısı kaç | RUN pilsicaklik
+bataryanın sağlığı iyi mi | RUN pilsaglik
+telefonda kaç gigabayt boş yer var | RUN bosalan
+boşta ne kadar ram var | RUN bosbellek
+hangi internete bağlandım | RUN agadi
+telefonun ip adresi ne | RUN ipadresi
+şu an internet var mı | RUN internetvarmi
+bu telefonun modeli nedir | RUN model
+ekranın çözünürlüğü kaç | RUN cozunurluk
+kaç tane uygulama yüklü | RUN uygsayisi
+alarmım kaçta çalacak | RUN siradakialarm
+telefon şu an sessizde mi | RUN zilmodu
+işlemci sıcaklığı ne kadar | RUN islemcisicak
+iki tane zar at | RUN ciftzar
+yazı mı tura mı at bakalım | RUN yazitura
+aklından bir sayı tut | RUN rastgele
+selam nasılsın | RUN nasilsin
+iyi geceler asistan | RUN iyigeceler
+çok sağ ol | RUN tesekkur
+senin ismin ne | RUN adin
+sen neler yapıyorsun | RUN neyapar
+orada mısın asistan | RUN dinliyormusun
+hava bugün nasıl olacak | RUN web.hava
+yarınki hava nasıl | RUN web.yarinhava
+euro bugün ne kadar | RUN web.euro
+gram altın kaç lira | RUN web.altin
+süper ligde sıralama nasıl | RUN web.puan
+namaz saatleri | RUN web.namaz
+yollarda trafik var mı | RUN web.trafik
+deprem oldu mu az önce | RUN web.deprem
+televizyonda bu akşam ne var | RUN web.televizyon
+benzin ne kadar oldu | RUN web.benzin
+akşama ne yemek yapsam | RUN web.tarif
+bildirim ayarlarını aç sonra sesi kapat | RUN bildirimayar; MUTE
+konumu kapat wifi'yi de kapat | RUN konum.off; WIFI off
+ekranı temizle bez getir | -
+şarkıcı konsere geç kalmış | -
+renkli ekran almış kendine | -
+gece temizlik yaptık | -
+konum olarak merkeze yakın | -
+tasarruf hesabı açtırdım bankada | -
+bataryayı servise verdim | -
+yazı tahtasını sil | -
+bildirim yapmadan izin kullanmış | -
+klavyeye su döktüm | -
+harfleri tek tek öğrendi | -
+hava yastığı patlamış | -
+eczane kapanmış geç kaldık | -
+dolar almayı düşünmüyorum | -
+altın gibi kalbi var | -
+maç bileti buldun mu | -
+filmin sonunu söyleme | -
+tarih dersinden kaldım | -
+gün boyu uyudum | -
+ayın sonunu getiremiyoruz | -
+yılbaşında nereye gidiyoruz | -
+sıcak bir çorba iç | -
+model uçak yapıyor | -
+operatör doktor geldi | -
+karar mahkemeden çıktı | -
+zarfı postaya at | -
+turayı iptal etmişler | -
+kopyayı arşive kaldır | -
+arama kurtarma ekibi geldi | -
+rehber öğretmen çağırdı | -
+kamera kayıtlarını polis aldı | -
+video dersi yarına kaldı | -
+güncel haberi okudun mu | -
+satırları düzelt ödevi bitir | -
+hattı kapattırdım geçen ay | -
+gizlilik kararı vermiş mahkeme | -
+karanlık temayı kapatma | -
+animasyonları açma | -
+müziği durdurma | -
+aramayı cevaplama | -
+wifi ayarlarını açma | -

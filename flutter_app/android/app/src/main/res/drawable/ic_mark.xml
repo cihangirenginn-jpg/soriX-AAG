@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- An X made of sound bars. The same shape is drawn in lib/widgets/voice_mark.dart. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <path
+        android:pathData="M14.00,15.50 L14.00,24.50"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="11.00"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M14.00,75.50 L14.00,84.50"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="11.00"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M32.00,30.50 L32.00,37.50"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="11.00"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M32.00,62.50 L32.00,69.50"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="11.00"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M50.00,47.50 L50.00,52.50"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="11.00"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M68.00,30.50 L68.00,37.50"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="11.00"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M68.00,62.50 L68.00,69.50"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="11.00"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M86.00,15.50 L86.00,24.50"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="11.00"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M86.00,75.50 L86.00,84.50"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="11.00"
+        android:strokeLineCap="round"/>
+</vector>
