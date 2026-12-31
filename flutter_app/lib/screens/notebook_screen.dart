@@ -169,7 +169,8 @@ class _NotebookScreenState extends State<NotebookScreen> {
               onPressed: _thinking ? null : AssistantService.thinkNow,
               child: Text(t('Şimdi düşün')),
             ),
-          ],
+          ] else
+            Text(t('Bunun için Qwen gerekiyor. Ayarlar sayfasından indirebilirsin.')),
         ],
       ),
     );

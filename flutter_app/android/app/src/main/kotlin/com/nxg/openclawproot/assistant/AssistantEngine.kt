@@ -110,6 +110,7 @@ object AssistantEngine {
             "lessons" to lessons,
             "night" to Night.working,
             "notebook" to notebook,
+            "model" to ModelStore.map(),
             "armed" to (now < armedUntil || followUp.isOpen(now)),
             "pending" to if (pending.isNotEmpty() && now < pendingUntil) pendingText else "",
             "log" to log.toList()

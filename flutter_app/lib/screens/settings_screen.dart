@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../l10n.dart';
 import '../services/assistant_service.dart';
 import '../theme.dart';
+import '../widgets/model_panel.dart';
 import 'access_screen.dart';
 import 'notebook_screen.dart';
 
@@ -142,6 +143,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 value: state.spoken,
                 onChanged: AssistantService.setSpeaker,
               ),
+              _Heading(t('Anlaması')),
+              ModelTile(model: state.model),
               _Heading(t('Seni tanıması')),
               ListTile(
                 leading: const Icon(Icons.menu_book_outlined),

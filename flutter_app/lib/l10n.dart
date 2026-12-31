@@ -221,4 +221,58 @@ const _english = {
   'Android izni eksik, vermek için dokun':
       'Android permission missing, tap to give it',
   'şimdi': 'now',
+  'Anlaması':
+      'Understanding',
+  'Dil modeli: Qwen':
+      'Language model: Qwen',
+  'Yüklü. İnternetsiz çalışır.':
+      'Installed. Works without the internet.',
+  'Dolaylı sözlerini anlamam için, 507 MB':
+      'So I understand what you say indirectly, 507 MB',
+  'Bu telefonun işlemcisi modeli çalıştıramıyor':
+      'The processor of this phone cannot run the model',
+  'Dosya denetleniyor...':
+      'Checking the file...',
+  'Duraklatıldı':
+      'Paused',
+  'İndir':
+      'Download',
+  'Devam et':
+      'Continue',
+  'Duraklat':
+      'Pause',
+  'indi':
+      'downloaded',
+  'Telefonda yer yok. Yaklaşık 700 MB boş yer gerekiyor.':
+      'Not enough space on the phone. About 700 MB must be free.',
+  'Wi-Fi gitti, mobil veri harcamamak için durdum.':
+      'Wi-Fi is gone. I stopped so that no mobile data is used.',
+  'Bağlantı koptu. İnen kısım duruyor.':
+      'The connection was lost. What has arrived is kept.',
+  'Dosya şu an verilmiyor. Daha sonra yeniden dene.':
+      'The file is not available right now. Try again later.',
+  'Dosya bozuk indi ve silindi. Yeniden indir.':
+      'The file arrived damaged and was deleted. Download it again.',
+  'İndirme başlatılamadı':
+      'The download could not start',
+  'Qwen\'i indir':
+      'Download Qwen',
+  'Qwen, telefonun içinde çalışan küçük bir dil modeli. "Merdivenlerde ışık yanmıyor" gibi dolaylı sözleri onunla anlarım.\n\n507 MB iner ve o kadar yer kaplar. Bir kez iner, sonra internetsiz çalışır, güncellemede yeniden inmez.\n\nDosya huggingface.co adresinden gelir. Söylediklerin oraya gitmez.':
+      'Qwen is a small language model that runs inside the phone. With it I understand indirect sentences such as "Merdivenlerde ışık yanmıyor" (the stairs are dark).\n\nIt downloads 507 MB and takes that much space. It comes once, then works without the internet, and updates do not fetch it again.\n\nThe file comes from huggingface.co. What you say is not sent there.',
+  'Şu an mobil veri ya da sınırlı bir bağlantı kullanıyorsun.':
+      'You are using mobile data or a limited connection right now.',
+  'Yine de indir':
+      'Download anyway',
+  'Dolaylı sözlerini de anlayayım mı?':
+      'Shall I understand indirect sentences too?',
+  'Bunun için bir kez 507 MB indirmem gerekiyor.':
+      'For that I have to download 507 MB once.',
+  'Şimdi değil':
+      'Not now',
+  'Qwen silinsin mi?':
+      'Delete Qwen?',
+  '507 MB yer açılır. Öğrettiğin sözler kalır, ama dolaylı sözlerini anlayamam. Yeniden indirebilirsin.':
+      'This frees 507 MB. The phrases you taught stay, but I will not understand indirect sentences. You can download it again.',
+  'Bunun için Qwen gerekiyor. Ayarlar sayfasından indirebilirsin.':
+      'This needs Qwen. You can download it in the settings.',
 };

@@ -16,6 +16,6 @@ The source code of soriX-AAG is under the [MIT License](LICENSE). The APK also c
 | [OkHttp](https://github.com/square/okhttp) | Optional Gemini chat | Apache 2.0 |
 | [JNA](https://github.com/java-native-access/jna) | Used by Vosk | Apache 2.0 or LGPL 2.1 |
 
-Not in the APK, downloaded separately if you want it: [Qwen3.5 0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B), Apache 2.0.
+Not in the APK, the app downloads it if you want it: [Qwen3.5 0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B), Apache 2.0.
 
 The CC BY-SA license covers the seda model files, which are included as they were published.

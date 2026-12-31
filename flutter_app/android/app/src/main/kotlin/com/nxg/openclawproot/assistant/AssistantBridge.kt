@@ -24,6 +24,7 @@ object AssistantBridge {
         AssistantEngine.refreshSpeaker(app)
         AssistantEngine.refreshLanguage(app)
         AssistantEngine.refreshAccess(app)
+        ModelStore.refresh(app)
         Night.plan(app)
         KeepAlive.ensure(app, "uygulama")
         MethodChannel(messenger, "com.nxg.openclawproot/assistant").setMethodCallHandler { call, result ->
@@ -111,6 +112,15 @@ object AssistantBridge {
                 }
                 "usagePage" -> result.success(try { app.startActivity(Access.usagePage()); true } catch (_: android.content.ActivityNotFoundException) { false })
                 "thinkNow" -> { if (!Night.working) Thread({ Night.think(app) }, "night").start(); result.success(true) }
+                "modelMetered" -> result.success(ModelStore.metered(app))
+                "modelLoad" -> try {
+                    ModelService.start(app, call.argument<Boolean>("mayCost") == true); result.success(true)
+                } catch (e: IllegalStateException) {
+                    result.error("MODEL", e.message, null)
+                }
+                "modelStop" -> { ModelStore.stop(); result.success(true) }
+                "modelDelete" -> AssistantEngine.quietly { ModelStore.delete(app); main.post { result.success(true) } }
+                "modelHide" -> { ModelStore.hide(app); result.success(true) }
                 "checkRoot" -> { AssistantEngine.checkRoot(); result.success(true) }
                 else -> result.notImplemented()
             }

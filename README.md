@@ -89,8 +89,9 @@ Good to know:
   in the background. Brightness and the silent mode ask for a permission of their own.
 - Some commands still need root, such as mobile data, location, restarting and switching off.
 - **Screen control** is an accessibility service. It can read and tap the open app, so turn it on only if you want that.
-- The language model (507 MB) is not in the APK. Everything else works without it. See
-  [how to add it](docs/development.md#reasoning-engine). For now that needs root.
+- The language model (507 MB) is not in the APK. The app offers to download it once from its public page on Hugging Face,
+  and it needs no internet after that. Everything except indirect sentences and night school works without it. It needs
+  a processor from about 2018 or later and 1.2 GB of free memory while it thinks.
 - This is a demo, signed with a development key. A later release may have to be installed from scratch.
 
 ## Privacy
@@ -98,6 +99,7 @@ Good to know:
 - Commands are handled on the phone. Neither your voice nor your words are sent anywhere.
 - The app has no analytics and no ads.
 - Searches such as "Dolar kaç lira" open the browser.
+- Downloading the language model contacts huggingface.co, only when you tap the button. Nothing you said is sent.
 - Free conversation with Google Gemini is optional, off by default and needs your own key. During such a chat your voice
   goes to Google. **Work on the phone only** switches it off completely.
 - Learned phrases, the notebook and the diary of actions stay on the phone. Text that looks like a password or a number is not stored.

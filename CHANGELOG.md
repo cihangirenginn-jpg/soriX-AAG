@@ -19,6 +19,11 @@ Learning
 - "What it may see": a separate choice for each kind of data. Everything that watches is off at first. Turning one off
   deletes what was collected.
 
+Language model
+
+- The app downloads Qwen itself: 507 MB, once, only after you agree. It shows the progress, can be paused, goes on where
+  it stopped and checks the file. It warns before it uses mobile data. Until now this needed root and a computer.
+
 Understanding
 
 - Understands by the result: every job has a line that says what is different afterwards ("a dark place becomes bright").

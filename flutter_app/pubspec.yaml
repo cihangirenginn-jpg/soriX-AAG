@@ -1,7 +1,7 @@
 name: sorix_aag
 description: Offline Turkish voice assistant that controls the phone.
 publish_to: 'none'
-version: 1.7.0+40
+version: 1.7.0+42
 
 environment:
   sdk: '>=3.2.0 <4.0.0'

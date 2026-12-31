@@ -15,6 +15,7 @@
 | `SecondPass.kt` | Listens to a sentence in several ways and picks the meaning that fits best |
 | `Syllables.kt`, `Mend.kt` | Finds the command that sounds closest, repairs small hearing mistakes |
 | `Understanding.kt`, `IntentModel.kt` | Rules first, then a small trained model |
+| `ModelStore.kt` | Downloads the language model, goes on after a break, checks it |
 | `Reason.kt`, `NameWatch.kt` | Asks the language model when nothing else understood |
 | `Brain.kt` | Learned phrases and the diary |
 | `Kin.kt` | Whether two sentences say the same, nearly the same or the opposite |
@@ -91,8 +92,10 @@ own phrases and keeps the new one only when `sinav.bin` does not get worse.
    `assets/mantik`.
 
 The language model is `Qwen3.5-0.8B-Q4_0.gguf` (507 MB) from
-[unsloth/Qwen3.5-0.8B-GGUF](https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF). The app looks for it in its private
-folder, which only root can write to:
+[unsloth/Qwen3.5-0.8B-GGUF](https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF). The app downloads it from there, always
+the same version: address, size and SHA-256 are in `ModelStore.kt`. With another model the trained layer does not fit, so
+train again when you change it. To try one that is not published, put it into the private folder of the app, which only
+root can write to:
 
 ```sh
 adb push Qwen3.5-0.8B-Q4_0.gguf /data/local/tmp/model.gguf

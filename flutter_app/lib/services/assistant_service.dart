@@ -80,6 +80,41 @@ class AccessRow {
         granted = map['granted'] as bool;
 }
 
+/// The language model on the phone, or on its way there.
+class ModelState {
+  /// none, loading, checking, paused, ready, or unfit when this phone cannot run it.
+  final String state;
+
+  /// Why it stopped: space, metered, connection, refused, broken, or empty.
+  final String problem;
+  final int done, size;
+
+  /// The user does not want to see the offer on the home screen.
+  final bool hidden;
+
+  const ModelState({
+    this.state = 'ready',
+    this.problem = '',
+    this.done = 0,
+    this.size = 507154688,
+    this.hidden = false,
+  });
+
+  bool get ready => state == 'ready';
+  bool get busy => state == 'loading' || state == 'checking';
+  double get share => size == 0 ? 0 : done / size;
+
+  factory ModelState.fromMap(Map<dynamic, dynamic>? map) => map == null
+      ? const ModelState()
+      : ModelState(
+          state: map['state'] as String? ?? 'ready',
+          problem: map['problem'] as String? ?? '',
+          done: (map['done'] as num? ?? 0).toInt(),
+          size: (map['size'] as num? ?? 507154688).toInt(),
+          hidden: map['hidden'] as bool? ?? false,
+        );
+}
+
 /// Snapshot of the native assistant. The logic lives in Kotlin so that it keeps
 /// working when the Flutter UI is gone; this side only displays it.
 class AssistantState {
@@ -128,6 +163,7 @@ class AssistantState {
 
   /// Of the screens and notifications. The assistant itself listens and answers in Turkish.
   final String language;
+  final ModelState model;
 
   const AssistantState({
     this.voice = 'off',
@@ -151,6 +187,7 @@ class AssistantState {
     this.spoken = false,
     this.log = const [],
     this.language = 'tr',
+    this.model = const ModelState(),
   });
 
   bool get isListening => voice == 'on';
@@ -182,6 +219,7 @@ class AssistantState {
         localOnly: map['localOnly'] as bool? ?? false,
         spoken: map['spoken'] as bool? ?? false,
         language: map['language'] as String? ?? 'tr',
+        model: ModelState.fromMap(map['model'] as Map?),
         log: [
           for (final e in map['log'] as List? ?? const [])
             AssistantLogEntry(
@@ -266,6 +304,16 @@ class AssistantService {
 
   static Future<void> setLanguage(String code) =>
       _channel.invokeMethod('setLanguage', {'code': code});
+
+  /// Whether the connection costs money, as far as Android knows.
+  static Future<bool> modelMetered() async =>
+      await _channel.invokeMethod<bool>('modelMetered') ?? false;
+  static Future<void> loadModel({required bool mayCost}) =>
+      _channel.invokeMethod('modelLoad', {'mayCost': mayCost});
+  static Future<void> stopModel() => _channel.invokeMethod('modelStop');
+  static Future<void> deleteModel() => _channel.invokeMethod('modelDelete');
+  static Future<void> hideModel() => _channel.invokeMethod('modelHide');
+
   static Future<void> checkRoot() => _channel.invokeMethod('checkRoot');
   static Future<void> submit(String text) =>
       _channel.invokeMethod('submit', {'text': text});

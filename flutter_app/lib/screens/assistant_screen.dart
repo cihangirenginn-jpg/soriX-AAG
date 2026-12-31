@@ -5,6 +5,7 @@ import 'package:permission_handler/permission_handler.dart';
 import '../l10n.dart';
 import '../services/assistant_service.dart';
 import '../theme.dart';
+import '../widgets/model_panel.dart';
 import '../widgets/voice_mark.dart';
 import 'notebook_screen.dart';
 import 'settings_screen.dart';
@@ -164,6 +165,7 @@ class _AssistantScreenState extends State<AssistantScreen> {
             ),
           ),
           if (_state.pending.isNotEmpty) _ConfirmCard(text: _state.pending),
+          if (!small) ModelCard(model: _state.model),
           Expanded(child: _Log(state: _state)),
           SizedBox(
             height: 48,
