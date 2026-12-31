@@ -100,12 +100,49 @@ object Understanding {
     /** One typed word is a whole request. A spoken one may be the half of "pile dokun". */
     fun typed(text: String) = if (CommandParser.fold(text) in POWER) "pil kaç" else text
 
+    private val SKY = setOf("hava", "havasi", "nasil", "nasilmis", "durumu", "durumunu", "bugun", "yarin", "simdi", "olacak", "kac", "derece", "goster", "soyle", "ne", "bana", "ilcesinde", "ilinde", "sehrinde",
+        "durumuna", "bak", "bakar", "mi", "mu", "var", "yagacak", "yagar", "yagiyor", "olur")
+    private val RAIN = setOf("yagmur", "kar")
+    private val DAYS = setOf("pazartesi", "sali", "carsamba", "persembe", "cuma", "cumartesi", "pazar", "hafta", "haftaya", "sonu", "gunu")
+    private val HERE = setOf("da", "de", "ta", "te")
+    private val PLACE = Regex(".{2,}([dt][ae]|n?[iu]n)")
+
+    /** "Kayseri'de hava nasıl", "cumartesi hava nasıl olacak": the weather of a place or a day somebody named. It is searched on the internet. */
+    private fun weather(tokens: List<String>, f: List<String>): LocalTask? {
+        val w = f.flatMap { it.split(" ") }
+        if (w[0].startsWith("internet")) return null
+        val rain = w.firstOrNull { it in RAIN }?.takeIf { w.any { v -> v.startsWith("yag") && v !in RAIN } || "var" in w && ("mi" in w || "mu" in w) }
+        val report = w.any { it.startsWith("durumu") } || rain != null
+        if (rain == null && w.none { it == "hava" || it == "havasi" } || !report && w.none { it.startsWith("nasil") || it == "derece" }) return null
+        val days = w.filter { it in DAYS }
+        val place = w.filter { it !in SKY && it !in FILLER && it !in RAIN && it !in DAYS && it !in HERE }
+        // The place comes first. "Hava durumu yanlış çıktı" is a complaint.
+        if (w.drop(w.indexOfFirst { it == "hava" || it == "havasi" || it == rain }).any { it in place || it in days }) return null
+        if (place.size > 3 || w.size > 9 || place.isEmpty() && (days.isEmpty() || days == listOf("gunu"))) return null
+        if (!report && place.isNotEmpty() && place.none(PLACE::matches) && w.none { it in HERE }) return null
+        // "Konya'da": only the name is looked for.
+        val said = tokens.map { it.substringBefore('\'').substringBefore('’') }.filter { CommandParser.fold(it) in place || CommandParser.fold(it) in days }
+        return LocalTask.Web((said + (if ("yarin" in w) listOf("yarın") else emptyList()) + "hava durumu").joinToString(" "))
+    }
+
+    private val NEW = Regex("(indir|yukle|kur)(mek|mak|mem|mam|ecegim|yecegim|acagim|elim|yelim|alim|eyim|yeyim|ayim)?")
+    private val PROGRAM = Regex("(uygulama|program|oyun)(yi|i|u|lar|lari)?")
+
+    /** "Uygulama indirmek istiyorum" without a name: the shop is where that begins. */
+    private fun shopping(f: List<String>): Boolean {
+        val w = f.filter { it !in FILLER && it !in setOf("yeni", "bir", "istiyorum", "lazim", "telefona", "baska") }
+        return w.size == 2 && PROGRAM.matches(w[0]) && NEW.matches(w[1])
+    }
+
     /** [now] is the minute of the day, needed only for "yarin". */
     fun of(text: String, numbered: Boolean = false, before: Before = Before(), now: Int = 0): Meaning {
         val tokens = text.trim().split(Regex("\\s+")).filter { CommandParser.fold(it).isNotEmpty() }
         if (tokens.isEmpty()) return Meaning()
         val f = tokens.map(CommandParser::fold)
         moved(f)?.let { return Meaning(listOf(it)) }
+        Use.of(text)?.let { return Meaning(listOf(LocalTask.Open(it))) }
+        weather(tokens, f)?.let { return Meaning(listOf(it)) }
+        if (shopping(f)) return Meaning(listOf(LocalTask.Open(Use.STORE)))
         val strict = LocalParser.parse(text, numbered)
         // Free text is passed on as it was said.
         if (strict.singleOrNull() is LocalTask.Type) return Meaning(IntentModel.command(text)?.let { listOf(catalog(it)) } ?: strict)
@@ -155,6 +192,7 @@ object Understanding {
         "acik uygulamalar" to LocalTask.Recents, "acilan uygulamalar" to LocalTask.Recents, "son acilan uygulamalar" to LocalTask.Recents,
         "son acik uygulamalar" to LocalTask.Recents, "acik uygulamalari goster" to LocalTask.Recents,
         "oncekine don" to device(Action.BACK), "onceki ekran" to device(Action.BACK), "onceki sayfa" to device(Action.BACK),
+        "alarm kur" to LocalTask.Run("alarmlar"), "yeni alarm" to LocalTask.Run("alarmlar"), "alarm ekle" to LocalTask.Run("alarmlar"),
         "vpn" to LocalTask.Run("vpn"), "veri tasarrufu" to LocalTask.Run("veritasarrufayar"), "pil bilgileri" to LocalTask.Run("pilayar")
     )
     private val HOME = setOf("ana sayfa", "ana ekran", "anasayfa", "ana menu")
@@ -426,6 +464,17 @@ object Understanding {
 
     private val CLOCK_NOUN = listOf("alarm", "sayac", "zamanlayici")
 
+    private val WAKE = Regex("uyan(acagim|acagimi|mak|mam|maliyim|ayim)")
+    private val RISE = Regex("kalk(acagim|acagimi|mak|mam|maliyim|ayim)")
+    private val NEED = setOf("lazim", "gerekiyor", "sart", "istiyorum", "hatirla", "unutma", "gerekli")
+
+    /** "Yarın sabah altıda uyanacağım": said to us, that is a wish. "Uyanmam" alone is a no. */
+    private fun rising(all: List<String>): Boolean {
+        val word = all.firstOrNull { WAKE.matches(it) || RISE.matches(it) } ?: return false
+        if ((word.endsWith("mam") || word.endsWith("mak")) && all.none { it in NEED }) return false
+        return WAKE.matches(word) || all.any { it == "yarin" || it.startsWith("sabah") || it == "hatirla" }
+    }
+
     /** Alarms and timers. Every number has to have a meaning, or nothing is set. */
     private fun time(all: List<String>, now: Int): LocalTask? {
         val verbs = all.mapNotNull { verb(it)?.first }
@@ -433,8 +482,9 @@ object Understanding {
         val wish = "uyandir" in verbs || "kaldir" in verbs || "hatirlat" in verbs || "haber" in all && "ver" in verbs || "tut" in verbs
         // "alarm larimi goster" is a wish to see them.
         if (verbs.any { it in setOf("goster", "bak", "soyle") }) return null
-        if (!noun && !wish || all.any { it in OFF || it.startsWith("sil") || it.startsWith("iptal") }) return null
-        val w = all.filter { it !in FILLER && verb(it) == null && it != "haber" && CLOCK_NOUN.none(it::startsWith) && it != "sure" && it != "icin" }
+        val rise = rising(all)
+        if (!noun && !wish && !rise || all.any { it in OFF || it.startsWith("sil") || it.startsWith("iptal") }) return null
+        val w = all.filter { it !in FILLER && verb(it) == null && it != "haber" && CLOCK_NOUN.none(it::startsWith) && it != "sure" && it != "icin" && !(rise && (it in NEED || WAKE.matches(it) || RISE.matches(it))) }
         if (w.any { UNIT.matches(it) } && w.first() != "saat") return duration(w.filter { it != "sonra" && it != "sonraya" })
         return if ("tut" in verbs) null else clock(w.filter { it != "saat" }, now)
     }
@@ -457,6 +507,9 @@ object Understanding {
         }
         return if (number.isEmpty() && total in 1..86400) LocalTask.Timer(total) else null
     }
+
+    /** Until then somebody who is still up calls the coming morning "yarın". */
+    private const val LATE = 4 * 60
 
     private fun clock(words: List<String>, now: Int): LocalTask? {
         val part = setOf("sabah", "sabahleyin", "aksam", "ogle", "ogleden", "ogleyin")
@@ -497,7 +550,8 @@ object Understanding {
         }
         if (hour !in 0..23 || minute !in 0..59) return null
         // The clock app rings at the next such time. Later today would be a day too early.
-        if (tomorrow && hour * 60 + minute > now) return null
+        // After midnight "yarın sabah" is the morning that comes next.
+        if (tomorrow && hour * 60 + minute > now && !(now < LATE && "sabah" in words)) return null
         return LocalTask.Alarm(hour, minute)
     }
 }

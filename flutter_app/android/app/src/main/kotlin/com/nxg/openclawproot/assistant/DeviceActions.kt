@@ -14,7 +14,7 @@ import java.util.concurrent.TimeUnit
 
 data class ActionResult(val ok: Boolean, val message: String)
 
-/** Runs fixed commands through Magisk's su. Callers pass constants, never user text. */
+/** Runs fixed commands through Magisk's su, for what [Rootless] cannot do. Callers pass constants, never user text. */
 object RootShell {
     fun run(command: String, timeoutSeconds: Long = 30): Pair<Int, String> {
         val process = try {
@@ -74,12 +74,12 @@ class DeviceActions(private val context: Context) {
     private fun onOff(c: Command) = if (c.on) "enable" else "disable"
 
     private fun root(command: String, success: String): ActionResult {
-        val (code, out) = RootShell.run(command)
+        val (code, out) = Rootless.run(context, command)
         return when {
             code == 0 && !out.contains("Exception") -> ActionResult(true, success)
             code == -2 -> ActionResult(false, "Root izni cevaplanmadı. Magisk penceresine bak.")
             code == -1 || out.contains("denied", ignoreCase = true) ->
-                ActionResult(false, "Root izni yok. Magisk'te izin vermelisin.")
+                ActionResult(false, Rootless.missing(context, command) ?: "Root izni yok. Magisk'te izin vermelisin.")
             else -> ActionResult(false, "Komut başarısız: ${out.take(120)}")
         }
     }
@@ -131,7 +131,6 @@ class DeviceActions(private val context: Context) {
             context.startActivity(intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
             return ActionResult(true, "$label açıldı")
         }
-        // Android blocks background activity starts, root does not have that limit.
         return root("am start -n '${intent.component!!.flattenToShortString()}'", "$label açıldı")
     }
 }

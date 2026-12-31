@@ -177,8 +177,9 @@ object SecondPass {
         }
         if (writes(free) || free.any { it is LocalTask.Run }) return open
         val said = if (heard.sure) Understanding.of(request(heard.screen), numbered, before, now) else Meaning()
-        // Opening or switching something needs a second witness.
-        val acts = said.steps.any { it is LocalTask.Run || it is LocalTask.OpenApp || it is LocalTask.Device && it.command.action == Action.OPEN_APP }
+        // Opening or switching something needs a second witness. The short list always finds something:
+        // when the good ear wrote down "tarayıcıyı aç", it still offered "feneri aç".
+        val acts = said.steps.any { it is LocalTask.Run || it is LocalTask.OpenApp || it is LocalTask.Device && (heard.clear || it.command.action == Action.OPEN_APP) }
         val closed = if (acts && alike(request(heard.free), request(heard.screen)) < WITNESS) Meaning() else said
         fun dictates(steps: List<LocalTask>) = steps.any { it is LocalTask.Type || it is LocalTask.Web }
         val screen = closed.steps

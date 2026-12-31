@@ -1,0 +1,56 @@
+evin anahtarını yatağın altına düşürdüm|fener.on
+kapının kilidini bulamıyorum zifiri karanlık|fener.on
+cenazeye giriyorum ses çıkarmasın|sessizzil;titresim;rahatsiz.on
+dizideki adam ne diyor duyamıyorum|v.ac;v.sonuna;v.medya
+komşu duvara vuruyor|v.kis;v.sustur
+ekran çok karanlık seçemiyorum|parlak.artir;v.tamparlak
+akşama kadar şarj bulamam|tasarruf.on
+uygulamalar takılıp duruyor|arkaplan
+yeğenim telefona dadandı|kilitle;kilitayar
+bu konuşmayı kocama göstereceğim|goruntu
+avukatın dediklerini unutmayayım|kaydedici;fikir
+bilgisayara internet lazım evde yok|hotspot
+sabah beşte uçağım var|alarmlar;alarmkur
+yumurtalar altı dakika kaynayacak|sayaclar;sayac
+yüzde yirmi indirimle ne eder|hesapmak
+düğün tarihini bir yere not edelim|yenietkinlik;takvim
+önümüzdeki salı müsait miyim|takvim
+elektrikçinin telefonu neydi|rehber
+kardeşimi özledim sesini duysam|telefon;whatsapp
+patrona geç kalacağımı bildireyim|mesaj;whatsapp;telefon
+torunumun yüzünü görmek istiyorum|whatsapp;galeri;telefon
+müdürün gönderdiği yazıyı okuyayım|eposta;mesaj;bildirimpaneli
+gökkuşağına bak ne güzel|kamera
+kedinin haline bak çekeyim şunu|kamera;videocek
+yazın çektiklerimize bakalım mı|galeri
+yolumu şaşırdım|harita;yol
+hastaneye nasıl gidilir|yol;harita
+bugün bir coşasım var|muzik;video;radyo
+sırada bekliyorum çok sıkıldım|video;muzik;magaza;web.haber
+çocuk araba yarışı oynamak istiyor|magaza
+ilacın üstünde ingilizce yazıyor|ceviri
+kira sözleşmesini nereye kaydettim|dosyalar;indirilenler
+dolar yükseldi mi|web.dolar;web.altin;web.doviz
+şemsiye alsam mı|web.hava;web.yarinhava
+karnım zil çalıyor|web.restoran;web.tarif
+dün pazara gittik|-
+babam emekliliğini bekliyor|-
+bu çorba biraz tuzlu olmuş|-
+sen beni hiç anlamıyorsun|-
+halı yıkamacı yarın gelecekmiş|-
+kardeşin okuldan geldi mi|-
+ne güzel gülüyorsun öyle|-
+bahçedeki ağaç kurumuş|-
+çocuklar bahçede top oynuyor|-
+teyzem ameliyat olmuş|-
+kahveni şekerli mi içersin|-
+kapıyı arkandan çek|-
+bu ay faturalar çok geldi|-
+eniştem yeni araba almış|-
+hadi kalk gidiyoruz artık|-
+dolapta süt kalmamış|-
+az önce elektrikler gitti geldi|-
+ben sana demedim mi|-
+yarın okullar tatilmiş|-
+saçın çok yakışmış|-
+bizim takım yine yenildi|-

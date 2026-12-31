@@ -1,0 +1,56 @@
+babama mesaj atacağım unutmadan|mesaj;whatsapp
+halamı bir arayayım|telefon;rehber
+tamircinin numarası vardı bende|rehber
+kızlarla görüntülü konuşalım|whatsapp;telefon
+bebeklik resimlerini göstereyim sana|galeri
+bu manzarayı ölümsüzleştirelim|kamera;videocek
+çocuğun ilk adımlarını kaydetmeliyim|videocek;kamera
+en yakın metro durağı ne tarafta|harita;yol
+arabayla kaç saat sürer oraya|yol;harita;web.trafik
+neşeli bir şarkı olsa da oynasak|muzik;oynat;radyo
+bekleme salonunda vakit geçmiyor|video;muzik;magaza;web.haber
+bulmaca oyunu istiyor çocuk|magaza
+bu tabelada ne yazıyor almanca|ceviri
+okulun gönderdiği belge neredeydi|dosyalar;indirilenler;eposta
+şirketten yazı gelmiş mi|eposta;bildirimpaneli;mesaj
+doktor randevum hangi gündü|takvim
+yeni komşunun telefonunu alayım|yenikisi
+toplantıda konuşulanları kaçırmayayım|kaydedici
+bir fikrim var yazmaya üşeniyorum|kaydedici;fikir
+hesabı üçe böleceğiz|hesapmak
+fırındaki kek yanmasın|sayaclar;sayac
+yarın erken uyanmam şart|alarmlar;alarmkur
+maç anlatımı dinleyeyim|radyo;web.mac;web.televizyon
+bu ekranı ustaya yollayayım|goruntu
+pizza siparişi verecek yer var mı|web.restoran
+akşama ne pişirsem|web.tarif
+telefon kasıyor sinir oluyorum|arkaplan
+ağabeyim telefonumu karıştırıyor|kilitayar;kilitle
+odaya girdim göz gözü görmüyor|fener.on
+dersteyim çalarsa rezil olurum|sessizzil;titresim;rahatsiz.on
+dün akşam misafir geldi|-
+çiçekleri sulamayı unutma|-
+annem çok güzel börek yapmış|-
+bu koltuk çok rahatmış|-
+otobüs yine geç kaldı|-
+oğlan sınavdan yüksek almış|-
+kapı mı çaldı bir bak|-
+pantolonun ütüsü bozulmuş|-
+bence mavi olan daha güzel|-
+biraz sonra geliyorum bekle|-
+bugün hiç keyfim yok|-
+kardeşim askerden döndü|-
+suyu kapatmayı unutmuşsun|-
+bu sene kış geç geldi|-
+sofrayı kuralım artık|-
+çok yemişim midem şişti|-
+ayakkabın nerede oğlum|-
+komşular yine kavga ediyor|-
+yeni perdeler çok yakıştı|-
+dayım emekli oldu|-
+çayın demi güzel olmuş|-
+gel şöyle yanıma otur|-
+kimse beni dinlemiyor zaten|-
+trafik cezası yemiş amcam|-
+pazardan domates aldım|-
+bu filmin sonu saçmaydı|-

@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import '../l10n.dart';
 import '../services/assistant_service.dart';
 import '../theme.dart';
+import 'access_screen.dart';
+import 'notebook_screen.dart';
 
 /// Everything that is set once and then left alone, away from the home screen.
 class SettingsScreen extends StatefulWidget {
@@ -18,6 +20,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
 
   void _message(String text) =>
       ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(text)));
+
+  Future<void> _open(Widget screen) => Navigator.of(context)
+      .push(MaterialPageRoute<void>(builder: (_) => screen));
 
   Future<void> _editKey() async {
     final key = await showDialog<String>(
@@ -136,6 +141,19 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 subtitle: Text(t('Yaptığı işi söyler')),
                 value: state.spoken,
                 onChanged: AssistantService.setSpeaker,
+              ),
+              _Heading(t('Seni tanıması')),
+              ListTile(
+                leading: const Icon(Icons.menu_book_outlined),
+                title: Text(t('Tanıma defteri')),
+                subtitle: Text(t('Senin hakkında fark ettikleri')),
+                onTap: () => _open(NotebookScreen(state: widget.state)),
+              ),
+              ListTile(
+                leading: const Icon(Icons.visibility_outlined),
+                title: Text(t('Neleri görebilir')),
+                subtitle: Text(t('Her veri için ayrı izin')),
+                onTap: () => _open(const AccessScreen()),
               ),
               _Heading(t('Telefon kontrolü')),
               ListTile(

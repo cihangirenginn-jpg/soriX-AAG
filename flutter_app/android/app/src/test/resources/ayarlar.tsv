@@ -1,0 +1,2074 @@
+A	Ayarlar	com.android.settings.homepage.SettingsHomepageActivity	
+A	Ayarlar	com.android.settings.Settings	
+A	Ayarlar kısayolu	com.android.settings.Settings$CreateShortcutActivity	com.android.settings.shortcut.CreateShortcut
+A	Ağ ve internet	com.android.settings.Settings$NetworkDashboardActivity	com.android.settings.network.NetworkDashboardFragment
+A	Mobil ağ	com.android.settings.Settings$MobileNetworkActivity	com.android.settings.network.telephony.MobileNetworkSettings
+A	Mobil ağ	com.android.settings.Settings$MobileNetworkListActivity	com.android.settings.network.MobileNetworkListFragment
+A	Mobil Ağ Ayarlarını sıfırla	com.android.settings.Settings$ResetMobileNetworkSettingsActivity	com.android.settings.ResetNetwork
+A	Bağlı cihazlar	com.android.settings.Settings$ConnectedDeviceDashboardActivity	com.android.settings.connecteddevice.ConnectedDeviceDashboardFragment
+A	Cihazlar	com.android.settings.Settings$BluetoothSettingsActivity	com.android.settings.connecteddevice.ConnectedDeviceDashboardFragment
+A	Kablosuz özelliği ve ağlar	com.android.settings.AirplaneModeVoiceActivity	
+A	Gelişmiş bellek koruması beta	com.android.settings.Settings$MemtagPageActivity	com.android.settings.security.MemtagPage
+A	Kablosuz	com.android.settings.Settings$WifiSettingsActivity	com.android.settings.network.NetworkProviderSettings
+A	Kablosuz	com.android.settings.Settings$WifiSettings2Activity	com.android.settings.network.NetworkProviderSettings
+A	İnternet	com.android.settings.Settings$NetworkProviderSettingsActivity	com.android.settings.network.NetworkProviderSettings
+A	Otomatik parlaklık	com.android.settings.Settings$AdaptiveBrightnessActivity	com.android.settings.display.AutoBrightnessSettings
+A	Ekran zaman aşımı	com.android.settings.Settings$ScreenTimeoutActivity	com.android.settings.display.ScreenTimeoutSettings
+A	Kablosuz tercihleri	com.android.settings.Settings$ConfigureWifiSettingsActivity	com.android.settings.wifi.ConfigureWifiSettings
+A	Kayıtlı ağlar	com.android.settings.Settings$SavedAccessPointsSettingsActivity	com.android.settings.wifi.savedaccesspoints2.SavedAccessPointsWifiSettings2
+A	Mobil ağ güvenliği	com.android.settings.Settings$CellularSecuritySettingsActivity	com.android.settings.network.telephony.CellularSecuritySettingsFragment
+A	Uydu üzerinden mesajlaşma	com.android.settings.Settings$SatelliteSettingActivity	com.android.settings.network.telephony.SatelliteSetting
+A	APN'ler	com.android.settings.Settings$ApnSettingsActivity	com.android.settings.network.apn.ApnSettings
+A	Cihazlar	com.android.settings.bluetooth.BluetoothSettings	com.android.settings.connecteddevice.ConnectedDeviceDashboardFragment
+A	Yüz Tanıma Kilidi	com.android.settings.Settings$FaceSettingsActivity	com.android.settings.biometrics.face.FaceSettings
+A	Parmak izi	com.android.settings.Settings$FingerprintSettingsActivity	com.android.settings.biometrics.fingerprint.FingerprintSettings$FingerprintSettingsFragment
+A	Yüz Tanıma ve Parmak İzi Kilidi	com.android.settings.Settings$CombinedBiometricSettingsActivity	com.android.settings.biometrics.combination.CombinedBiometricSettings
+A	Bluetooth cihazı seçin	com.android.settings.bluetooth.DevicePickerActivity	
+A	Hotspot ve tethering	com.android.settings.Settings$TetherSettingsActivity	com.android.settings.network.tether.TetherSettings
+A	Hotspot ve tethering	com.android.settings.TetherSettings	com.android.settings.network.tether.TetherSettings
+A	Kablosuz hotspot	com.android.settings.Settings$WifiTetherSettingsActivity	com.android.settings.wifi.tether.WifiTetherSettings
+A	VPN	com.android.settings.Settings$VpnSettingsActivity	com.android.settings.vpn2.VpnSettings
+A	Veri Tasarrufu	com.android.settings.Settings$DataSaverSummaryActivity	com.android.settings.datausage.DataSaverSummary
+A	Uzun süren arka plan görevleri	com.android.settings.Settings$LongBackgroundTasksActivity	com.android.settings.applications.manageapplications.ManageApplications
+A	Uzun süren arka plan görevleri	com.android.settings.Settings$LongBackgroundTasksAppActivity	com.android.settings.applications.appinfo.LongBackgroundTasksDetails
+A	Tarih ve saat	com.android.settings.Settings$DateTimeSettingsActivity	com.android.settings.datetime.DateTimeSettings
+A	Diller	com.android.settings.Settings$LocalePickerActivity	com.android.settings.localepicker.LocaleListEditor
+A	Uygulama dili	com.android.settings.localepicker.AppLocalePickerActivity	
+A	Diller	com.android.settings.Settings$LanguageSettingsActivity	com.android.settings.language.LanguageSettings
+A	Diller, giriş ve hareketler	com.android.settings.LanguageSettings	com.android.settings.language.LanguageSettings
+A	Gezinme modu	com.android.settings.Settings$NavigationModeSettingsActivity	com.android.settings.gestures.SystemNavigationGestureSettings
+A	Bölgesel tercihler	com.android.settings.Settings$RegionalPreferencesActivity	com.android.settings.regionalpreferences.RegionalPreferencesEntriesFragment
+A	Sıcaklık	com.android.settings.Settings$TemperatureUnitSettingsActivity	com.android.settings.regionalpreferences.TemperatureUnitFragment
+A	Haftanın ilk günü	com.android.settings.Settings$FirstDayOfWeekSettingsActivity	com.android.settings.regionalpreferences.FirstDayOfWeekItemFragment
+A	Klavye	com.android.settings.Settings$KeyboardSettingsActivity	com.android.settings.inputmethod.KeyboardSettings
+A	Kullanılabilir dokunmatik klavye	com.android.settings.Settings$AvailableVirtualKeyboardActivity	com.android.settings.inputmethod.AvailableVirtualKeyboardFragment
+A	Asistan ve ses girişi	com.android.settings.Settings$ManageAssistActivity	com.android.settings.applications.assist.ManageAssist
+A	Klavye düzenleri	com.android.settings.Settings$KeyboardLayoutPickerActivity	com.android.settings.inputmethod.KeyboardLayoutPickerFragment
+A	Fiziksel klavye	com.android.settings.Settings$PhysicalKeyboardActivity	com.android.settings.inputmethod.PhysicalKeyboardFragment
+A	Fiziksel klavye düzeni seçici	com.android.settings.Settings$PhysicalKeyboardLayoutPickerActivity	com.android.settings.inputmethod.NewKeyboardLayoutEnabledLocalesFragment
+A	Yazım denetleyici	com.android.settings.Settings$SpellCheckersSettingsActivity	com.android.settings.inputmethod.SpellCheckersSettings
+A	Kişisel sözlük	com.android.settings.Settings$UserDictionarySettingsActivity	com.android.settings.inputmethod.UserDictionaryList
+A	Kişisel sözlük	com.android.settings.inputmethod.UserDictionaryAddWordActivity	
+A	Modlar	com.android.settings.Settings$ModesSettingsActivity	com.android.settings.notification.modes.ZenModesListFragment
+A	Rahatsız Etmeyin	com.android.settings.Settings$ZenModeSettingsActivity	com.android.settings.notification.zen.ZenModeSettings
+A	Programlar	com.android.settings.Settings$ZenModeAutomationSettingsActivity	com.android.settings.notification.zen.ZenModeAutomationSettings
+A	Şuradan duvar kağıdı seçin:	com.android.settings.Settings$WallpaperSettingsActivity	com.android.settings.wallpaper.WallpaperTypeSettings
+A	Duvar Kağıdı	com.android.settings.wallpaper.WallpaperSuggestionActivity	
+A	Telefonunuzu özelleştirme	com.android.settings.wallpaper.StyleSuggestionActivity	
+A	Ekran	com.android.settings.Settings$DisplaySettingsActivity	com.android.settings.DisplaySettings
+A	Ekranı otomatik döndür	com.android.settings.Settings$SmartAutoRotateSettingsActivity	com.android.settings.display.SmartAutoRotatePreferenceFragment
+A	Gece Işığı	com.android.settings.Settings$NightDisplaySettingsActivity	com.android.settings.display.NightDisplaySettings
+A	Koyu tema	com.android.settings.Settings$DarkThemeSettingsActivity	com.android.settings.display.darkmode.DarkModeSettingsFragment
+A	Telefon hakkında	com.android.settings.Settings$MyDeviceInfoActivity	com.android.settings.deviceinfo.aboutphone.MyDeviceInfoFragment
+A	Kilit ekranı	com.android.settings.Settings$LockScreenSettingsActivity	com.android.settings.security.LockscreenDashboardFragment
+A	İşitme cihazları	com.android.settings.Settings$HearingDevicesActivity	com.android.settings.accessibility.AccessibilityHearingAidsFragment
+A	Üçüncü taraf lisansları	com.android.settings.SettingsLicenseActivity	
+A	Google Play sistem güncelleme lisansları	com.android.settings.Settings$ModuleLicensesActivity	com.android.settings.deviceinfo.legal.ModuleLicensesDashboard
+A	Uygulama bilgileri	com.android.settings.Settings$ManageApplicationsActivity	com.android.settings.applications.manageapplications.ManageApplications
+A	Depolama kullanımı	com.android.settings.applications.StorageUse	com.android.settings.applications.manageapplications.ManageApplications
+A	Çalışan hizmetler	com.android.settings.RunningServices	com.android.settings.applications.manageapplications.ManageApplications
+A	Uygulama bilgileri	com.android.settings.applications.ManageApplications	com.android.settings.applications.manageapplications.ManageApplications
+A	En boy oranı (deneysel)	com.android.settings.Settings$UserAspectRatioAppListActivity	com.android.settings.applications.manageapplications.ManageApplications
+A	En boy oranı (deneysel)	com.android.settings.Settings$UserAspectRatioAppActivity	com.android.settings.applications.appcompat.UserAspectRatioDetails
+A	Bağlantıları açma	com.android.settings.Settings$ManageDomainUrlsActivity	com.android.settings.applications.managedomainurls.ManageDomainUrls
+A	Uygulama kullanımı	com.android.settings.Settings$AppMemoryUsageActivity	com.android.settings.applications.ProcessStatsUi
+A	Pil optimizasyonu	com.android.settings.Settings$AppBatteryUsageActivity	com.android.settings.applications.manageapplications.ManageApplications
+A	Pil optimizasyonu	com.android.settings.fuelgauge.RequestIgnoreBatteryOptimizations	
+A	Uygulama bilgileri	com.android.settings.applications.InstalledAppDetailsTop	
+A	Uygulama bilgileri	com.android.settings.applications.InstalledAppDetails	
+A	Depolama	com.android.settings.Settings$AppStorageSettingsActivity	com.android.settings.applications.AppStorageSettings
+A	Uygulama bilgileri	com.android.settings.applications.InstalledAppOpenByDefaultActivity	
+A	Çalışan hizmetler	com.android.settings.Settings$RunningServicesActivity	com.android.settings.applications.manageapplications.ManageApplications
+A	Depolama kullanımı	com.android.settings.Settings$StorageUseActivity	com.android.settings.applications.manageapplications.ManageApplications
+A	Bildirim günlüğü	com.android.settings.Settings$NotificationStationActivity	com.android.settings.notification.history.NotificationStation
+A	Bildirim geçmişi	com.android.settings.notification.history.NotificationHistoryActivity	
+A	Rahatsız Etmeyin	com.android.settings.notification.zen.ZenModeVoiceActivity	
+A	Konum	com.android.settings.Settings$LocationSettingsActivity	com.android.settings.location.LocationSettings
+A	Konum hizmetleri	com.android.settings.Settings$ScanningSettingsActivity	com.android.settings.location.LocationServices
+A	Güvenlik	com.android.settings.Settings$SecurityDashboardActivity	com.android.settings.security.SecuritySettings
+A	Daha fazla güvenlik ayarı	com.android.settings.Settings$SecurityAdvancedSettings	com.android.settings.security.SecurityAdvancedSettings
+A	Daha fazla güvenlik ve gizlilik	com.android.settings.Settings$MoreSecurityPrivacySettingsActivity	com.android.settings.safetycenter.MoreSecurityPrivacyFragment
+A	Güvenilen kimlik bilgileri	com.android.settings.Settings$TrustedCredentialsSettingsActivity	com.android.settings.TrustedCredentialsSettings
+A	Yedekleme	com.android.settings.Settings$PrivacySettingsActivity	com.android.settings.backup.PrivacySettings
+A	Gizlilik	com.android.settings.Settings$PrivacyDashboardActivity	com.android.settings.privacy.PrivacyDashboardFragment
+A	Kontroller	com.android.settings.Settings$PrivacyControlsActivity	com.android.settings.privacy.PrivacyControlsFragment
+A	Cihaz yöneticisi ayarları	com.android.settings.Settings$DeviceAdminSettingsActivity	com.android.settings.applications.specialaccess.deviceadmin.DeviceAdminSettings
+A	Cihaz yöneticisi ayarları	com.android.settings.DeviceAdminSettings	com.android.settings.applications.specialaccess.deviceadmin.DeviceAdminSettings
+A	Cihaz yönetimi	com.android.settings.applications.specialaccess.deviceadmin.DeviceAdminAdd	
+A	Erişimi olan uygulamalar	com.android.settings.Settings$UsageAccessSettingsActivity	com.android.settings.applications.manageapplications.ManageApplications
+A	Erişimi olan uygulamalar	com.android.settings.Settings$AppUsageAccessSettingsActivity	com.android.settings.applications.UsageAccessDetails
+A	SIM kilidi ayarları	com.android.settings.Settings$IccLockSettingsActivity	com.android.settings.IccLockSettings
+A	Erişilebilirlik	com.android.settings.Settings$AccessibilitySettingsActivity	com.android.settings.accessibility.AccessibilitySettings
+A	Görüş Ayarları	com.android.settings.accessibility.AccessibilitySettingsForSetupWizardActivity	com.android.settings.accessibility.AccessibilitySettingsForSetupWizard
+A	Görüntü ve metin boyutu	com.android.settings.Settings$TextReadingSettingsActivity	com.android.settings.accessibility.TextReadingPreferenceFragment
+A	Renk düzeltme	com.android.settings.Settings$AccessibilityDaltonizerSettingsActivity	com.android.settings.accessibility.ToggleDaltonizerPreferenceFragment
+A	Ekstra loş	com.android.settings.Settings$ReduceBrightColorsSettingsActivity	com.android.settings.accessibility.ToggleReduceBrightColorsPreferenceFragment
+A	Rengi ters çevirme	com.android.settings.Settings$AccessibilityInversionSettingsActivity	com.android.settings.accessibility.ToggleColorInversionPreferenceFragment
+A	Altyazı tercihleri	com.android.settings.Settings$CaptioningSettingsActivity	com.android.settings.accessibility.CaptioningPropertiesFragment
+A	Renk ve hareket	com.android.settings.Settings$ColorAndMotionActivity	com.android.settings.accessibility.ColorAndMotionFragment
+A	Renk kontrastı	com.android.settings.Settings$ColorContrastActivity	com.android.settings.display.ColorContrastFragment
+A	Metin-konuşma ayarları	com.android.settings.Settings$TextToSpeechSettingsActivity	com.android.settings.tts.TextToSpeechSettings
+A	Yönetilen cihaz bilgisi	com.android.settings.Settings$EnterprisePrivacySettingsActivity	com.android.settings.enterprise.EnterprisePrivacySettings
+A	Kilit ekranı	com.android.settings.SetupRedactionInterstitial	
+A	Ekran kilidi seçin	com.android.settings.password.SetupChooseLockGeneric	
+A	Depolama	com.android.settings.Settings$StorageDashboardActivity	com.android.settings.deviceinfo.StorageDashboardFragment
+A	Depolama ayarları	com.android.settings.Settings$PublicVolumeSettingsActivity	com.android.settings.deviceinfo.PublicVolumeSettings
+A	Erişim noktasını düzenleyin	com.android.settings.Settings$ApnEditorActivity	com.android.settings.network.apn.ApnEditor
+A	Geliştirici seçenekleri	com.android.settings.Settings$DevelopmentSettingsActivity	com.android.settings.development.DevelopmentSettingsDashboardFragment
+A	Yazdırma	com.android.settings.Settings$PrintSettingsActivity	com.android.settings.print.PrintSettingsFragment
+A	Yazdırma işi	com.android.settings.Settings$PrintJobSettingsActivity	com.android.settings.print.PrintJobSettingsFragment
+A	Select DSU Package	com.android.settings.development.DSULoader	
+A	Hata raporu işleyici	com.android.settings.Settings$BugReportHandlerPickerActivity	com.android.settings.bugreporthandler.BugReportHandlerPicker
+A	Etkinlik seçin	com.android.settings.ActivityPicker	
+A	Yayın	com.android.settings.Settings$WifiDisplaySettingsActivity	com.android.settings.wfd.WifiDisplaySettings
+A	Widget seç	com.android.settings.AppWidgetPickActivity	
+A	Pil	com.android.settings.Settings$PowerUsageSummaryActivity	com.android.settings.fuelgauge.batteryusage.PowerUsageSummary
+A	Pil kullanımı	com.android.settings.Settings$PowerUsageAdvancedActivity	com.android.settings.fuelgauge.batteryusage.PowerUsageAdvanced
+A	Pil Tasarrufu	com.android.settings.Settings$BatterySaverSettingsActivity	com.android.settings.fuelgauge.batterysaver.BatterySaverSettings
+A	Pil	com.android.settings.fuelgauge.BatterySaverModeVoiceActivity	
+A	Senkronize et	com.android.settings.Settings$AccountSyncSettingsActivity	com.android.settings.accounts.AccountSyncSettings
+A	Hesap ekle	com.android.settings.accounts.AddAccountSettings	
+A	Veri kullanımı	com.android.settings.Settings$DataUsageSummaryActivity	com.android.settings.datausage.DataUsageSummary
+A	Mobil veri kullanımı	com.android.settings.Settings$MobileDataUsageListActivity	com.android.settings.datausage.DataUsageList
+A	Ekran koruyucu	com.android.settings.Settings$DreamSettingsActivity	com.android.settings.dream.DreamSettings
+A	Ortak	com.android.settings.Settings$CommunalSettingsActivity	com.android.settings.communal.CommunalDashboardFragment
+A	Kullanıcılar	com.android.settings.Settings$UserSettingsActivity	com.android.settings.users.UserSettings
+A	Temassız ödemeler	com.android.settings.Settings$PaymentSettingsActivity	com.android.settings.nfc.PaymentSettings
+A	Varsayılan ödeme uygulamasını ayarla	com.android.settings.nfc.PaymentDefaultDialog	
+A	Bildirim okuma, yanıtlama ve kontrol etme	com.android.settings.Settings$NotificationAccessSettingsActivity	com.android.settings.notification.NotificationAccessSettings
+A	Bildirim okuma, yanıtlama ve kontrol etme	com.android.settings.Settings$NotificationAccessDetailsActivity	com.android.settings.applications.specialaccess.notificationaccess.NotificationAccessDetails
+A	Gelişmiş bildirimler	com.android.settings.Settings$NotificationAssistantSettingsActivity	com.android.settings.notification.ConfigureNotificationSettings
+A	VR yardımcı hizmetleri	com.android.settings.Settings$VrListenersSettingsActivity	com.android.settings.applications.specialaccess.vrlistener.VrListenerSettings
+A	Pencere içinde pencere	com.android.settings.Settings$PictureInPictureSettingsActivity	com.android.settings.applications.specialaccess.pictureinpicture.PictureInPictureSettings
+A	Pencere içinde pencere	com.android.settings.Settings$AppPictureInPictureSettingsActivity	com.android.settings.applications.specialaccess.pictureinpicture.PictureInPictureDetails
+A	Ekran açma kontrolü	com.android.settings.Settings$TurnScreenOnSettingsActivity	com.android.settings.applications.manageapplications.ManageApplications
+A	Ekran açma kontrolü	com.android.settings.Settings$AppTurnScreenOnSettingsActivity	com.android.settings.applications.specialaccess.turnscreenon.TurnScreenOnDetails
+A	Bağlı iş uygulamaları ve kişisel uygulamalar	com.android.settings.Settings$InteractAcrossProfilesSettingsActivity	com.android.settings.applications.specialaccess.interactacrossprofiles.InteractAcrossProfilesSettings
+A	Bağlı iş uygulamaları ve kişisel uygulamalar	com.android.settings.Settings$AppInteractAcrossProfilesSettingsActivity	com.android.settings.applications.specialaccess.interactacrossprofiles.InteractAcrossProfilesDetails
+A	Rahatsız Etmeyin erişimi	com.android.settings.Settings$ZenAccessDetailSettingsActivity	com.android.settings.applications.specialaccess.zenaccess.ZenAccessDetails
+A	Rahatsız Etmeyin erişimi	com.android.settings.Settings$ZenAccessSettingsActivity	com.android.settings.notification.zen.ZenAccessSettings
+A	Bildirimler	com.android.settings.Settings$ConfigureNotificationSettingsActivity	com.android.settings.notification.ConfigureNotificationSettings
+A	Görüşmeler	com.android.settings.Settings$ConversationListSettingsActivity	com.android.settings.notification.app.ConversationListSettings
+A	Baloncuklar	com.android.settings.Settings$AppBubbleNotificationSettingsActivity	com.android.settings.notification.app.AppBubbleNotificationSettings
+A	Premium SMS	com.android.settings.Settings$PremiumSmsAccessActivity	com.android.settings.applications.specialaccess.premiumsms.PremiumSmsAccess
+A	Ses ve titreşim	com.android.settings.Settings$SoundSettingsActivity	com.android.settings.notification.SoundSettings
+A	Uygulama bildirimleri	com.android.settings.Settings$NotificationAppListActivity	com.android.settings.applications.manageapplications.ManageApplications
+A	Klonlanan uygulamalar	com.android.settings.Settings$ClonedAppsListActivity	com.android.settings.applications.manageapplications.ManageApplications
+A	Bildirim kategorisi	com.android.settings.notification.app.ChannelPanelActivity	com.android.settings.notification.app.ChannelNotificationSettings
+A	Manuel	com.android.settings.ManualDisplayActivity	
+A	Yasal düzenleme etiketleri	com.android.settings.RegulatoryInfoDisplayActivity	
+A	SIM'ler	com.android.settings.sim.SimDialogActivity	
+A	El feneri	com.android.settings.flashlight.FlashlightHandleActivity	
+A	Kablosuz çağrı	com.android.settings.Settings$WifiCallingSettingsActivity	com.android.settings.wifi.calling.WifiCallingSettings
+A	Kablosuz çağrı	com.android.settings.wifi.calling.WifiCallingSuggestionActivity	com.android.settings.wifi.calling.WifiCallingSettings
+A	Diğer uyg. üzerinde göster	com.android.settings.Settings$OverlaySettingsActivity	com.android.settings.applications.manageapplications.ManageApplications
+A	Sistem ayarlarını değiştirebilir	com.android.settings.Settings$WriteSettingsActivity	com.android.settings.applications.manageapplications.ManageApplications
+A	Sistem ayarlarını değiştirebilir	com.android.settings.Settings$AppWriteSettingsActivity	com.android.settings.applications.appinfo.WriteSettingsDetails
+A	Alarmlar ve hatırlatıcılar	com.android.settings.Settings$AlarmsAndRemindersActivity	com.android.settings.applications.manageapplications.ManageApplications
+A	Alarmlar ve hatırlatıcılar	com.android.settings.Settings$AlarmsAndRemindersAppActivity	com.android.settings.applications.appinfo.AlarmsAndRemindersDetails
+A	Bilinmeyen uygulamaları yükleme	com.android.settings.Settings$ManageExternalSourcesActivity	com.android.settings.applications.manageapplications.ManageApplications
+A	Bilinmeyen uygulamaları yükleme	com.android.settings.Settings$ManageAppExternalSourcesActivity	com.android.settings.applications.appinfo.ExternalSourcesDetails
+A	Tüm dosyalara erişim	com.android.settings.Settings$ManageExternalStorageActivity	com.android.settings.applications.manageapplications.ManageApplications
+A	Tüm dosyalara erişim	com.android.settings.Settings$AppManageExternalStorageActivity	com.android.settings.applications.appinfo.ManageExternalStorageDetails
+A	Medya yönetimi uygulamaları	com.android.settings.Settings$MediaManagementAppsActivity	com.android.settings.applications.manageapplications.ManageApplications
+A	Medya yönetimi uygulamaları	com.android.settings.Settings$AppMediaManagementAppsActivity	com.android.settings.applications.appinfo.MediaManagementAppsDetails
+A	Yedekleme	com.android.settings.backup.UserBackupSettingsActivity	
+A	Uygulamalar	com.android.settings.Settings$AppDashboardActivity	com.android.settings.applications.AppDashboardFragment
+A	Şifreler ve hesaplar	com.android.settings.Settings$AccountDashboardActivity	com.android.settings.accounts.AccountDashboardFragment
+A	Sistem	com.android.settings.Settings$SystemDashboardActivity	com.android.settings.system.SystemDashboardFragment
+A	İpuçları ve destek	com.android.settings.support.SupportDashboardActivity	
+A	Bağlantı tercihleri	com.android.settings.Settings$AdvancedConnectedDeviceActivity	com.android.settings.connecteddevice.AdvancedConnectedDeviceDashboardFragment
+A	NFC	com.android.settings.Settings$NfcSettingsActivity	com.android.settings.connecteddevice.NfcAndPaymentFragment
+A	Ekran kalemi	com.android.settings.Settings$StylusUsiDetailsActivity	com.android.settings.connecteddevice.stylus.StylusUsiDetailsFragment
+A	Ayarlar Paneli	com.android.settings.panel.SettingsPanelActivity	
+A	Ayarlar Paneli	com.android.settings.wifi.addappnetworks.AddAppNetworksActivity	
+A	Kablosuz çağrı	com.android.settings.Settings$WifiCallingDisclaimerActivity	com.android.settings.wifi.calling.WifiCallingDisclaimerFragment
+A	Bir plan belirleyin	com.android.settings.Settings$BatterySaverScheduleSettingsActivity	com.android.settings.fuelgauge.batterysaver.BatterySaverScheduleSettings
+A	Güç düğmesini basılı tut	com.android.settings.Settings$PowerMenuSettingsActivity	com.android.settings.gestures.PowerMenuSettings
+A	Hareketle Gezinme	com.android.settings.Settings$GestureNavigationSettingsActivity	com.android.settings.gestures.GestureNavigationSettingsFragment
+A	Düğmeli gezinme	com.android.settings.Settings$ButtonNavigationSettingsActivity	com.android.settings.gestures.ButtonNavigationSettingsFragment
+A	Medya	com.android.settings.Settings$MediaControlsSettingsActivity	com.android.settings.sound.MediaControlsSettings
+A	Tek el modu	com.android.settings.Settings$OneHandedSettingsActivity	com.android.settings.gestures.OneHandedSettings
+A	Kullanım istatistikleri	com.android.settings.UsageStatsActivity	
+A	Medya çıkışını değiştir	com.android.settings.MediaRoutingControlActivity	
+A	Medya çıkışını değiştir	com.android.settings.AppMediaRoutingControlActivity	
+A	Ses paylaşımı	com.android.settings.connecteddevice.audiosharing.AudioSharingActivity	com.android.settings.connecteddevice.audiosharing.AudioSharingDashboardFragment
+A	Kişi deposu	com.android.settings.Settings$ContactsStorageSettingsActivity	com.android.settings.applications.contacts.ContactsStorageSettings
+A	NFC ile başlatma	com.android.settings.Settings$ChangeNfcTagAppsActivity	com.android.settings.applications.manageapplications.ManageApplications
+S	about_legal	Yasal bilgiler
+R	Preference	Telif Hakkı	copyright		
+R	Preference	Lisans	license		
+R	Preference	LineageOS yasal	lineage_license		
+R	Preference	Şartlar ve koşullar	terms		
+R	Preference	Google Play sistem güncelleme lisansları	module_license	com.android.settings.deviceinfo.legal.ModuleLicensesDashboard	
+R	Preference	Sistem Web Görünümü Lisansı	webview_license		
+R	Preference	Duvar kağıdına katkıda bulunanlar	wallpaper_attributions		
+S	accessibility_control_timeout_settings	İşlem yapma süresi
+R	SelectorWithWidgetPreference	Varsayılan	accessibility_control_timeout_default		
+R	SelectorWithWidgetPreference	10 saniye	accessibility_control_timeout_10secs		
+R	SelectorWithWidgetPreference	30 saniye	accessibility_control_timeout_30secs		
+R	SelectorWithWidgetPreference	1 dakika	accessibility_control_timeout_1min		
+R	SelectorWithWidgetPreference	2 dakika	accessibility_control_timeout_2mins		
+S	accessibility_shortcuts_settings	Erişilebilirlik kısayolları
+R	SwitchPreferenceCompat	Kilit ekranında ses seviyesi tuşları kısayolu	accessibility_shortcut_preference		
+S	accounts_dashboard_settings	Şifreler ve hesaplar
+R	PreferenceCategory	Şifreler	passwords_category		otomatik, doldurma, otomatik doldurma, şifre
+R	PreferenceCategory	Otomatik doldurma hizmeti	default_service_category		
+R	GearPreference	Otomatik doldurma hizmeti	default_autofill_main	com.android.settings.applications.defaultapps.DefaultAutofillPicker	otomatik, doldurma, otomatik doldurma, şifre
+R	SwitchPreferenceCompat	İş verilerini otomatik senk. et	auto_sync_work_account_data		
+R	SwitchPreferenceCompat	Kişisel verileri otomatik senk. et	auto_sync_personal_account_data		
+S	accounts_work_dashboard_settings_credman	Şifreler, geçiş anahtarları ve hesaplar
+R	PreferenceCategory	Tercih edilen hizmet	default_service_category		
+R	PrimaryProviderPreference	Tercih edilen hizmet	default_credman_autofill_main_work		
+R	PreferenceCategory	Ek hizmetler	credman_category		veri, geçiş anahtarı, şifre
+R	SwitchPreferenceCompat	İş verilerini otomatik senk. et	auto_sync_work_account_data		
+S	app_channels_bypassing_dnd_settings	Uygulamalar
+R	PreferenceCategory	Araya girebilecek bildirimler	zen_mode_bypassing_app_channels_list		
+S	app_ops_permissions_details	
+S	backup_settings	Yedekleme
+S	bluetooth_device_more_settings_fragment	Diğer ayarlar
+S	bug_report_handler_settings	Hata raporu işleyici
+S	change_wifi_state_details	Kablosuz bağlantı denetimi
+S	contacts_storage_settings	Kişi deposu
+R	PreferenceCategory	Kişilerin kaydedileceği yer	account_category		
+R	SelectorWithWidgetPreference	Yalnızca cihaz	device_only_account_preference		
+S	data_usage_cellular	
+R	TemplatePreferenceCategory	Mobil	mobile_category		
+R	CellDataPreference	Mobil veri	data_usage_enable		
+R	DataUsagePreference	Mobil veri kullanımı	cellular_data_usage		
+R	BillingCyclePreference	Veri uyarısı ve sınırı	billing_preference		
+S	default_voice_settings	Ses girişi
+S	device_state_auto_rotate_settings	Ekranı otomatik döndür
+S	emergency_gesture_settings	Acil Yardım
+R	SwitchPreferenceCompat	Geri sayım alarmı çal	emergency_gesture_sound		hareketler
+R	PreferenceCategory	Yardım bildirimi	emergency_gesture_notify_for_help		
+R	EmergencyGestureNumberOverridePreference	Yardım için aranacak telefon numarası	emregency_gesture_number_override		
+S	fast_pair_devices	Hesapta daha önce kullanılan
+S	gestures	Hareketler
+R	RemotePreference	Ekran hareketleri	device_touchscreen_gesture_settings		
+R	Preference	Bildirimler için parmak izini kaydır	gesture_swipe_down_fingerprint_input_summary	com.android.settings.gestures.SwipeToNotificationSettings	
+R	Preference	Güç düğmesine iki kez dokunun	gesture_double_tap_power_input_summary	com.android.settings.gestures.DoubleTapPowerSettings	
+R	Preference	Selfie için kamerayı değiştir	gesture_double_twist_input_summary	com.android.settings.gestures.DoubleTwistGestureSettings	
+R	Preference	Gezinme modu	gesture_system_navigation_input_summary	com.android.settings.gestures.SystemNavigationGestureSettings	sistemde gezinme, 2 düğmeli gezinme, 3 düğmeli gezinme, hareketle gezinme, kaydırma
+R	Preference	Tek el modu	gesture_one_handed	com.android.settings.gestures.OneHandedSettings	
+R	Preference	Telefonu kontrol etmek için dokun	gesture_tap_screen_input_summary	com.android.settings.gestures.TapScreenGestureSettings	
+R	Preference	Telefonu kontrol etmek için iki kez dokun	gesture_double_tap_screen_input_summary	com.android.settings.gestures.DoubleTapScreenSettings	
+R	Preference	Telefonu kontrol etmek için kaldır	gesture_pick_up_input_summary	com.android.settings.gestures.PickupGestureSettings	
+R	Preference	Güç düğmesini basılı tut	gesture_power_menu_summary	com.android.settings.gestures.PowerMenuSettings	
+R	PrimarySwitchPreference	Zilin çalmasını engelle	gesture_prevent_ringing_summary	com.android.settings.gestures.PreventRingingGestureSettings	
+S	installed_app_launch_settings	Varsayılan olarak aç
+R	SelectorWithWidgetPreference	Uygulamada	app_launch_open_in_app		
+R	SelectorWithWidgetPreference	Tarayıcınızda	app_launch_open_in_browser		
+R	PreferenceCategory	Bu uygulamada açılacak bağlantılar			
+R	Preference	 	open_by_default_verified_links		
+R	Preference	Bağlantı ekle	open_by_default_add_link		
+R	PreferenceCategory	Diğer varsayılan tercihler	app_launch_other_defaults		
+S	language_settings	Diller
+R	PreferenceCategory	Tercih Edilen Dil	languages_category		
+R	Preference	Sistem Dilleri	phone_language	com.android.settings.localepicker.LocaleListEditor	
+R	Preference	Uygulama dilleri	apps_language	com.android.settings.applications.manageapplications.ManageApplications	
+R	Preference	Bölgesel tercihler	regional_preferences	com.android.settings.regionalpreferences.RegionalPreferencesEntriesFragment	
+R	PreferenceCategory	Diğer dil ayarları	more_language_settings_category		
+R	Preference	Uygulama dilleri	apps_language_in_more_language_settings	com.android.settings.applications.manageapplications.ManageApplications	
+R	PreferenceCategory	Bölgesel tercihler	regional_preferences_category		
+R	Preference	Sıcaklık	temperature_preference	com.android.settings.regionalpreferences.TemperatureUnitFragment	
+R	Preference	Haftanın ilk günü	first_day_of_week_preference	com.android.settings.regionalpreferences.FirstDayOfWeekItemFragment	
+R	Preference	Sayı tercihleri	numbering_system_preference	com.android.settings.regionalpreferences.NumberingPreferencesFragment	
+R	PreferenceCategory	Konuşma	speech_category		
+R	GearPreference	Ses girişi	voice_input_settings	com.android.settings.language.DefaultVoiceInputPicker	
+R	Preference	Cihaz üzerinde tanıma	on_device_recognition_settings		
+R	Preference	Metin okuma çıkışı	tts_settings_summary	com.android.settings.tts.TextToSpeechSettings	
+S	location_services_header	Konum hizmetleri
+S	lock_screen_notifications_settings	Kilit ekranındaki bildirimler
+R	MainSwitchPreference	Açık	lock_screen_notification_global_pref		
+R	RestrictedSwitchPreference	Hassas içerikleri sadece kilitli değilken göster	lock_screen_notification_show_sensitive_toggle		
+R	RestrictedSwitchPreference	Hassas iş içeriğini gizle	work_profile_show_sensitive_notif_toggle		
+R	SwitchPreferenceCompat	Görüntülenen bildirimleri gizle	lock_screen_notification_hide_seen_toggle		
+R	SwitchPreferenceCompat	Sessiz bildirimleri gizle	lock_screen_notification_hide_silent_toggle		
+S	media_drm_settings	Medya DRM ayarları
+R	SwitchPreferenceCompat	Yazılımın Güvenli Şifrelemesini Zorunlu Kıl	force_swcrypto_fallback		
+S	modes_messages_settings	Mesajlar
+R	PreferenceCategory	Araya girebilecek mesajlar	zen_mode_settings_category_messages		
+S	module_licenses	Google Play sistem güncelleme lisansları
+R	PreferenceCategory	 	module_licenses_category		
+S	network_provider_sims_list	SIM'ler
+R	PreferenceCategory	 	provider_model_sim_category		
+R	RestrictedPreference	SIM ekle	add_sim		
+S	notification_access_permission_details	Bildirim okuma, yanıtlama ve kontrol etme
+R	RestrictedSwitchPreference	Bildirimlere erişime izin ver	notification_access_switch		
+R	CheckBoxPreference	Gerçek zamanlı	type_filter_ongoing		
+R	CheckBoxPreference	Görüşmeler	type_filter_conversation		
+R	CheckBoxPreference	Bildirimler	type_filter_alerting		
+R	CheckBoxPreference	Sessiz	type_filter_silent		
+R	Preference	Tüm uygulamaları göster	bridged_apps	com.android.settings.applications.specialaccess.notificationaccess.BridgedAppsSettings	
+R	Preference	Diğer ayarlar	more_settings		
+R	FooterPreference	Bu uygulama, gelişmiş ayarları desteklemiyor	notif_listener_not_migrated		
+S	picture_in_picture_permissions_details	Pencere içinde pencere
+R	FilterTouchesSwitchPreference	Pencere içinde pencereye izin ver	app_ops_settings_switch		
+S	power_usage_advanced	Pil kullanımı
+S	privacy_controls_settings	Kontroller
+R	RestrictedSwitchPreference	Kamera erişimi	privacy_camera_toggle		
+R	RestrictedSwitchPreference	Mikrofon erişimi	privacy_mic_toggle		
+R	SwitchPreferenceCompat	Panoya erişimi göster	show_clip_access_notification		
+S	process_stats_summary	Bellek kullanımı
+R	PreferenceCategory	Ortalama bellek kullanımı	memory_info		
+R	Preference	Performans	performance		
+R	Preference	Toplam bellek	total_memory		
+R	Preference	Ortalama kullanılan (%)	average_used		
+R	Preference	Boş	free		
+R	Preference	Uygulamalar tarafından kullanılan bellek	apps_list		
+S	reset_dashboard_fragment	Sıfırlama seçenekleri
+R	RestrictedPreference	Mobil Ağ Ayarlarını sıfırla	network_reset_mobile_network_settings_pref	com.android.settings.ResetNetwork	
+R	ComposePreference	Bluetooth ve kablosuzu sıfırla	network_reset_bluetooth_wifi_pref		
+R	RestrictedPreference	Uygulama tercihlerini sıfırla	reset_app_prefs		
+R	Preference	eSIM'leri sil	erase_euicc_data		
+R	Preference	Özel alanı sil	reset_delete_private_space		
+R	RestrictedPreference	Tüm verileri sil (fabrika ayarlarına sıfırla)	factory_reset	com.android.settings.MainClear	temizleme, silme, geri yükleme, kaldırma, fabrika ayarlarına sıfırlama
+R	Preference	Tüm verileri sil (fabrika ayarlarına sıfırla)	factory_reset_demo_user	com.android.settings.MainClear	temizleme, silme, geri yükleme, kaldırma, fabrika ayarlarına sıfırlama
+S	security_dashboard_settings	Güvenlik
+R	PreferenceCategory	Güvenlik durumu	security_status		
+R	PreferenceCategory	Cihaz güvenliği	security_category		
+R	GearPreference	Ekran kilidi	unlock_set_or_change		kilidini açmak için kaydırma, şifre, desen, PIN
+R	RestrictedPreference	Parmak izi	fingerprint_settings		parmak izi, parmak izi ekle
+R	RestrictedPreference	Yüz Tanıma Kilidi	face_settings		yüz
+R	RestrictedPreference	Yüz Tanıma ve Parmak İzi Kilidi	biometric_settings		yüz, parmak izi, parmak izi ekle
+R	Preference	Daha fazla güvenlik ayarı	security_advanced_settings	com.android.settings.security.SecurityAdvancedSettings	güvenlik, daha fazla güvenlik ayarı, daha fazla ayar, gelişmiş güvenlik ayarları
+S	security_settings_picker	
+R	RestrictedPreference	Yok	unlock_set_off		
+R	RestrictedPreference	Kaydırma	unlock_set_none		
+R	RestrictedPreference	Desen	unlock_set_pattern		
+R	RestrictedPreference	PIN	unlock_set_pin		
+R	RestrictedPreference	Şifre	unlock_set_password		
+R	RestrictedPreference	Parmak izi olmadan devam et	unlock_skip_fingerprint		
+R	RestrictedPreference	Yüz Tanıma Kilidi olmadan devam et	unlock_skip_face		
+S	smart_forwarding_switch	Akıllı Yönlendirme
+R	SwitchPreferenceCompat	Smart forwarding	smart_forwarding_switch		
+S	storage_dashboard_fragment	Depolama
+R	PrimarySwitchPreference	Depolama yöneticisi	toggle_asm	com.android.settings.deletionhelper.AutomaticStorageManagerSettings	
+R	CardPreference	Yer aç	free_up_space		
+R	Preference	Dosyalar	pref_public_storage		
+R	StorageItemPreference	Resimler	pref_images		
+R	StorageItemPreference	Videolar	pref_videos		
+R	StorageItemPreference	Sesler	pref_audio		
+R	StorageItemPreference	Uygulamalar	pref_apps		
+R	StorageItemPreference	Oyunlar	pref_games		
+R	StorageItemPreference	Dokümanlar	pref_documents		
+R	StorageItemPreference	Diğer	pref_other		
+R	StorageItemPreference	Çöp Kutusu	pref_trash		
+R	PreferenceCategory	Sistem	storage_category_splitter		
+R	StorageItemPreference	Android %s	pref_system		
+R	StorageItemPreference	Geçici sistem dosyaları	temporary_files		
+R	PreferenceCategory	Diğer kullanıcılar	pref_non_current_users		
+S	terms_of_address	Size nasıl hitap edileceğini seçin
+R	SelectorWithWidgetPreference	Belirtilmedi	key_terms_of_address_not_specified		
+R	SelectorWithWidgetPreference	Kadın	key_terms_of_address_feminine		
+R	SelectorWithWidgetPreference	Erkek	key_terms_of_address_masculine		
+R	SelectorWithWidgetPreference	Normal	key_terms_of_address_neutral		
+S	top_level_settings_v2	
+R	HomepagePreference	Ağ ve internet	top_level_network	com.android.settings.network.NetworkDashboardFragment	
+R	HomepagePreference	Bağlı cihazlar	top_level_connected_devices	com.android.settings.connecteddevice.ConnectedDeviceDashboardFragment	
+R	HomepagePreference	Uygulamalar	top_level_apps	com.android.settings.applications.AppDashboardFragment	
+R	HomepagePreference	Bildirimler	top_level_notifications	com.android.settings.notification.ConfigureNotificationSettings	
+R	HomepagePreference	Ses ve titreşim	top_level_sound	com.android.settings.notification.SoundSettings	
+R	RestrictedHomepagePreference	Modlar	top_level_priority_modes	com.android.settings.notification.modes.ZenModesListFragment	
+R	HomepagePreference	Ortak	top_level_communal	com.android.settings.communal.CommunalDashboardFragment	
+R	HomepagePreference	Ekran	top_level_display	com.android.settings.DisplaySettings	
+R	RestrictedHomepagePreference	Duvar Kağıdı	top_level_wallpaper		
+R	HomepagePreference	Depolama	top_level_storage	com.android.settings.deviceinfo.StorageDashboardFragment	
+R	HomepagePreference	Pil	top_level_battery	com.android.settings.fuelgauge.batteryusage.PowerUsageSummary	
+R	HomepagePreference	Sistem	top_level_system	com.android.settings.system.SystemDashboardFragment	
+R	HomepagePreference	Telefon hakkında	top_level_about_device	com.android.settings.deviceinfo.aboutphone.MyDeviceInfoFragment	
+R	HomepagePreference	Güvenlik ve gizlilik	top_level_safety_center		
+R	HomepagePreference	Güvenlik	top_level_security	com.android.settings.security.SecuritySettings	
+R	HomepagePreference	Gizlilik	top_level_privacy	com.android.settings.privacy.PrivacyDashboardFragment	
+R	HomepagePreference	Konum	top_level_location	com.android.settings.location.LocationSettings	
+R	HomepagePreference	Şifreler, geçiş anahtarları ve hesaplar	top_level_accounts	com.android.settings.accounts.AccountDashboardFragment	
+R	HomepagePreference	Güvenlik ve acil durum	top_level_emergency	com.android.settings.emergency.EmergencyDashboardFragment	
+R	HomepagePreference	Erişilebilirlik	top_level_accessibility	com.android.settings.accessibility.AccessibilitySettings	
+R	HomepagePreference	İpuçları ve destek	top_level_support		
+S	turn_screen_on_permissions_details	Ekran açma kontrolü
+R	FilterTouchesSwitchPreference	Ekranı açmaya izin ver	app_ops_settings_switch		
+S	user_timeout_to_dock_user_settings	Yuvaya yerleştirildiğinde yönetici kullanıcıya geç
+S	wifi_api_test	Kablosuz ayarları
+R	Preference	disableNetwork	disable_network		
+R	Preference	disconnect	disconnect		
+R	Preference	enableNetwork	enable_network		
+R	Preference	getConfiguredNetworks	getConfiguredNetworks		
+R	Preference	getConnectionInfo	getConnectionInfo		
+S	wifi_network_details_fragment2	
+R	PreferenceCategory	Hotspot cihaz ayrıntıları	hotspot_device_details_category		
+R	Preference	İnternet kaynağı	hotspot_device_details_internet_source		
+R	Preference	Pil	hotspot_device_details_battery		
+R	PreferenceCategory	Hotspot bağlantısı	hotspot_connection_category		
+R	Preference	Sinyal gücü	signal_strength		
+R	Preference	Frekans	frequency		
+R	Preference	Güvenlik	security		
+R	ListPreference	Ağ kullanımı	metered		
+R	ListPreference	Gizlilik	privacy		
+R	ComposePreference	Gizlilik	privacy_settings		
+R	Preference	Abonelik	subscription_detail		
+R	SwitchPreferenceCompat	Otomatik bağlan	auto_connect		
+R	Preference	Cihaz ekle	add_device_to_network		
+R	PreferenceCategory	Ağ ayrıntıları	ip_details_category		
+R	Preference	Tür	type		
+R	Preference	SSID	ssid		
+R	Preference	SIM	eap_sim_subscription		
+R	Preference	Rastgele MAC adresi	mac_address		
+R	Preference	IP adresi	ip_address		
+R	Preference	Ağ geçidi	gateway		
+R	Preference	Alt ağ maskesi	subnet_mask		
+R	Preference	DNS	dns		
+R	Preference	Bağlantı gönderim hızı	tx_link_speed		
+R	Preference	Bağlantı alım hızı	rx_link_speed		
+R	Preference	IPv6 adresleri	ipv6_addresses		
+S	zen_mode_block_settings	Özel kısıtlamalar
+R	PreferenceCategory	Ekran kapalıyken	zen_mode_block_screen_off		
+R	DisabledCheckBoxPreference	Ekranı açma	zen_effect_intent		
+R	DisabledCheckBoxPreference	Işığı yakıp söndürme	zen_effect_light		
+R	DisabledCheckBoxPreference	Bildirimler için uyanma	zen_effect_ambient		
+R	PreferenceCategory	Ekran açıkken	zen_mode_block_screen_on		
+R	DisabledCheckBoxPreference	Ekranın üstündeki durum çubuğu simgelerini gizle	zen_effect_status		
+R	DisabledCheckBoxPreference	Ekranda bildirim gösterme	zen_effect_peek		
+R	DisabledCheckBoxPreference	Aşağı indirilen gölgeden gizle	zen_effect_list		
+S	zen_mode_messages_settings	Mesajlar
+R	PreferenceCategory	Araya girebilecek mesajlar	zen_mode_settings_category_messages		
+S	accessibility_audio_adjustment	Ses ayarı
+R	SwitchPreferenceCompat	Mono ses	toggle_primary_mono		
+R	BalanceSeekBarPreference	Ses dengesi	seekbar_primary_balance		
+S	accessibility_daltonizer_settings	Renk düzeltme
+R	PaletteListPreference	 	daltonizer_preview		
+R	SelectorWithWidgetPreference	Kırmızı-yeşil, yeşil zayıf	daltonizer_mode_deuteranomaly		
+R	SelectorWithWidgetPreference	Kırmızı-yeşil, kırmızı zayıf	daltonizer_mode_protanomaly		
+R	SelectorWithWidgetPreference	Mavi-sarı	daltonizer_mode_tritanomaly		
+R	SelectorWithWidgetPreference	Gri tonlama	daltonizer_mode_grayscale		
+R	SeekBarPreference	Yoğunluk	daltonizer_saturation		
+S	accessibility_system_controls	Sistem kontrolleri
+R	Preference	Gezinme modu	gesture_system_navigation_input_summary_accessibility	com.android.settings.gestures.SystemNavigationGestureSettings	
+R	Preference	Tek el modu	gesture_system_navigation_one_handed_accessibility	com.android.settings.gestures.OneHandedSettings	
+R	SwitchPreferenceCompat	Güç düğmesi çağrıyı sonlandırır	toggle_power_button_ends_call_preference		
+R	SwitchPreferenceCompat	Ekranı otomatik döndür	toggle_lock_screen_rotation_preference		
+R	Preference	Ekranı otomatik döndür	device_state_auto_rotate_accessibility	com.android.settings.display.DeviceStateAutoRotateDetailsFragment	
+S	accounts_dashboard_settings_credman	Şifreler, geçiş anahtarları ve hesaplar
+R	PreferenceCategory	Tercih edilen hizmet	default_service_category		
+R	PrimaryProviderPreference	Tercih edilen hizmet	default_credman_autofill_main		otomatik, doldurma, otomatik doldurma, veriler, geçiş anahtarı, şifre
+R	PreferenceCategory	Ek hizmetler	credman_category		veri, geçiş anahtarı, şifre
+R	SwitchPreferenceCompat	İş verilerini otomatik senk. et	auto_sync_work_account_data		
+R	SwitchPreferenceCompat	Kişisel verileri otomatik senk. et	auto_sync_personal_account_data		
+S	adaptive_connectivity_settings	Uyarlanabilir bağlantı
+R	MainSwitchPreference	Uyarlanabilir bağlantıyı kullanın	adaptive_connectivity_enabled		
+S	app_copier	Yüklenecek uygulamalar seçin
+S	app_restrictions	Uygulamalara ve içeriğe izin ver
+S	backup_transport_settings	Yedekleme sağlayıcısını seçin
+S	bluetooth_find_broadcasts_fragment	Yayınlar
+S	bundle_notifications_settings	Gruplandırılmış bildirimler
+R	MainSwitchPreference	Bildirim gruplandırmayı kullan	global_pref		
+S	channel_notification_settings	Bildirim kategorisi
+R	RestrictedSwitchPreference	Kesintilere izin ver	allow_sound		
+R	ImportancePreference	Davranış	importance		
+R	RestrictedSwitchPreference	Küçült	min_importance		
+R	RestrictedSwitchPreference	Ekranda pop-up pencerede göster	high_importance		
+R	Preference	Bu bir görüşme	convo_promote		
+R	NotificationSoundPreference	Ses	ringtone		
+R	RestrictedSwitchPreference	Titreşim	vibrate		
+R	RestrictedListPreference	Kilit ekranı	visibility_override		
+R	RestrictedSwitchPreference	Işığı yakıp söndür	lights		
+R	RestrictedSwitchPreference	Bildirim noktasını göster	badge		
+R	RestrictedSwitchPreference	Rahatsız Etmeyin ayarını geçersiz kıl	bypass_dnd		
+R	Preference	Uygulamadaki ek ayarlar	app_link		
+S	conversation_list_settings	Görüşmeler
+R	PreferenceCategory	Öncelikli görüşmeler	important_conversations		
+R	PreferenceCategory	Öncelikli olmayan görüşmeler	other_conversations		
+R	PreferenceCategory	Son görüşmeler	recent_conversations		
+S	data_usage_ethernet	
+R	TemplatePreferenceCategory	Ethernet	ethernet_category		
+R	DataUsagePreference	Ethernet veri kullanımı	ethernet_data_usage		
+S	development_app_picker	
+S	display_settings	Ekran
+R	PreferenceCategory	Parlaklık			
+R	RestrictedPreference	Parlaklık düzeyi	brightness		ekranı karartma, dokunmatik ekran, pil, parlak
+R	PrimarySwitchPreference	Otomatik parlaklık	screen_brightness_mode	com.android.settings.display.AutoBrightnessSettings	
+R	SwitchPreferenceCompat	Ekstra loş	even_dimmer_activated		
+R	PreferenceCategory	Kilit ekranı			
+R	Preference	Kilit ekranı	lockscreen_from_display_settings	com.android.settings.security.LockscreenDashboardFragment	Ekran ambiyansı, Ekran kilidi ekranı
+R	RestrictedPreference	Cihaz katlıyken uygulamaları kullanmaya devam et	fold_lock_behavior	com.android.settings.display.FoldLockBehaviorSettings	uyanık, uyku, kilitleme, katlanmışken kilidi açık bırak, katlama, kapatma, katla, kapat, ekran kapalı
+R	RestrictedPreference	Ekran zaman aşımı	screen_timeout	com.android.settings.display.ScreenTimeoutSettings	
+R	PreferenceCategory	Görünüm			
+R	DarkModePreference	Koyu tema	dark_ui_mode	com.android.settings.display.darkmode.DarkModeSettingsFragment	tema, açık, koyu, mod, ışık hassasiyeti, ışık korkusu, karanlık yap, karart, koyu mod, migren
+R	Preference	Görüntü ve metin boyutu	text_reading_options	com.android.settings.accessibility.TextReadingPreferenceFragment	
+R	PreferenceCategory	Renk			
+R	PrimarySwitchPreference	Gece Işığı	night_display	com.android.settings.display.NightDisplaySettings	ekran karartma, gece, renk tonu, gece tonu, parlaklık, ekran rengi, renk, renkli
+R	Preference	Renkler	color_mode	com.android.settings.display.ColorModePreferenceFragment	canlı, RGB, sRGB, renk, doğal, standart
+R	Preference	Renk kontrastı	color_contrast	com.android.settings.display.ColorContrastFragment	
+R	PreferenceCategory	Diğer ekran kontrolleri			
+R	SwitchPreferenceCompat	Ekranı otomatik döndür	auto_rotate		kamera, akıllı, otomatik döndürme, otomatik döndür, çevir, döndürme, dikey, yatay, yön, dik, yan
+R	Preference	Ekranı otomatik döndür	device_state_auto_rotate	com.android.settings.display.DeviceStateAutoRotateDetailsFragment	kamera, akıllı, otomatik döndürme, otomatik döndür, çevir, döndürme, dikey, yatay, yön, dik, yan
+R	Preference	Ekran çözünürlüğü	screen_resolution	com.android.settings.display.ScreenResolutionFragment	FHD, QHD, çözünürlük, 1080p, 1440p
+R	SwitchPreferenceCompat	Beyaz dengeyi göster	display_white_balance		
+R	ListPreference	En yüksek yenileme hızı	max_refresh_rate		
+R	ListPreference	Minimum yenileme hızı	min_refresh_rate		
+R	SwitchPreferenceCompat	Smooth Display	peak_refresh_rate		
+R	SwitchPreferenceCompat	Ağ adı	show_operator_name		
+R	Preference	Ekran koruyucu	screensaver	com.android.settings.dream.DreamSettings	ekran koruyucu
+R	SwitchPreferenceCompat	Kamera için iki kez bükün	camera_gesture		
+R	SwitchPreferenceCompat	Kaldırarak uyandır	lift_to_wake		
+R	SwitchPreferenceCompat	Dokunarak uyandır	tap_to_wake		
+R	LineageSystemSettingSwitchPreference	Yanlış uyandırmaları önle	proximity_on_wake		
+R	LineageSystemSettingSwitchPreference	Uyutmak için dokunun	double_tap_sleep_gesture		
+R	LineageGlobalSettingSwitchPreference	Takıp çıkarmada uyan	wake_when_plugged_or_unplugged		
+R	LineageSystemSettingSwitchPreference	Yüksek dokunmatik yoklama oranı	high_touch_polling_rate_enable		
+R	LineageSystemSettingSwitchPreference	Yüksek dokunma hassasiyeti	high_touch_sensitivity_enable		
+R	ListPreference	Cihaz teması	theme		
+R	Preference	Cihaz VR modundayken	vr_display_pref	com.android.settings.display.VrDisplayPreferencePicker	
+S	emergency_settings	Güvenlik ve acil durum
+R	Preference	Acil Yardım	gesture_emergency_summary	com.android.settings.emergency.EmergencyGestureSettings	
+R	RestrictedPreference	Kablosuz acil durum uyarıları	app_and_notif_cell_broadcast_settings		
+S	feature_flags_settings	Özellik bayrakları
+R	PreferenceCategory	 	feature_flag_category		
+R	FooterPreference	Deneysel	feature_flag_footer		
+S	graphics_driver_settings	Grafik Sürücüsü Tercihleri
+R	ListPreference	Tüm uygulamalar için etkinleştir	graphics_driver_all_apps_preference		
+R	PreferenceCategory	Grafik Sürücüsünü Seçin	graphics_driver_category		
+S	interact_across_profiles	Bağlı iş uygulamaları ve kişisel uygulamalar
+S	languages	Diller
+R	PreferenceCategory	Tercih edilen dil sırası			
+R	PreferenceCategory	Ek tercihler	key_category_terms_of_address		
+R	Preference	Size nasıl hitap edileceğini seçin	key_terms_of_address		
+S	location_services_private_profile	Konum hizmetleri
+S	long_background_tasks	Uzun süren arka plan görevleri
+S	media_management_apps	Medya yönetimi uygulamaları
+R	FilterTouchesSwitchPreference	Uygulamaya medya dosyalarını yönetme izni ver	media_management_apps_toggle		
+S	modes_notif_vis_settings	Filtrelenen bildirimlerin görüntüleme seçenekleri
+R	PreferenceCategory	Ekran kapalıyken	zen_mode_block_screen_off		
+R	SwitchPreferenceCompat	Ekranı açma	zen_effect_intent		
+R	SwitchPreferenceCompat	Işığı yakıp söndürme	zen_effect_light		
+R	SwitchPreferenceCompat	Bildirimler için uyanma	zen_effect_ambient		
+R	PreferenceCategory	Ekran açıkken	zen_mode_block_screen_on		
+R	SwitchPreferenceCompat	Ekranın üstündeki durum çubuğu simgelerini gizle	zen_effect_status		
+R	SwitchPreferenceCompat	Ekranda bildirim gösterme	zen_effect_peek		
+R	SwitchPreferenceCompat	Aşağı indirilen gölgeden gizle	zen_effect_list		
+S	more_security_privacy_settings	Daha fazla güvenlik ve gizlilik
+R	PreferenceCategory	İş profili	work_profile_category		
+R	RestrictedSwitchPreference	Tek bir kilit kullan	unification		iş profili, yönetilen profil, birleştir, birleştirme, iş, profil
+R	RestrictedPreference	İş profili kilidi	unlock_set_or_change_profile		kilidini açmak için kaydırma, şifre, desen, PIN
+R	SwitchPreferenceCompat	Profil desenini görünür yap	visiblepattern_profile		
+R	RestrictedListPreference	İş profili kilitli olduğunda	privacy_lock_screen_work_profile_notifications		
+R	Preference	Bağlı iş uygulamaları ve kişisel uygulamalar	interact_across_profiles_privacy	com.android.settings.applications.specialaccess.interactacrossprofiles.InteractAcrossProfilesSettings	
+R	PreferenceCategory	Gizlilik	privacy_category		
+R	Preference	Erişilebilirlik kullanımı	privacy_accessibility_usage		
+R	RestrictedListPreference	Kilit ekranındaki bildirimler	privacy_lock_screen_notifications		
+R	Preference	Kilit ekranındaki bildirimler	more_security_lock_screen_notifications_page	com.android.settings.notification.LockScreenNotificationsPreferencePageFragment	
+R	SwitchPreferenceCompat	Medyaları kilit ekranında göster	privacy_media_controls_lockscreen		
+R	SwitchPreferenceCompat	Kamera yazılım uzantılarına izin ver	privacy_camera_extensions_fallback		
+R	SwitchPreferenceCompat	Uygulama içeriği	content_capture		
+R	PrimarySwitchPreference	Uygulama içeriği	content_capture_custom_settings		
+R	Preference	Mobil ağ güvenliği	cellular_security_settings_privacy	com.android.settings.network.telephony.CellularSecuritySettingsFragment	
+R	PreferenceCategory	Güvenlik	security_category		
+R	Preference	Yanıltıcı uygulamaları tarama	content_protection_preference	com.android.settings.security.ContentProtectionPreferenceFragment	Yanıltıcı uygulamaları tarama
+R	Preference	Cihaz yönetimi uygulamaları	manage_device_admin	com.android.settings.applications.specialaccess.deviceadmin.DeviceAdminSettings	
+R	Preference	Yönetilen cihaz bilgisi	enterprise_privacy	com.android.settings.enterprise.EnterprisePrivacySettings	
+R	Preference	Finanse edilen cihaz bilgisi	financed_privacy	com.android.settings.enterprise.EnterprisePrivacySettings	
+R	Preference	Finanse edilen cihaz bilgisi	financed_device_info		
+R	Preference	SIM kilidi	sim_lock_settings		
+R	Preference	Şifreleme ve kimlik bilgileri	encryption_and_credential	com.android.settings.security.EncryptionAndCredential	
+R	Preference	Güven aracıları	manage_trust_agents	com.android.settings.security.trustagent.TrustAgentSettings	
+R	Preference	Uygulama sabitleme	screen_pinning_settings	com.android.settings.security.ScreenPinningSettings	ekran sabitleme
+R	Preference	Gelişmiş bellek koruması beta	memtag_page	com.android.settings.security.MemtagPage	
+S	new_keyboard_layout_picker_fragment	
+S	notification_access_settings	Bildirim okuma, yanıtlama ve kontrol etme
+R	PreferenceCategory	İzin verilenler	allowed		
+R	PreferenceCategory	İzin verilmeyenler	not_allowed		
+S	picture_in_picture_settings	Pencere içinde pencere
+S	power_usage_detail	
+R	PreferenceCategory	Pil kullanımını yönetme	background_usage_allowability_category		
+R	PrimarySwitchPreference	Arka planda kullanıma izin ver	background_usage_allowability_switch		
+S	privacy_dashboard_settings	Gizlilik
+R	Preference	İş politikası bilgileriniz	work_policy_info		
+R	Preference	Bağlı iş uygulamaları ve kişisel uygulamalar	interact_across_profiles_privacy	com.android.settings.applications.specialaccess.interactacrossprofiles.InteractAcrossProfilesSettings	
+R	Preference	Erişilebilirlik kullanımı	privacy_accessibility_usage		
+R	Preference	Gizlilik kontrol paneli	privacy_permissions_usage		
+R	Preference	İzin yöneticisi	privacy_manage_perms		
+R	Preference	Konum için veri paylaşımı güncellemeleri	privacy_app_data_sharing_updates		
+R	RestrictedSwitchPreference	Kamera erişimi	privacy_camera_toggle		
+R	RestrictedSwitchPreference	Mikrofon erişimi	privacy_mic_toggle		
+R	SwitchPreferenceCompat	Şifreleri göster	show_password		
+R	RestrictedListPreference	Kilit ekranındaki bildirimler	privacy_lock_screen_notifications		
+R	Preference	Kilit ekranındaki bildirimler	privacy_lock_screen_notifications_page	com.android.settings.notification.LockScreenNotificationsPreferencePageFragment	
+R	SwitchPreferenceCompat	Medyaları kilit ekranında göster	privacy_media_controls_lockscreen		
+R	PreferenceCategory	İş bildirimleri	privacy_work_profile_notifications_category		
+R	RestrictedListPreference	İş profili kilitli olduğunda	privacy_lock_screen_work_profile_notifications		
+R	SwitchPreferenceCompat	Uygulama içeriği	content_capture		
+R	PrimarySwitchPreference	Uygulama içeriği	content_capture_custom_settings		
+R	SwitchPreferenceCompat	Panoya erişimi göster	show_clip_access_notification		
+S	process_stats_ui	Uygulamalar tarafından kullanılan bellek
+R	PreferenceCategory	Ortalama bellek kullanımı	app_list		
+S	restricted_apps_detail	Kısıtlanmış uygulamalar
+S	security_lockscreen_settings	Kilit ekranı
+R	PreferenceCategory	Neler gösterilsin?	lockscreen_what_to_show		
+R	RestrictedListPreference	Gizlilik	security_setting_lock_screen_notif		kilit ekranı bildirimi, bildirimler
+R	Preference	Kilit ekranındaki bildirimler	security_lock_screen_notifications_page	com.android.settings.notification.LockScreenNotificationsPreferencePageFragment	
+R	SwitchPreferenceCompat	Kilit ekranını atla	security_display_lockscreen_bypass		
+R	RestrictedSwitchPreference	Kilit ekranından kullanıcı eklensin	security_lockscreen_add_users_when_locked		
+R	RestrictedPreference	Kilit ekranına eklenecek metin	owner_info_settings		
+R	SwitchPreferenceCompat	Cüzdanı göster	lockscreen_privacy_wallet_switch		
+R	SwitchPreferenceCompat	QR kodu tarayıcıyı göster	lock_screen_show_qr_scanner		
+R	SwitchPreferenceCompat	Cihaz denetimlerini göster	lockscreen_privacy_controls_switch		
+R	SwitchPreferenceCompat	Cihaz denetimlerini kullan	lockscreen_trivial_controls_switch		
+R	Preference	Kısayollar	customizable_lock_screen_quick_affordances		
+R	SwitchPreferenceCompat	Dinamik saat	lockscreen_double_line_clock_switch		
+R	PreferenceCategory	Ne zaman gösterilsin?	ambient_display_category_when_to_show		
+R	RestrictedSwitchPreference	Saati ve bilgiyi daima göster	ambient_display_always_on		ambiyans ekranı her zaman açık, AOD
+R	Preference	Telefonu kontrol etmek için dokun	ambient_display_tap	com.android.settings.gestures.TapScreenGestureSettings	
+R	Preference	Telefonu kontrol etmek için iki kez dokun	ambient_display_double_tap	com.android.settings.gestures.DoubleTapScreenSettings	
+R	Preference	Telefonu kontrol etmek için kaldır	ambient_display_pick_up	com.android.settings.gestures.PickupGestureSettings	
+R	SwitchPreferenceCompat	Bildirimlerde ekranı uyandır	ambient_display_notification		
+R	RemotePreference	Ortam ekranı	doze_device_settings		
+R	PreferenceCategory	İş bildirimleri	security_setting_lock_screen_notif_work_header		
+R	RestrictedListPreference	İş profili kilitli olduğunda	security_setting_lock_screen_notif_work		
+S	setup_security_settings_picker	
+R	RestrictedPreference	Yok	unlock_set_off		
+R	RestrictedPreference	Kaydırma	unlock_set_none		
+R	RestrictedPreference	Desen	unlock_set_pattern		
+R	RestrictedPreference	PIN	unlock_set_pin		
+R	RestrictedPreference	Şifre	unlock_set_password		
+R	RestrictedPreference	Şimdi değil	unlock_set_do_later		
+S	snoop_logger_filters_settings	Bluetooth HCI araştırma günlüğü filtresi
+R	PreferenceCategory	Filtreleri ayarla	snoop_logger_filters_category		
+S	storage_dashboard_header_fragment	Depolama
+R	PrimarySwitchPreference	Depolama yöneticisi	toggle_asm	com.android.settings.deletionhelper.AutomaticStorageManagerSettings	
+S	testing_settings	Test ediliyor
+R	PreferenceScreen	Telefon bilgileri	radio_info_settings		
+R	PreferenceScreen	Kullanım istatistikleri			
+R	PreferenceScreen	Wi-Fi information			
+S	touchpad_and_mouse_settings	Dokunmatik alan ve fare
+R	Preference	Dokunmatik alan hareketleri	trackpad_gesture_settings	com.android.settings.inputmethod.TrackpadTouchGestureSettings	
+R	SwitchPreferenceCompat	Tıklamak için dokunma	trackpad_tap_to_click		
+R	SwitchPreferenceCompat	Ters kaydırma	trackpad_reverse_scrolling		
+R	SwitchPreferenceCompat	Sağ alt tarafı tıkla	trackpad_bottom_right_tap		sağ tıklama, dokunma
+R	SwitchPreferenceCompat	Dokunarak sürükleme	trackpad_tap_dragging		
+R	Preference	Üç parmakla dokunmayı kullan	three_finger_tap	com.android.settings.inputmethod.TouchpadThreeFingerTapFragment	
+R	SeekBarPreference	İşaretçi hızı	trackpad_pointer_speed		
+R	SwitchPreferenceCompat	Fare ters kaydırma	mouse_reverse_vertical_scrolling		
+R	SwitchPreferenceCompat	Sol ve sağ düğmeleri değiştir	mouse_swap_primary_button		
+R	Preference	İşaretçi ve dokunmatik alan erişilebilirliği	pointer_and_touchpad	com.android.settings.inputmethod.PointerTouchpadFragment	
+R	ButtonPreference	Dokunmatik alan hareketlerini öğrenin	trackpad_touch_gesture		
+S	unrestricted_data_access_settings	Sınırsız mobil veri
+S	vpn_app_management	
+R	Preference	Sürüm	version		
+R	RestrictedSwitchPreference	Her zaman açık VPN	always_on_vpn		
+R	RestrictedSwitchPreference	VPN'si olmayan bağlantıları engelle	lockdown_vpn		
+R	RestrictedPreference	VPN'yi unut	forget_vpn		
+S	wifi_calling_settings	Kablosuz çağrı
+R	SettingsMainSwitchPreference	Kablosuz çağrı özelliğini kullan	wifi_calling_switch_bar		
+R	ListWithEntrySummaryPreference	Çağrı tercihi	wifi_calling_mode		
+R	ListWithEntrySummaryPreference	Dolaşım tercihi	wifi_calling_roaming_mode		
+R	Preference	Acil durum adresi	emergency_address_key		
+S	wifi_p2p_settings	Kablosuz Doğrudan Bağlantı
+R	PreferenceCategory	Cihazları eşle	p2p_peer_devices		
+R	PreferenceCategory	Hatırlanan gruplar	p2p_persistent_group		
+S	zen_mode_bypassing_apps	Uygulamalar
+R	PreferenceCategory	Araya girebilecek uygulamalar	zen_mode_bypassing_apps_list		
+R	Preference	Uygulama ekle	zen_mode_bypassing_apps_add		
+S	zen_mode_people_settings	Kişiler
+R	PreferenceCategory	Kimler rahatsız edebilir?	zen_mode_people_calls_messages_section		
+R	Preference	Mesajlar	zen_mode_people_messages	com.android.settings.notification.zen.ZenModeMessagesSettings	
+R	Preference	Aramalar	zen_mode_people_calls	com.android.settings.notification.zen.ZenModeCallsSettings	
+S	accessibility_audio_routing_fragment	Ses çıkışı
+R	ListPreference	Zil sesi ve alarmlar	audio_routing_ringtone		
+R	ListPreference	Telefon görüşmelerinde ses	audio_routing_call		
+R	ListPreference	Bildirimler	audio_routing_notification		
+S	accessibility_edit_shortcuts	
+R	Preference	Gelişmiş	advanced_shortcuts_collapsed		
+S	accessibility_tap_assistance	Zamanlama kontrolleri
+R	ListPreference	Dokunma ve basılı tutma süresi	select_long_press_timeout_preference		el becerisi, motor, yaşlı, eklem iltihabı, rsi, inme, titreme, multipl skleroz, beyin felci, sallanma, aşırı kullanım sonucu kas rahatsızlığı, el
+R	Preference	İşlem yapma süresi (Erişilebilirlik zaman aşımı)	accessibility_control_timeout_preference_fragment	com.android.settings.accessibility.AccessibilityControlTimeoutPreferenceFragment	gecikme, el becerisi, yaşlı
+S	accounts_dashboard_settings_header	Şifreler ve hesaplar
+S	adb_device_details_fragment	Cihaz ayrıntıları
+S	app_data_usage	Mobil veri ve Kablosuz
+R	Preference	Uygulama ayarları	app_settings		
+R	RestrictedSwitchPreference	Ağ erişimine izin ver	restrict_all		
+R	RestrictedSwitchPreference	Wi‑Fi veri	restrict_wifi		
+R	RestrictedSwitchPreference	Mobil veri	restrict_cellular		
+R	RestrictedSwitchPreference	Arka plan verileri	restrict_background		
+R	RestrictedSwitchPreference	VPN verileri	restrict_vpn		
+R	RestrictedSwitchPreference	Sınırsız mobil veri kullanımı	unrestricted_data_saver		
+R	PreferenceCategory	Kullanıma dahil olan diğer uygulamalar	app_list		
+S	app_storage_settings	Depolama
+R	Preference	Kullanılan depolama alanı	storage_used		
+R	PreferenceCategory	Kullanılan alan	storage_category		
+R	Preference	Uygulama boyutu	app_size		
+R	Preference	Kullanıcı verileri	data_size		
+R	Preference	Önbellek	cache_size		
+R	Preference	Toplam	total_size		
+S	battery_info	Pil bilgileri
+R	Preference	Teknoloji	battery_info_technology		
+R	Preference	Sağlık	battery_info_health		
+R	Preference	Sıcaklık	battery_info_temperature		
+R	Preference	Voltaj	battery_info_voltage		
+R	Preference	Tasarım kapasitesi	battery_info_design_capacity		
+R	Preference	Maksimum kapasite	battery_info_maximum_capacity		
+R	Preference	Üretim tarihi	battery_info_manufacture_date		
+R	Preference	İlk kullanıldığı tarih	battery_info_first_use_date		
+R	Preference	Şarj döngü sayısı	battery_info_cycle_count		
+S	bluetooth_le_audio_sharing	Ses paylaşımı
+R	PreferenceCategory	Etkin medya cihazları	audio_sharing_device_volume_group		
+R	Preference	Görüşme sesi	calls_and_alarms		
+R	Preference	Test sesi çal	audio_sharing_play_sound		
+R	PreferenceCategory	Ses yayını ayarları	audio_sharing_stream_settings_category		
+R	AudioSharingNamePreference	Ad	audio_sharing_stream_name		
+R	AudioSharingPasswordPreference	Şifre	audio_sharing_stream_password		
+R	SwitchPreferenceCompat	Uyumluluğu iyileştir	audio_sharing_stream_compatibility		
+R	PreferenceCategory	Yakındaki sesleri dinleyin	audio_streams_settings_category		
+R	Preference	Ses yayını bulun	audio_streams_settings	com.android.settings.connecteddevice.audiosharing.audiostreams.AudioStreamsDashboardFragment	
+S	button_navigation_settings	Düğmeli gezinme
+R	SwitchPreferenceCompat	Asistan için ana sayfa düğmesini basılı tut	assistant_long_press_home_gesture		
+S	choose_network	Ağ seç
+S	conversation_notification_settings	
+R	ConversationPriorityPreference	Öncelikli	priority		
+R	RestrictedSwitchPreference	Bu görüşmeyi baloncuk olarak göster	bubble_pref		
+R	RestrictedSwitchPreference	Ekranda pop-up pencerede göster	high_importance		
+R	NotificationSoundPreference	Ses	ringtone		
+R	RestrictedListPreference	Kilit ekranı	visibility_override		
+R	RestrictedSwitchPreference	Bildirim noktasını göster	badge		
+R	RestrictedSwitchPreference	Işığı yakıp söndür	lights		
+R	RestrictedSwitchPreference	Titreşim	vibrate		
+R	Preference	Görüşme değil	demote		
+R	Preference	Bu bir görüşme	convo_promote		
+S	data_usage_list	
+R	PreferenceCategory	 	usage_amount		
+S	development_memtag_page	Bellek Etiketleme Uzantısı
+R	RestrictedSwitchPreference	Devre dışı bırakana kadar MTE'yi etkinleştir	development_memtag		
+R	Preference	MTE'yi tek bir oturum için etkinleştir	reboot_with_mte		
+S	double_tap_power_settings	Güç düğmesine iki kez dokunun
+R	MainSwitchPreference	İki kez dokunmayı kullan	gesture_double_tap_power_enabled_main_switch		hareketler
+R	PreferenceCategory	Güç düğmesine iki kez dokunun	gesture_double_tap_power_actions		
+R	SelectorWithWidgetPreference	Kamerayı aç	gesture_double_power_tap_camera		
+R	SelectorWithWidgetPreference	Cüzdan'ı aç	gesture_double_power_tap_wallet		
+S	encryption_and_credential	Şifreleme ve kimlik bilgileri
+R	PreferenceCategory	Şifreleme	encryption_and_credentials_status_category		
+R	Preference	Telefonu şifrele	encryption_and_credentials_encryption_status		
+R	PreferenceCategory	Kimlik bilgileri deposu	credentials_management		
+R	Preference	Güvenilen kimlik bilgileri	trusted_credentials	com.android.settings.TrustedCredentialsSettings	
+R	RestrictedPreference	Kullanıcı kimlik bilgileri	user_credentials	com.android.settings.UserCredentialsSettings	
+R	RestrictedPreference	Sertifika yükleme	install_certificate	com.android.settings.security.InstallCertificateFromStorage	
+R	RestrictedPreference	Kimlik bilgilerini temizleme	credentials_reset		
+R	Preference	Sertifika yönetim uygulaması	certificate_management_app	com.android.settings.security.CredentialManagementAppFragment	
+S	hardware_info	Model
+R	Preference	Model	hardware_info_device_model		
+R	Preference	Seri numarası	hardware_info_device_serial		
+R	Preference	Donanım sürümü	hardware_info_device_revision		
+R	Preference	Üretim yılı	hardware_info_manufactured_year		
+S	interact_across_profiles_permissions_details	Bağlı iş uygulamaları ve kişisel uygulamalar
+S	linux_terminal_settings	Linux geliştirme ortamı
+R	SettingsMainSwitchPreference	(Deneysel) Android'de Linux terminali çalıştırın	enable_linux_terminal		
+S	location_services_wifi_scanning	Kablosuz ağ taraması
+R	MainSwitchPreference	Kablosuz ağ taraması	wifi_always_scanning_switch		
+S	memtag_page	Gelişmiş bellek koruması beta
+R	RestrictedSwitchPreference	Gelişmiş bellek koruması	memtag		
+S	modes_other_settings	Alarmlar ve diğer araya girmeler
+R	SwitchPreferenceCompat	Alarmlar	modes_category_alarm		
+R	SwitchPreferenceCompat	Medya sesleri	modes_category_media		
+R	SwitchPreferenceCompat	Dokunma sesleri	modes_category_system		
+R	SwitchPreferenceCompat	Hatırlatıcılar	modes_category_reminders		
+R	SwitchPreferenceCompat	Takvim etkinlikleri	modes_category_events		
+S	mouse_keys_main_page	Fare tuşları
+R	MainSwitchPreference	Fare tuşlarını kullan	mouse_keys_main_switch		
+S	new_keyboard_layout_picker_title	
+R	PreferenceCategory	Fiziksel klavye düzenleri	keyboard_layout_picker_title		
+S	notification_assistant_settings	Gelişmiş bildirimler
+S	placeholder_preference_screen	
+S	power_usage_summary	Pil
+R	UsageProgressBarPreference	 	battery_header		
+R	TipCardPreference	 	battery_tip		
+R	Preference	Pil kullanımı	battery_usage_summary	com.android.settings.fuelgauge.batteryusage.PowerUsageAdvanced	pil kullanımını göster, pil kullanımı, güç kullanımı
+R	Preference	Pil Tasarrufu	battery_saver_summary	com.android.settings.fuelgauge.batterysaver.BatterySaverSettings	pil tasarrufu, güç tasarrufu, tasarruf
+R	Preference	Pil Yöneticisi	smart_battery_manager	com.android.settings.fuelgauge.SmartBatterySettings	uyarlanabilir tercihler, uyarlanabilir pil
+R	SwitchPreferenceCompat	Pil yüzdesi	status_bar_show_battery_percent		
+R	SwitchPreferenceCompat	Hızlı şarj oluyor	fast_charging		
+R	Preference	Pil bilgileri	battery_info	com.android.settings.deviceinfo.batteryinfo.BatteryInfoFragment	pil bilgileri, üretim tarihi, şarj döngü sayısı, ilk kullanım
+S	privacy_settings	Yedekleme
+R	Preference	Verilerimi yedekle	backup_data	com.android.settings.backup.ToggleBackupSettingFragment	
+R	Preference	Yedekleme hesabı	configure_account		
+R	Preference	Yedek hesabı yönet	data_management		
+R	SwitchPreference	Otomatik geri yükle	auto_restore		
+R	Preference	Kullanılamıyor	backup_inactive		
+S	reduce_bright_colors_settings	Ekstra loş
+R	LabeledSeekBarPreference	Yoğunluk	rbc_intensity		
+R	SwitchPreferenceCompat	Cihaz yeniden başladığında devam et	rbc_persist		
+S	satellite_setting	Uydu üzerinden mesajlaşma
+R	PreferenceCategory	%1$s hesabınız	key_category_your_satellite_plan		
+R	PreferenceCategory	İşleyiş şekli	key_category_how_it_works		
+R	Preference	Mobil ağ bağlantınız olmadığında	key_satellite_connection_guide		
+R	Preference	Telefonunuz bir uyduya bağlandıktan sonra	key_supported_service		
+S	security_settings_combined_biometric	Yüz Tanıma ve Parmak İzi Kilidi
+R	PreferenceCategory	Kilidi açma yöntemleri	biometric_ways_to_unlock		
+R	RestrictedPreference	Yüz Tanıma Kilidi	biometric_face_settings		yüz
+R	RestrictedPreference	Parmak izi	biometric_fingerprint_settings		parmak izi, parmak izi ekle
+R	RestrictedPreference	Saat ile Kilit Açma	biometric_active_unlock_settings		saat ile kilit açma, saat ile kilit açmayı ekle
+R	RestrictedPreference	Uzaktan Kimlik Doğrulayıcı Kilidini Açma	biometric_remote_authenticator_settings		saat ile kilit açma, saat ile kilit açmayı ekle
+R	PreferenceCategory	Yüz ve parmak izi tanıma kullanarak:	biometric_ways_to_use		
+R	RestrictedSwitchPreference	Telefonun kilidini aç	biometric_settings_biometric_keyguard		yüz, kilit açma, kimlik doğrulama, giriş yapma, parmak izi, biyometrik
+R	SwitchPreferenceCompat	Uygulamalarda kimliği doğrula	biometric_settings_biometric_app		yüz, kilit açma, kimlik doğrulama, giriş yapma, parmak izi, biyometrik
+S	sound_settings	Ses ve titreşim
+R	VolumeSeekBarPreference	Medya ses düzeyi	media_volume		
+R	Preference	Medyayı oynatma yeri:	media_output		
+R	VolumeSeekBarPreference	Arama ses düzeyi	call_volume		
+R	ListPreference	Çağrıyı al	take_call_on_output		
+R	VolumeSeekBarPreference	Zil sesi düzeyi	separate_ring_volume		
+R	VolumeSeekBarPreference	Bildirim ses düzeyi	notification_volume		
+R	VolumeSeekBarPreference	Alarm ses düzeyi	alarm_volume		
+R	RestrictedPreference	Rahatsız Etmeyin	zen_mode	com.android.settings.notification.zen.ZenModeSettings	rahatsız etmeyin, kesme, kesinti, araya girme
+R	DefaultRingtonePreference	Telefon zil sesi	phone_ringtone		Ses ve titreşim
+R	Preference	Üç Boyutlu Ses	spatial_audio_summary	com.android.settings.notification.SpatialAudioSettings	
+R	Preference	Medya	media_controls_summary	com.android.settings.sound.MediaControlsSettings	medya
+R	Preference	Titreşim ve dokunma teknolojisi	vibration_and_haptics	com.android.settings.accessibility.VibrationSettings	dokunma teknolojisi, titreme, titreşim
+R	PrimarySwitchPreference	Zilin çalmasını engelleme kısayolu	gesture_prevent_ringing_sound	com.android.settings.gestures.PreventRingingGestureSettings	
+R	DefaultRingtonePreference	Varsayılan bildirim sesi	notification_ringtone		
+R	DefaultRingtonePreference	Varsayılan alarm sesi	alarm_ringtone		
+R	SwitchPreferenceCompat	Tuş takımı sesleri	dtmf_tone		
+R	SwitchPreferenceCompat	Ekran kilitleme sesi	screen_locking_sounds		
+R	SwitchPreferenceCompat	Şarj olma sesi ve titreşim	charging_sounds		
+R	SwitchPreferenceCompat	Yuvaya yerleştirme sesleri	docking_sounds		
+R	SwitchPreferenceCompat	Dokunma ve tıklama sesleri	touch_sounds		
+R	SwitchPreferenceCompat	Titreşim modundayken simgeyi her zaman göster	vibrate_icon		
+R	DropDownPreference	Yuva hoparlörü çalsın	dock_audio_media		
+R	SwitchPreferenceCompat	Açılış sesleri	boot_sounds		
+R	DropDownPreference	Acil durum arama sinyali	emergency_tone		
+R	Preference	İş profili sesleri	sound_work_settings	com.android.settings.notification.SoundWorkSettings	
+S	stylus_usi_details_fragment	Ekran kalemi
+S	testing_wifi_settings	Wi-Fi information
+R	Preference	Wi-Fi API			
+R	Preference	Wi-Fi config			
+R	Preference	Wi-Fi status			
+S	touchpad_settings	Dokunmatik alan
+R	Preference	Dokunmatik alan hareketleri	trackpad_gesture_settings	com.android.settings.inputmethod.TrackpadTouchGestureSettings	
+R	SwitchPreferenceCompat	Tıklamak için dokunma	trackpad_tap_to_click		
+R	SwitchPreferenceCompat	Ters kaydırma	trackpad_reverse_scrolling		
+R	SwitchPreferenceCompat	Sağ alt tarafı tıkla	trackpad_bottom_right_tap		sağ tıklama, dokunma
+R	SwitchPreferenceCompat	Dokunarak sürükleme	trackpad_tap_dragging		
+R	SeekBarPreference	İşaretçi hızı	trackpad_pointer_speed		
+R	Preference	İşaretçi ve dokunmatik alan erişilebilirliği	pointer_and_touchpad	com.android.settings.inputmethod.PointerTouchpadFragment	
+R	ButtonPreference	Dokunmatik alan hareketlerini öğrenin	trackpad_touch_gesture		
+S	usb_default_fragment	USB
+S	vpn_settings2	VPN
+S	wifi_configure_settings	Kablosuz tercihleri
+R	SwitchPreferenceCompat	Kablosuz ağı otomatik olarak aç	enable_wifi_wakeup		
+R	SwitchPreferenceCompat	Herkese açık ağları bildir	notify_open_networks		Kablosuz ağ bildirimi, kablosuz bağlantı bildirimi
+R	ComposePreference	WEP ağlarına izin ver	allow_wep_networks		
+R	SwitchPreferenceCompat	Mobil veriye otomatik olarak geç	wifi_cellular_data_fallback		
+R	Preference	Sertifika yükleme	install_credentials		
+R	Preference	Kablosuz Doğrudan Bağlantı	wifi_direct	com.android.settings.wifi.p2p.WifiP2pSettings	
+S	wifi_tether_settings	Kablosuz hotspot
+R	WifiTetherSsidPreference	Hotspot adı	wifi_tether_network_name		
+R	ListPreference	Güvenlik	wifi_tether_security		
+R	Preference	Güvenlik	wifi_hotspot_security	com.android.settings.wifi.tether.WifiHotspotSecuritySettings	
+R	ValidatedEditTextPreference	Hotspot şifresi	wifi_tether_network_password		
+R	SwitchPreferenceCompat	Hotspot'u otomatik olarak kapat	wifi_tether_auto_turn_off		
+R	SwitchPreferenceCompat	Uyumluluğu genişlet	wifi_tether_maximize_compatibility		
+R	Preference	Hız ve uyumluluk	wifi_hotspot_speed	com.android.settings.wifi.tether.WifiHotspotSpeedSettings	
+R	Preference	Anında hotspot	wifi_hotspot_instant		
+S	zen_mode_calls_settings	Aramalar
+R	PreferenceCategory	Araya girebilecek aramalar	zen_mode_settings_category_calls		
+R	SwitchPreferenceCompat	Tekrar arayanlara izin ver	zen_mode_repeat_callers		
+S	zen_mode_restrict_notifications_settings	Filtrelenen bildirimlerin görüntüleme seçenekleri
+R	PreferenceCategory	Rahatsız Etmeyin ayarı açık olduğunda	restrict_category		
+R	SelectorWithWidgetPreference	Bildirimlerden sesli uyarı yok	zen_mute_notifications		
+R	SelectorWithWidgetPreference	Bildirimlerden görsel veya sesli uyarı yok	zen_hide_notifications		
+R	SelectorWithWidgetPreference	Özel	zen_custom		
+S	accessibility_autoclick_settings	Otomatik tıklama (bekleme süresi)
+R	SelectorWithWidgetPreference	Otomatik tıklama kapalı	accessibility_control_autoclick_default		
+R	SelectorWithWidgetPreference	Kısa	accessibility_control_autoclick_200ms		
+R	SelectorWithWidgetPreference	Orta	accessibility_control_autoclick_600ms		
+R	SelectorWithWidgetPreference	Uzun	accessibility_control_autoclick_1sec		
+R	SelectorWithWidgetPreference	Özel	accessibility_control_autoclick_custom		
+S	accessibility_hearing_aids	İşitme cihazları
+R	PreferenceCategory	İşitme cihazları	available_hearing_devices		
+R	RestrictedPreference	Yeni cihaz eşle	hearing_device_add_bt_devices	com.android.settings.accessibility.HearingDevicePairingFragment	
+R	PreferenceCategory	Kayıtlı cihazlar	previously_connected_hearing_devices		
+R	PreferenceCategory	Seçenekler	hearing_options_category		
+R	Preference	Ses çıkışı	audio_routing	com.android.settings.accessibility.AccessibilityAudioRoutingFragment	
+R	SwitchPreferenceCompat	İşitme cihazı uyumluluğu	hearing_aid_compatibility		
+S	accessibility_text_reading_options	Görüntü ve metin boyutu
+R	LabeledSeekBarPreference	Yazı tipi boyutu	font_size		metin boyutu, büyük baskı, büyük harfler, büyük metin, az görme, metni büyüt, yazı tipi büyütücü, yazı tipi büyütme
+R	LabeledSeekBarPreference	Görüntü boyutu	display_size		ekran boyutu, geniş ekran
+R	SwitchPreferenceCompat	Kalın metin	toggle_force_bold_text		Yüksek kontrast, az görme, kalın yazı tipi, kalın harfler
+R	SwitchPreferenceCompat	Yüksek kontrastlı metin	toggle_high_text_contrast_preference		
+S	accounts_personal_dashboard_settings	Şifreler ve hesaplar
+R	PreferenceCategory	Şifreler	passwords_category		otomatik, doldurma, otomatik doldurma, şifre
+R	PreferenceCategory	Otomatik doldurma hizmeti	default_service_category		
+R	GearPreference	Otomatik doldurma hizmeti	default_autofill_main	com.android.settings.applications.defaultapps.DefaultAutofillPicker	otomatik, doldurma, otomatik doldurma, şifre
+R	SwitchPreferenceCompat	Kişisel verileri otomatik senk. et	auto_sync_personal_account_data		
+S	adb_wireless_settings	Kablosuz hata ayıklama
+R	Preference	Cihaz adı	adb_device_name_pref		
+R	Preference	IP adresi ve Bağlantı noktası	adb_ip_addr_pref		
+R	Preference	Cihazı QR kodu ile eşle	adb_pair_method_qrcode_pref		
+R	Preference	Eşleme kodu ile cihaz eşle	adb_pair_method_code_pref		
+R	PreferenceCategory	Eşlenen cihazlar	adb_paired_devices_category		
+S	app_info_settings	
+R	Preference	Uygulamadaki ek ayarlar	app_settings_link		
+R	Preference	Tüm hizmetler	all_services_settings		
+R	Preference	Bildirimler	notification_settings		
+R	FixedLineSummaryPreference	İzinler	permission_settings		
+R	Preference	Depolama alanı ve önbellek	storage_settings		
+R	AppDomainsPreference	Desteklenen bağlantılar	instant_app_launch_supported_domain_urls		
+R	Preference	Mobil veri ve Kablosuz	data_settings		
+R	Preference	Ekran başında kalma süresi	time_spent_in_app		
+R	Preference	Uygulamaların pil kullanımı	battery		
+R	Preference	Dil	app_language_setting		
+R	Preference	Varsayılan olarak aç	preferred_settings		
+R	Preference	Bellek	memory		
+R	Preference	Ana ekran uygulaması	default_home		
+R	Preference	Tarayıcı uygulaması	default_browser		
+R	Preference	Telefon uygulaması	default_phone_app		
+R	Preference	Acil durum uygulaması	default_emergency_app		
+R	Preference	SMS uygulaması	default_sms_app		
+R	PreferenceCategory	Kullanılmayan uygulama ayarları	app_hibernation_info		
+R	SwitchPreferenceCompat	Kullanılmıyorsa etkinliği duraklat	hibernation_switch		
+R	PreferenceCategory	Gelişmiş	advanced_app_info		
+R	Preference	Diğer uyg. üzerinde göster	system_alert_window		
+R	Preference	Sistem ayarlarını değiştir	write_settings_apps		
+R	Preference	Pencere içinde pencere	picture_in_picture		
+R	Preference	Bilinmeyen uygulamaları yükleme	install_other_apps		
+R	Preference	Bağlı iş uygulamaları ve kişisel uygulamalar	interact_across_profiles		
+R	Preference	Alarmlar ve hatırlatıcılar	alarms_and_reminders		
+R	Preference	Uzun süren arka plan görevleri	long_background_tasks		
+R	PreferenceCategory	Mağaza	app_installer		
+R	Preference	Uygulama ayrıntıları	app_info_store		
+S	apps	Uygulamalar
+R	Preference	Tüm uygulamalar	all_app_infos	com.android.settings.applications.manageapplications.ManageApplications	Uygulamalar
+R	PreferenceCategory	Son açılan uygulamalar	recent_apps_category		
+R	Preference	Tüm uygulamaları göster	see_all_apps	com.android.settings.applications.manageapplications.ManageApplications	
+R	PreferenceCategory	Genel	general_category		
+R	Preference	Varsayılan uygulamalar	default_apps		
+R	Preference	Klonlanan uygulamalar	cloned_apps	com.android.settings.applications.manageapplications.ManageApplications	
+R	Preference	Kişi deposu	contacts_storage	com.android.settings.applications.contacts.ContactsStorageSettings	kişiler, depolama alanı, hesap
+R	Preference	Kullanılmayan uygulamalar	hibernated_apps		app_hibernation_key
+R	Preference	Uygulamaların pil kullanımı	app_battery_usage	com.android.settings.applications.manageapplications.ManageApplications	
+R	Preference	Özel uygulama erişimi	special_access	com.android.settings.applications.specialaccess.SpecialAccessSettings	
+R	PreferenceCategory	Gelişmiş	advanced_category		
+R	Preference	En boy oranı (deneysel)	aspect_ratio_apps	com.android.settings.applications.manageapplications.ManageApplications	
+S	battery_saver_schedule_settings	Bir plan belirleyin
+S	bluetooth_le_audio_stream_details_fragment	Ses yayını ayrıntıları
+S	captioning_appearance	Altyazı boyutu ve stili
+R	LayoutPreference	 	captioning_preview		
+R	ListPreference	Altyazı boyutu	captioning_font_size		
+R	PresetPreference	Altyazı stili	captioning_preset		
+R	PreferenceCategory	Özel seçenekler	custom		
+R	ListPreference	Yazı tipi ailesi	captioning_typeface		
+R	ColorPreference	Metin rengi	captioning_foreground_color		
+R	ColorPreference	Metin opaklığı	captioning_foreground_opacity		
+R	EdgeTypePreference	Kenar türü	captioning_edge_type		
+R	ColorPreference	Kenar rengi	captioning_edge_color		
+R	ColorPreference	Arka plan rengi	captioning_background_color		
+R	ColorPreference	Arka plan opaklığı	captioning_background_opacity		
+R	ColorPreference	Altyazı penceresi rengi	captioning_window_color		
+R	ColorPreference	Altyazı penceresi opaklığı	captioning_window_opacity		
+S	color_mode_settings	Renkler
+S	create_shortcut	Ayarlar kısayolu
+S	data_usage_wifi	
+R	TemplatePreferenceCategory	Kablosuz	wifi_category		
+R	DataUsagePreference	Kablosuz ağ veri kullanımı	wifi_data_usage		
+S	development_settings	Geliştirici seçenekleri
+R	Preference	Bellek	memory	com.android.settings.applications.ProcessStatsSummary	
+R	Preference	Hata raporu işleyici	bug_report_handler	com.android.settings.bugreporthandler.BugReportHandlerPicker	
+R	Preference	Sistem bellek yığını dökümünü yakala	system_server_heap_dump		
+R	Preference	Bellek Etiketleme Uzantısı	development_memtag_page	com.android.settings.development.DevelopmentMemtagPage	
+R	Preference	Masaüstü yedekleme şifresi	local_backup_password		
+R	RestrictedSwitchPreference	Uyanık kal	keep_screen_on		
+R	ListPreference	HDCP denetimi	hdcp_checking		
+R	ListPreference	Bluetooth yığın günlüğünü etkinleştir	bt_stack_log_level		
+R	ListPreference	Bluetooth HCI araştırma günlüğünü etkinleştir	bt_hci_snoop_log		
+R	Preference	Bluetooth HCI araştırma günlüğü filtresi	snoop_logger_filters_dashboard	com.android.settings.development.snooplogger.SnoopLoggerFiltersDashboard	
+R	ListPreference	Bluetooth HCI araştırma günlüğü PBAP filtresi	bt_hci_snoop_log_filter_pbap		
+R	ListPreference	Bluetooth HCI araştırma günlüğü MAP filtresi	bt_hci_snoop_log_filter_map		
+R	RestrictedSwitchPreference	OEM kilit açma	oem_unlock_enable		
+R	SwitchPreference	16 KB sayfa boyutuyla başlat	enable_16k_pages		
+R	Preference	Çalışan hizmetler	running_apps	com.android.settings.applications.RunningServices	
+R	ColorModePreference	Resim renk modu	picture_color_mode		
+R	Preference	Web Görünümü kullanımı	select_webview_provider	com.android.settings.webview.WebViewAppPicker	
+R	SwitchPreferenceCompat	Soğuk renk sıcaklığı	color_temperature		
+R	SwitchPreferenceCompat	Otomatik sistem güncellemeleri	ota_disable_automatic_update		
+R	Preference	DSU Loader	dsu_loader		
+R	Preference	Sistem Kullanıcı Arayüzü demo modu	demo_mode		
+R	Preference	Hızlı ayarlar geliştirici kutuları	quick_settings_tiles	com.android.settings.development.qstile.DevelopmentTileConfigFragment	
+R	ListPreference	Dil bilgisine uygun cinsiyet	grammatical_gender		
+R	PreferenceCategory	Hata ayıklama	debug_debugging_category		
+R	RestrictedSwitchPreference	USB hata ayıklaması	enable_adb		
+R	Preference	USB hata ayıklama yetkilerini kaldır	clear_adb_keys		
+R	PrimarySwitchPreference	Kablosuz hata ayıklama	toggle_adb_wireless	com.android.settings.development.WirelessDebuggingFragment	adb, hata ayıklama, dev
+R	SwitchPreferenceCompat	Rootlu hata ayıklama	enable_adb_root		
+R	SwitchPreferenceCompat	Adb yetkilendirme zaman aşımını devre dışı bırak	adb_authorization_timeout		
+R	SwitchPreferenceCompat	Yerel terminal	enable_terminal		
+R	Preference	Linux geliştirme ortamı	linux_terminal	com.android.settings.development.linuxterminal.LinuxTerminalDashboardFragment	
+R	SwitchPreferenceCompat	Hata raporu kısayolu	bugreport_in_power		
+R	SwitchPreferenceCompat	Ayrıntılı satıcı günlüğünü etkinleştir	enable_verbose_vendor_logging		
+R	SwitchPreferenceCompat	Görünüm özelliği incelemeyi etkinleştir	debug_view_attributes		
+R	Preference	Hata ayıklama uygulaması seç	debug_app		
+R	SwitchPreferenceCompat	Hata ayıklayıcıyı bekle	wait_for_debugger		
+R	RestrictedSwitchPreference	USB'den yüklenen uygulamaları doğrula	verify_apps_over_usb		
+R	ListPreference	Günlük kaydedici arabellek boyutları	select_logd_size		
+R	SwitchPreferenceCompat	Kamera Lazer Sensörü	camera_laser_sensor_switch		
+R	Preference	Özellik bayrakları	feature_flags_dashboard	com.android.settings.development.featureflags.FeatureFlagsDashboard	
+R	SwitchPreferenceCompat	GPU hata ayıklama katmanlarını etkinleştir	enable_gpu_debug_layers		
+R	SwitchPreferenceCompat	Deneysel: ANGLE'ı etkinleştirin	enable_angle_as_system_driver		
+R	Preference	Grafik Sürücüsü Tercihleri	graphics_driver_dashboard	com.android.settings.development.graphicsdriver.GraphicsDriverDashboard	
+R	Preference	Uygulama Uyumluluğuyla İlgili Değişiklikler	platform_compat_dashboard		
+R	SwitchPreferenceCompat	Yenileme hızını göster	show_refresh_rate		
+R	SwitchPreferenceCompat	HDR/SDR oranını göster	show_hdr_sdr_ratio		
+R	SwitchPreferenceCompat	Yoğun yenileme hızına zorla	pref_key_peak_refresh_rate		
+R	SwitchPreferenceCompat	Sahte Modem'e izin ver	allow_mock_modem		
+R	PreferenceCategory	Ağ işlemleri	debug_networking_category		
+R	SwitchPreferenceCompat	Kablosuz ekran sertifikası	wifi_display_certification		
+R	SwitchPreferenceCompat	Kablosuz ayrıntılı günlük kaydını etkinleştir	wifi_verbose_logging		
+R	SwitchPreferenceCompat	Kablosuz ağ taramasını sınırlandır	wifi_scan_throttling		
+R	SwitchPreferenceCompat	Mobil veri her zaman etkin	mobile_data_always_on		
+R	SwitchPreferenceCompat	Tethering donanım hızlandırıcısı	tethering_hardware_offload		
+R	ListPreference	Ağ indirme hızı sınırı	ingress_rate_limit		
+R	RestrictedPreference	Varsayılan USB yapılandırması	default_usb_configuration	com.android.settings.connecteddevice.usb.UsbDefaultFragment	
+R	SwitchPreferenceCompat	Adsız Bluetooth cihazlarını göster	bluetooth_show_devices_without_names		
+R	SwitchPreferenceCompat	Mutlak sesi iptal et	bluetooth_disable_absolute_volume		
+R	SwitchPreferenceCompat	Bluetooth LE Audio'yu devre dışı bırak	bluetooth_disable_leaudio		
+R	ListPreference	Bluetooth LE Audio modu	bluetooth_leaudio_mode		
+R	SwitchPreferenceCompat	Bluetooth LE ses donanım yükünü devre dışı bırak	bluetooth_disable_le_audio_hw_offload		
+R	SwitchPreferenceCompat	Bluetooth A2DP donanım yükünü devre dışı bırak	bluetooth_disable_a2dp_hw_offload		
+R	ListPreference	Bluetooth AVRCP Sürümü	bluetooth_select_avrcp_version		
+R	ListPreference	Bluetooth MAP Sürümü	bluetooth_select_map_version		
+R	SwitchPreferenceCompat	HD ses	bluetooth_hd_audio_settings		
+R	BluetoothCodecDialogPreference	Bluetooth Ses Codec'i	bluetooth_audio_codec_settings		
+R	ListPreference	Bluetooth Ses Codec'i	bluetooth_audio_codec_settings_list		
+R	BluetoothSampleRateDialogPreference	Bluetooth Ses Örnek Hızı	bluetooth_sample_rate_settings		
+R	BluetoothBitPerSampleDialogPreference	Bluetooth Ses Örnek Başına Bit Sayısı	bluetooth_bit_per_sample_settings		
+R	BluetoothChannelModeDialogPreference	Bluetooth Ses Kanalı Modu	bluetooth_channel_mode_settings		
+R	BluetoothQualityDialogPreference	Bluetooth Ses LDAC Codec'i: Oynatma Kalitesi	bluetooth_a2dp_ldac_playback_quality		
+R	ListPreference	Maksimum sayıda bağlı Bluetooth ses cihazı	bluetooth_max_connected_audio_devices		
+R	SwitchPreferenceCompat	NFC ayrıntılı satıcı hata ayıklama günlüğü	nfc_verbose_vendor_log		
+R	SwitchPreferenceCompat	NFC NCI filtresiz günlük	nfc_snoop_log		
+R	PreferenceCategory	Giriş	debug_input_category		
+R	SwitchPreferenceCompat	Dokunmayı göster	show_touches		
+R	SwitchPreferenceCompat	İşaretçi konumu	pointer_location		
+R	SwitchPreferenceCompat	Basılan tuşları göster	show_key_presses		
+R	SwitchPreference	Dokunmatik alan girişini göster	touchpad_visualizer		
+R	PreferenceCategory	Çizim	debug_drawing_category		
+R	SwitchPreferenceCompat	Yüzey güncellemelerini göster	show_screen_updates		
+R	SwitchPreferenceCompat	Düzen sınırlarını göster	debug_layout		
+R	SwitchPreferenceCompat	Sağdan sola düzenini zorla	force_rtl_layout_all_locales		
+R	ListPreference	Pencere animasyonu ölçeği	window_animation_scale		
+R	ListPreference	Geçiş animasyonu ölçeği	transition_animation_scale		
+R	ListPreference	Animatör süre ölçeği	animator_duration_scale		
+R	ListPreference	İkincil ekranları simüle et	overlay_display_devices		
+R	DensityPreference	En küçük genişlik	density		
+R	ListPreference	Ekran kesimi	display_cutout_emulation		ekran kesimi, çentik
+R	SwitchPreferenceCompat	Şeffaf gezinme çubuğu	transparent_navigation_bar		
+R	PreferenceCategory	Donanım hızlandırmalı oluşturma	debug_hw_drawing_category		
+R	SwitchPreferenceCompat	Görünüm güncellemelerini göster	show_hw_screen_updates		
+R	SwitchPreferenceCompat	Donanım katmanı güncellemelerini göster	show_hw_layers_updates		
+R	ListPreference	GPU fazla çizim hatasını ayıkla	debug_hw_overdraw		
+R	SwitchPreferenceCompat	Zorunlu koyu modu geçersiz kıl	hwui_force_dark		
+R	SwitchPreferenceCompat	Pencere bulanıklaştırmaya izin ver	enable_blurs_on_windows		
+R	SwitchPreferenceCompat	4x MSAA'yı zorla	force_msaa		
+R	SwitchPreferenceCompat	Donanım katmanlarını devre dışı bırak	disable_overlays		
+R	ListPreference	Renk uzayını simüle et	simulate_color_space		
+R	PreferenceCategory	Medya	media_category		
+R	RestrictedSwitchPreference	USB ses yönlendirmesini kapat	usb_audio		
+R	Preference	Medya kod dönüştürme ayarları	transcode_settings	com.android.settings.development.transcode.TranscodeSettingsFragment	
+R	Preference	Medya DRM ayarları	media_drm_settings	com.android.settings.development.mediadrm.MediaDrmSettingsFragment	
+R	PreferenceCategory	İzleme	debug_monitoring_category		
+R	SwitchPreferenceCompat	Yüksek düzey modu etkin	strict_mode		
+R	ListPreference	Profil HWUI oluşturma	track_frame_time		GPU
+R	PreferenceCategory	Uygulamalar	debug_applications_category		
+R	SwitchPreferenceCompat	Etkinlikleri saklama	immediately_destroy_activities		
+R	ListPreference	Arka plan işlem sınırı	app_process_limit		
+R	Preference	Arka plan kontrolü	background_check	com.android.settings.applications.appops.BackgroundCheckSummary	
+R	SwitchPreferenceCompat	Kilitlenme iletişimini her zaman göster	show_first_crash_dialog		
+R	SwitchPreferenceCompat	Arka plan ANR'leri göster	show_all_anrs		
+R	SwitchPreferenceCompat	Bildirim kanalı uyarılarını göster	show_notification_channel_warnings		
+R	SwitchPreferenceCompat	Ekran paylaşımı korumalarını devre dışı bırak	disable_screen_share_protections_for_apps_and_notifications		
+R	Preference	Bildirimlerin önemini sıfırla	asst_importance_reset		
+R	Preference	Bekleme modundaki uygulamalar	inactive_apps	com.android.settings.fuelgauge.InactiveApps	
+R	SwitchPreferenceCompat	Harici birimdeki uygulamalara izin vermeye zorla	force_allow_on_external		
+R	SwitchPreferenceCompat	Etkinlikleri yeniden boyutlandırılabilmeye zorla	force_resizable_activities		
+R	SwitchPreferenceCompat	Serbest biçimli pencereleri etkinleştir	override_desktop_mode_features		
+R	SwitchPreferenceCompat	Serbest biçimli pencereleri etkinleştir	enable_freeform_support		
+R	SwitchPreferenceCompat	Tahmin edilen geri gitme animasyonları	back_navigation_animation		
+R	Preference	ShortcutManager hız sınırlamasını sıfırla	reset_shortcut_manager_throttling		
+R	SwitchPreferenceCompat	Alt işlem kısıtlamalarını devre dışı bırak	disable_phantom_process_monitor		
+R	SwitchPreferenceCompat	Notlar rolünü zorla etkinleştir	force_enable_notes_role		
+R	PreferenceCategory	Otomatik doldur	debug_autofill_category		
+R	ListPreference	Günlük kaydı düzeyi	autofill_logging_level		
+R	AutofillMaxPartitionsPreference	Oturum başına maksimum istek	autofill_max_partitions		
+R	AutofillVisibleDatasetsPreference	Maksimum görünür veri kümesi	autofill_visible_datasets		
+R	Preference	Varsayılan değerlere sıfırla	autofill_reset_developer_options		
+R	PreferenceCategory	Depolama	storage_category		
+R	Preference	Paylaşılan veri	shared_data		
+R	PreferenceCategory	Konum	location_category		
+R	Preference	Sahte konum uygulamasını seç	mock_location_app		
+R	SwitchPreferenceCompat	Tam GNSS ölçümlerini zorla	enable_gnss_raw_meas_full_tracking		
+R	SwitchPreferenceCompat	Durum çubuğu konum göstergesi	location_indicator_settings		
+R	PreferenceCategory	Giriş Yöntemi	input_method_category		
+R	SwitchPreferenceCompat	Ekran kalemiyle el yazısı	stylus_handwriting		
+S	double_tap_power_to_open_camera_settings	Kamerayı hızlı aç
+R	SwitchPreferenceCompat	Kamerayı hızlı aç	gesture_double_tap_power		hareketler
+S	enterprise_privacy_settings	Yönetilen cihaz bilgisi
+R	PreferenceCategory	Kuruluşunuzun görebileceği bilgilerin türü	exposure_category		
+R	Preference	Cihazınızdaki uygulamaların listesi	enterprise_privacy_installed_packages		
+R	Preference	Her uygulamada harcanan zaman ve veri miktarı	enterprise_privacy_usage_stats		
+R	Preference	En son ağ trafiği günlüğü	network_logs		
+R	Preference	En yeni hata raporu	bug_reports		
+R	Preference	En son güvenlik günlüğü	security_logs		
+R	Preference	Yüklü uygulamalar	number_enterprise_installed_packages	com.android.settings.enterprise.ApplicationListFragment$EnterpriseInstalledPackages	
+R	Preference	Konum izinleri	enterprise_privacy_number_location_access_packages	com.android.settings.enterprise.ApplicationListFragment$AdminGrantedPermissionLocation	
+R	Preference	Mikrofon izinleri	enterprise_privacy_number_microphone_access_packages	com.android.settings.enterprise.ApplicationListFragment$AdminGrantedPermissionMicrophone	
+R	Preference	Kamera izinleri	enterprise_privacy_number_camera_access_packages	com.android.settings.enterprise.ApplicationListFragment$AdminGrantedPermissionCamera	
+R	Preference	Varsayılan uygulamalar	number_enterprise_set_default_apps	com.android.settings.enterprise.EnterpriseSetDefaultAppsListFragment	
+R	Preference	Her zaman açık VPN iş profilinizde açılmış	always_on_vpn_managed_profile		
+R	Preference	Varsayılan klavye	input_method		
+R	Preference	Genel HTTP proxy'si ayarlanmış	global_http_proxy		
+R	Preference	Kişisel profilinizde güvenilir kimlik bilgileri	ca_certs_current_user		
+R	Preference	İş profilinizde güvenilir kimlik bilgileri	ca_certs_managed_profile		
+R	PreferenceCategory	Bu cihaza erişiminiz	device_access_category		
+R	Preference	Yönetici tüm cihaz verilerini silebilir	enterprise_privacy_wipe_device		
+S	financed_privacy_settings	Finanse edilen cihaz bilgisi
+R	Preference	Play Store dışından uygulama yükleme	financed_privacy_install_apps		
+R	Preference	Cihazınız güvenli modda yeniden başlatma	financed_privacy_safe_mode		
+R	Preference	Cihazınıza birden fazla kullanıcı ekleme	financed_privacy_multi_users		
+R	Preference	Tarih, saat ve saat dilimini değiştirme	financed_privacy_config_date_time		
+R	Preference	Geliştirici seçeneklerini kullanma	financed_privacy_developer_options		
+R	PreferenceCategory	Sözleşmeli cihaz sağlayıcı işlemleri:	credit_provider_capabilities_category		
+R	Preference	IMEI numaranıza erişim	financed_privacy_IMEI		
+R	Preference	Acil durum araması yapma	financed_privacy_emergency_calls		
+R	Preference	Cihazınızı açma veya kapatma	financed_privacy_turn_on_off_device		
+R	Preference	Bildirimleri ve kısa mesajları görüntüleme	financed_privacy_notifications		
+R	PreferenceCategory	Tam tutarı ödediğinizde:	fully_paid_category		
+R	Preference	Cihazdan tüm kısıtlamalar kaldırılır	financed_privacy_restrictions_removed		
+S	hearing_device_pairing_detail	Yeni cihaz eşle
+R	BluetoothProgressCategory	Mevcut işitme cihazları	available_hearing_devices		
+R	PreferenceCategory	İşitme cihazınızı göremiyor musunuz?	device_control_category		
+R	RestrictedPreference	Diğer cihazlara bakın	list_bt_devices		
+S	location_recent_access_see_all	En son erişim
+S	location_services_workprofile	Konum hizmetleri
+S	manage_assist	Dijital asistan uygulaması
+R	GearPreference	Varsayılan dijital asistan uygulaması	default_assist		
+R	SwitchPreferenceCompat	Ekrandaki metni kullan	context		
+R	SwitchPreferenceCompat	Ekran görüntüsü kullan	screenshot		
+R	SwitchPreferenceCompat	Ekranda ışık yakıp söndür	flash		
+S	mobile_network_settings	
+R	PreferenceCategory	 	enabled_state_container		
+R	ListPreference	Arama tercihi	calls_preference		
+R	ListPreference	SMS tercihi	sms_preference		
+R	Preference	Mobil ağ	mobile_network_spn		
+R	Preference	Telefon numarası	phone_number		
+R	Preference	Veri hizmetini kurun	cdma_lte_data_service_key		
+R	SwitchPreferenceCompat	Mobil veri	mobile_data_enable		
+R	SwitchPreferenceCompat	Otomatik olarak mobil veriye geç	auto_data_switch		
+R	Preference	Uygulama veri kullanımı	data_usage_summary		
+R	BillingCyclePreference	Veri uyarısı ve sınırı	billing_preference		
+R	SwitchPreferenceCompat	W+ bağlantıları	carrier_wifi_toggle		
+R	Preference	W+ ağı	carrier_wifi_network		
+R	SwitchPreferenceCompat	MMS mesajları	mms_message		
+R	SwitchPreferenceCompat	VoLTE	enhanced_4g_lte		VoLTE, Gelişmiş Arama, 4G Arama
+R	SwitchPreferenceCompat	4G Arama	4g_calling		VoLTE, Gelişmiş Arama, 4G Arama
+R	SwitchPreferenceCompat	Gelişmiş Arama	advance_call		VoLTE, Gelişmiş Arama, 4G Arama
+R	SwitchPreferenceCompat	Kişileri operatöre gönder	contact_discovery_opt_in		
+R	ListPreference	Tercih edilen ağ türü	preferred_network_mode_key		
+R	ListPreference	Tercih edilen ağ türü	enabled_networks_key		
+R	Preference	Operatör ayarları sürümü	carrier_settings_version_key		
+R	Preference	IMEI	network_mode_imei_info		imei, meid, min, prl sürümü, imei sv
+R	CustomDialogPreferenceCompat	SIM kimliği	network_mode_eid_info		
+R	PreferenceCategory	Uydu üzerinden mesajlaşma	telephony_satellite_settings_category_key		
+R	RestrictedPreference	Uydu üzerinden mesajlaşma	telephony_satellite_setting_key		Uydu üzerinden mesajlaşma, uydu bağlantısı
+R	PreferenceCategory	Çağrı	calling_category		
+R	Preference	Kablosuz çağrı	wifi_calling		
+R	SwitchPreferenceCompat	Operatör görüntülü görüşmesi	video_calling_key		
+R	CdmaListPreference	Sistem seç	cdma_system_select_key		
+R	CdmaListPreference	CDMA aboneliği	cdma_subscription_key		
+R	PreferenceCategory	Ağ	network_operators_category_key		
+R	ComposePreference	Ağı otomatik seç	auto_select_key		
+R	Preference	Ağ seç	choose_network_key		
+R	RestrictedPreference	Erişim Noktası Adları	telephony_apn_key		apn
+R	Preference	Operatör ayarları	carrier_settings_key		
+R	RestrictedSwitchPreference	2G'ye izin ver	enable_2g		
+R	SwitchPreferenceCompat	Yalnızca şifrelenmiş ağlara izin ver	require_cellular_encryption		
+R	Preference	eSIM'e dönüştür	convert_to_esim		
+R	Preference	eSIM'i başka bir cihaza aktarın	transfer_esim		
+R	Preference	eSIM'i sil	erase_sim		
+S	modes_people_settings	Kişiler
+R	PreferenceCategory	Kimler rahatsız edebilir?	zen_mode_people_calls_messages_section		
+R	Preference	Mesajlar	zen_mode_people_messages		
+R	Preference	Aramalar	zen_mode_people_calls		
+S	mouse_settings	Fare
+R	SwitchPreferenceCompat	Fare ters kaydırma	mouse_reverse_vertical_scrolling		
+R	SwitchPreferenceCompat	Sol ve sağ düğmeleri değiştir	mouse_swap_primary_button		
+S	nfc_and_payment_settings	NFC
+R	MainSwitchPreference	NFC'yi kullan	toggle_nfc		
+R	SwitchPreferenceCompat	NFC için cihaz kilidinin açılmasını zorunlu kıl	nfc_secure_settings		
+R	Preference	Temassız ödemeler	default_payment_app	com.android.settings.nfc.PaymentSettings	ödeme, varsayılan
+S	one_handed_settings	Tek el modu
+R	MainSwitchPreference	Tek el modunu kullan	gesture_one_handed_mode_enabled_main_switch		erişilebilirlik
+R	PreferenceCategory	Ekranı aşağı kaydırınca	gesture_one_handed_mode_swipe_down		
+R	SelectorWithWidgetPreference	Ekranı erişilebilecek yere çek	gesture_one_handed_action_pull_screen_down		
+R	SelectorWithWidgetPreference	Bildirimleri göster	gesture_one_handed_action_show_notification		
+S	placeholder_prefs	
+S	premium_sms_settings	Premium SMS
+S	private_space_auto_lock_settings	Özel alanı otomatik olarak kilitle
+S	regional_preference_main_page	Bölgesel tercihler
+R	Preference	Sıcaklık	key_temperature_unit	com.android.settings.regionalpreferences.TemperatureUnitFragment	
+R	Preference	Haftanın ilk günü	key_first_day_of_week	com.android.settings.regionalpreferences.FirstDayOfWeekItemFragment	
+R	Preference	Sayı tercihleri	key_numbering_system	com.android.settings.regionalpreferences.NumberingPreferencesFragment	
+S	screen_lock_settings	Ekran kilidi
+R	SwitchPreferenceCompat	Deseni görünür yap	visiblepattern		
+R	SwitchPreferenceCompat	Desen hatasını göster	visible_error_pattern		
+R	SwitchPreferenceCompat	Desen noktalarını göster	visibledots		
+R	SwitchPreferenceCompat	Kilit açmayı otomatik olarak onayla	auto_pin_confirm		
+R	SwitchPreferenceCompat	Gelişmiş PIN gizliliği	enhancedPinPrivacy		
+R	ProtectedTimeoutListPreference	Ekran zaman aşımından sonra kilitle	lock_after_timeout		
+R	SwitchPreferenceCompat	Güç düğmesi hemen kilitlesin	power_button_instantly_locks		
+R	SwitchPreferenceCompat	Düzeni karıştır	lockscreen_scramble_pin_layout		
+S	security_settings_combined_biometric_profile	İş profili için Yüz Tanıma ve Parmak İzi Kilidi
+R	PreferenceCategory	Kilidi açma yöntemleri	biometric_ways_to_unlock		
+R	RestrictedPreference	İş profili için Yüz Tanıma Kilidi	biometric_face_settings_profile		yüz
+R	RestrictedPreference	İş için parmak izi	biometric_fingerprint_settings_profile		parmak izi, parmak izi ekle
+R	SwitchPreferenceCompat	Uygulamalarda kimliği doğrula	biometric_settings_biometric_app_profile		yüz, kilit açma, kimlik doğrulama, giriş yapma, parmak izi, biyometrik
+S	sim_lock_settings	SIM kilidi ayarları
+R	SwitchPreferenceCompat	SIM'i kilitle	sim_toggle		
+R	EditPinPreference	SIM PIN kodunu değiştir	sim_pin		
+S	sound_work_settings	İş profili sesleri
+R	SwitchPreferenceCompat	Kişisel profil seslerini kullan	work_use_personal_sounds		
+R	DefaultRingtonePreference	İş telefonu zil sesi	work_ringtone		
+R	DefaultRingtonePreference	Varsayılan iş bildirimi sesi	work_notification_ringtone		
+R	DefaultRingtonePreference	Varsayılan iş alarmı sesi	work_alarm_ringtone		
+S	swipe_to_notification_settings	Parmak izini kaydır
+R	SwitchPreferenceCompat	Bildirimler için parmak izini kaydır	gesture_swipe_down_fingerprint		hareketler
+S	tether_prefs	Hotspot ve tethering
+R	PrimarySwitchPreference	Kablosuz hotspot	wifi_tether	com.android.settings.wifi.tether.WifiTetherSettings	
+R	RestrictedSwitchPreference	USB tethering	usb_tether_settings		usb tethering, bluetooth tethering, kablosuz hotspot
+R	SwitchPreferenceCompat	Bluetooth tethering	enable_bluetooth_tethering		usb tethering, bluetooth tethering, kablosuz hotspot
+R	SwitchPreferenceCompat	Ethernet tethering	enable_ethernet_tethering		usb tethering, bluetooth tethering, kablosuz hotspot
+R	SecureSettingSwitchPreference	Bağlanan aygıtlar için VPN kullan	tethering_allow_vpn_upstreams		
+S	trackpad_gesture_settings	Dokunmatik alan hareketleri
+R	SwitchPreferenceCompat	Geri dön	gesture_go_back		
+R	SwitchPreferenceCompat	Ana sayfaya gidin	gesture_go_home		
+R	SwitchPreferenceCompat	Son uygulamalar	gesture_recent_apps		
+R	SwitchPreferenceCompat	Bildirimler	gesture_notifications		
+R	SwitchPreferenceCompat	Uygulamalar arasında geçiş yapma	gesture_switch_apps		
+R	ButtonPreference	Dokunmatik alan hareketlerini öğrenin	trackpad_touch_gesture_developer_mode		
+S	usb_details_fragment	USB
+R	PreferenceCategory	USB'yi kontrol eden:	usb_details_data_role		
+R	PreferenceCategory	USB'yi şunun için kullan:	usb_details_functions		
+R	PreferenceCategory	Dosya aktarım seçenekleri	usb_transcode_mtp		
+R	PreferenceCategory	Güç seçenekleri	usb_details_power_role		
+S	vr_display_settings	Cihaz VR modundayken
+S	wifi_display_saved_access_points2	Kayıtlı ağlar
+R	PreferenceCategory	Abonelikler	subscribed_access_points_category		
+R	PreferenceCategory	Diğer ağlar	saved_access_points_category		
+S	write_system_settings_permissions_details	Sistem ayarlarını değiştir
+R	FilterTouchesSwitchPreference	Sistem ayarlarının değiştirilmesine izin ver	app_ops_settings_switch		
+S	zen_mode_custom_rule_calls_settings	Aramalar
+R	PreferenceCategory	Ses çıkaran kesintilere izin ver	zen_mode_settings_category_calls		
+R	ListPreference	Aramalar	zen_mode_calls		
+R	Preference	Yıldızlı kişiler	zen_mode_starred_contacts_callers		
+R	SwitchPreferenceCompat	Tekrar arayanlara izin ver	zen_mode_repeat_callers		
+S	zen_mode_schedule_rule_settings	Programla
+R	Preference	Gün	days		
+R	SwitchPreferenceCompat	Alarm, bitiş zamanını geçersiz kılabilir	exit_at_alarm		
+R	Preference	Rahatsız Etmeyin özelliğinin davranışı	zen_custom_setting		
+S	accessibility_button_settings	
+R	ListPreference	Yer	accessibility_button_location		
+R	ListPreference	Düğmeyi veya hareketi kullan	accessibility_button_or_gesture		
+R	ListPreference	Boyut	accessibility_button_size		
+R	SwitchPreferenceCompat	Kullanılmadığında şeffaflaştır	accessibility_button_fade		
+R	SeekBarPreference	Kullanımda değilken şeffaflık	accessibility_button_opacity		
+S	accessibility_pointer_and_touchpad	İşaretçi ve dokunmatik alan erişilebilirliği
+R	LabeledSeekBarPreference	İşaretçi boyutu	pointer_scale_preference		ölçek, boyut, işaretçi ölçeği, işaretçi boyutu, büyük fare işaretçisi, büyük, belirgin
+R	Preference	İşaretçi rengi özelleştirmesi	pointer_color_customization_preference	com.android.settings.inputmethod.PointerColorCustomizationFragment	
+R	Preference	Otomatik tıklama (bekleme süresi)	autoclick_preference	com.android.settings.accessibility.ToggleAutoclickPreferenceFragment	motor, fare, harici fare, kafa faresi, uyarlanan fare, tekerlekli sandalye, kontrol çubuğu
+R	PreferenceCategory	Touchpad	touchpad_category		
+R	SwitchPreferenceCompat	Use system gestures	touchpad_system_gestures_enable		touchpad, trackpad, swipe
+S	accessibility_vibration_intensity_settings	Titreşim ve dokunma teknolojisi
+R	MainSwitchPreference	Titreşimi ve dokunma teknolojisini kullan	vibrate_on		dokunma teknolojisi, titreme, titreşim
+R	PreferenceCategory	Aramalar	vibration_intensity_category_call		
+R	SeekBarPreference	Zili çaldırma titreşimi	vibration_intensity_preference_ring		dokunma teknolojisi, titreşim, telefon, çağrı, hassasiyet, zili çaldırma
+R	SwitchPreferenceCompat	Önce titreştir, sonra sesi yavaşça yükselt	vibration_intensity_preference_ramping_ringer		dokunma teknolojisi, titreşim, telefon, çağrı, zili çaldırma, aşamalı
+R	PreferenceCategory	Bildirimler ve alarmlar	vibration_intensity_category_notification_alarm		
+R	SeekBarPreference	Bildirim titreşimi	vibration_intensity_preference_notification		dokunma teknolojisi, titreşim, hassasiyet, bildirim
+R	SeekBarPreference	Alarm titreşimi	vibration_intensity_preference_alarm		dokunma teknolojisi, titreşim, hassasiyet, alarm
+R	PreferenceCategory	Etkileşimli dokunma teknolojisi	vibration_intensity_category_haptics		
+R	SeekBarPreference	Dokunma geri bildirimi	vibration_intensity_preference_touch		dokunma teknolojisi, titreşim, ekran, hassasiyet
+R	SeekBarPreference	Medya titreşimi	vibration_intensity_preference_media		dokunma teknolojisi, titreşim, hassasiyet, medya
+R	SwitchPreferenceCompat	Klavye titreşimi	vibration_intensity_preference_keyboard		klavye, dokunma teknolojisi, titreşim
+S	accounts_personal_dashboard_settings_credman	Şifreler, geçiş anahtarları ve hesaplar
+R	PreferenceCategory	Tercih edilen hizmet	default_service_category		
+R	PrimaryProviderPreference	Tercih edilen hizmet	default_credman_autofill_main		otomatik, doldurma, otomatik doldurma, veriler, geçiş anahtarı, şifre
+R	PreferenceCategory	Ek hizmetler	credman_category		veri, geçiş anahtarı, şifre
+R	SwitchPreferenceCompat	Kişisel verileri otomatik senk. et	auto_sync_personal_account_data		
+S	add_account_settings	Hesap ekle
+S	app_list_disclosure_settings	
+S	auto_brightness_detail	Otomatik parlaklık
+R	SettingsMainSwitchPreference	Otomatik parlaklık özelliğini kullan	auto_brightness		ekranı karartma, dokunmatik ekran, pil, akıllı parlaklık, dinamik parlaklık, Otomatik parlaklık
+R	RestrictedSwitchPreference	Tek seferlik otomatik parlaklık	auto_brightness_one_shot		ekranı karartma, dokunmatik ekran, pil, akıllı parlaklık, dinamik parlaklık, Otomatik parlaklık
+S	battery_saver_settings	Pil Tasarrufu
+R	MainSwitchPreference	Pil Tasarrufu'nu kullan	battery_saver		
+R	Preference	Bir plan belirleyin	battery_saver_schedule	com.android.settings.fuelgauge.batterysaver.BatterySaverScheduleSettings	rutin, program, pil tasarrufu, güç tasarrufu, pil, otomatik, yüzde
+R	SwitchPreferenceCompat	Şarj olduğunda kapat	battery_saver_sticky		pil tasarrufu, yapışkan, kalıcı, güç tasarrufu, pil
+S	bluetooth_le_audio_streams	Ses yayını bulun
+R	Preference	Ses sisteminiz	audio_streams_active_device		
+R	AudioStreamsProgressCategoryPreference	Yakındaki ses yayınları	audio_streams_nearby_category		
+R	Preference	QR kodunu tara	audio_streams_scan_qr_code		
+S	captioning_more_options	Diğer seçenekler
+R	LocalePreference	Dil	captioning_locale		
+S	communal_settings	Ortak
+S	credential_management_app_fragment	Sertifika yönetim uygulaması
+R	PreferenceCategory	 	authentication_policy		
+S	date_time_prefs	Tarih ve saat
+R	RestrictedSwitchPreference	Otomatik tarih ve saat	auto_time		
+R	RestrictedPreference	Tarih	date		
+R	RestrictedPreference	Saat	time		
+R	PreferenceCategory	Saat dilimi	timezone_preference_category		
+R	RestrictedSwitchPreference	Otomatik saat dilimi	auto_zone		
+R	BannerMessagePreference	Saat dilimi otomatik olarak ayarlanamıyor	location_time_zone_detection_status		
+R	SwitchPreferenceCompat	Saat dilimi için konumu kullan	location_time_zone_detection		
+R	RestrictedPreference	Saat dilimi	timezone	com.android.settings.datetime.timezone.TimeZoneSettings	saat dilimi
+R	PreferenceCategory	Geri bildirim	time_feedback_preference_category		geri bildirim, hata, saat, bölge, saat dilimi
+R	Preference	Saat geri bildirimi gönder	time_feedback		geri bildirim, hata, saat, bölge, saat dilimi
+R	PreferenceCategory	Saat biçimi	time_format_preference_category		24 saat biçimini kullan
+R	SwitchPreferenceCompat	Yerel ayar varsayılan değerini kullan	auto_24hour		
+R	SwitchPreferenceCompat	24 saat biçimini kullan	24 hour		
+S	development_tile_settings	Hızlı ayarlar geliştirici kutuları
+S	double_tap_screen_settings	Telefonu kontrol etmek için iki kez dokun
+R	SwitchPreferenceCompat	Telefonu kontrol etmek için iki kez dokun	gesture_double_tap_screen		hareketler
+S	enterprise_set_default_apps_settings	
+S	firmware_version	Android sürümü
+R	Preference	Android sürümü	os_firmware_version		
+R	Preference	Android güvenlik güncellemesi	security_key		
+R	Preference	Ana bant sürümü	base_band		
+R	Preference	Çekirdek sürümü	kernel_version		
+R	Preference	Derleme numarası	os_build_number		
+S	hearing_device_pairing_fragment	Yeni cihaz eşle
+R	BluetoothProgressCategory	Mevcut işitme cihazları	available_hearing_devices		
+R	PreferenceCategory	İşitme cihazınızı göremiyor musunuz?	more_devices_category		
+R	ArrowPreference	Diğer cihazlara bakın	more_devices		
+S	keyboard_layout_picker_fragment	Klavye düzenleri
+S	location_recent_requests_header	Son konum istekleri
+S	location_settings	Konum
+R	PreferenceCategory	En son erişim	recent_location_access		
+R	Preference	Tümünü göster	recent_location_access_see_all_button	com.android.settings.location.RecentLocationAccessSeeAllFragment	
+R	SwitchPreferenceCompat	Yardımlı GPS kullan	assisted_gps		
+R	RestrictedSwitchPreference	İş profili konumu	managed_profile_location_switch		
+R	RestrictedSwitchPreference	Özel alan konumu	private_profile_location_switch		
+R	Preference	Uygulama konum izinleri	app_level_permissions		
+R	Preference	Konum hizmetleri	location_services	com.android.settings.location.LocationServices	
+S	manage_domain_url_settings	Bağlantıları açma
+R	PreferenceCategory	Hazır uygulamalar	web_action_category		
+R	SwitchPreferenceCompat	Hazır uygulamalar	instant_app_web_action_toggle		
+R	Preference	Hazır Uygulama tercihleri	instant_app_web_action_pref		
+R	PreferenceCategory	Yüklü uygulamalar	installed_apps_web_action		
+S	modes_calls_settings	Aramalar
+R	PreferenceCategory	Araya girebilecek aramalar	zen_mode_settings_category_calls		
+R	SwitchPreferenceCompat	Tekrar arayanlara izin ver	zen_mode_repeat_callers		
+S	modes_rule_settings	Modlar
+R	PreferenceCategory	Otomatik olarak açılma zamanı	zen_automatic_trigger_category		
+R	Preference	Program ayarla	zen_add_automatic_trigger		
+R	PreferenceCategory	Bildirim filtreleri	modes_filters		
+R	SwitchPreferenceCompat	Tüm bildirimlere izin ver	allow_all		
+R	CircularIconsPreference	Kişiler	zen_mode_people		
+R	CircularIconsPreference	Uygulamalar	zen_mode_apps		
+R	CircularIconsPreference	Alarmlar ve diğer araya girmeler	zen_other_settings		
+R	PreferenceCategory	Diğer ayarlar	modes_additional_actions		
+R	Preference	Ekran ayarları	mode_display_settings		
+R	Preference	Hızlı Ayarlar süresi	mode_manual_duration		
+S	my_device_info	Telefon hakkında
+R	PreferenceCategory	Temel bilgiler	basic_info_category		
+R	ValidatedEditTextPreference	Cihaz adı	device_name		
+R	Preference	Hesap	branded_account		
+R	PhoneNumberSummaryPreference	Telefon numarası	phone_number		
+R	PreferenceCategory	Yasalar ve yönetmelikler	legal_category		
+R	Preference	Yasal bilgiler	legal_container	com.android.settings.LegalSettings	
+R	Preference	Yasal düzenleme etiketleri	regulatory_info		
+R	Preference	Güvenlik ve yönetmelik kılavuzu	safety_info		
+R	PreferenceCategory	Cihaz ayrıntıları	device_detail_category		
+R	Preference	SIM durumu	sim_status		ağ, mobil ağ durumu, hizmet durumu, sinyal gücü, mobil ağ türü, dolaşım
+R	Preference	Model	device_model	com.android.settings.deviceinfo.hardwareinfo.HardwareInfoFragment	seri numarası, donanım sürümü
+R	CustomDialogPreferenceCompat	SIM kimliği	eid_info		
+R	PhoneNumberSummaryPreference	IMEI	imei_info		imei, meid, min, prl sürümü, imei sv
+R	Preference	Android sürümü	firmware_version	com.android.settings.deviceinfo.firmwareversion.FirmwareVersionSettings	
+R	PreferenceCategory	Cihaz tanımlayıcıları	device_identifiers_category		
+R	Preference	IP adresi	wifi_ip_address		
+R	Preference	Kablosuz MAC adresi	saved_accesspoints_wifi_mac_address	com.android.settings.wifi.savedaccesspoints2.SavedAccessPointsWifiSettings2	
+R	Preference	Cihaz kablosuz MAC adresi	wifi_mac_address		
+R	Preference	Bluetooth adresi	bt_address		
+R	Preference	Çalışma süresi	up_time		
+R	Preference	Manuel	manual		
+R	Preference	Bu cihazla ilgili geri bildirim gönder	device_feedback		hata
+R	Preference	Cihaz Kimliği	fcc_equipment_id		
+R	Preference	Derleme numarası	build_number		
+S	nfc_default_payment_settings	Varsayılan ödeme uygulaması
+S	open_supported_links	Desteklenen bağlantıları aç
+S	platform_compat_settings	Uygulama Uyumluluğuyla İlgili Değişiklikler
+S	prevent_ringing_gesture_settings	Zilin çalmasını engelle
+S	private_space_biometric_settings	Özel alan için Yüz Tanıma ve Parmak İzi Kilidi
+R	PreferenceCategory	Kilidi açma yöntemleri	biometric_ways_to_unlock		
+R	RestrictedPreference	Özel alan için Parmak İzi Kilidi	private_space_fingerprint_unlock_settings		
+R	RestrictedPreference	Özel alan için Yüz Tanıma Kilidi	private_space_face_unlock_settings		
+S	regional_preference_numbering_system_page	
+S	screen_pinning_settings	Uygulama sabitleme
+R	SwitchPreferenceCompat	Sabitlemeyi kaldırırken cihazı kilitle	use_screen_lock		
+S	security_settings_face	Yüz Tanıma Kilidi
+R	PreferenceCategory	Yüz Tanıma Kilidi kullan:	security_settings_face_unlock_category		
+R	RestrictedSwitchPreference	Telefonun kilidini aç	security_settings_face_keyguard		yüz, kilidi açma, kimlik doğrulama, oturum açma
+R	SwitchPreferenceCompat	Uygulamalarda kimliği doğrula	security_settings_face_app		yüz, kilidi açma, kimlik doğrulama, oturum açma
+R	RestrictedSwitchPreference	Kilit ekranını atla	security_lockscreen_bypass		Kilit ekranı, Kilitekranı, Atla, Geç
+R	PreferenceCategory	Yüz Tanıma Kilidi'ni kullanırken	security_settings_face_manage_category		
+R	SwitchPreferenceCompat	Gözlerin açık olması gerekli	security_settings_face_require_attention		yüz, kilidi açma, kimlik doğrulama, oturum açma
+R	SwitchPreferenceCompat	Her zaman onay gerekli	security_settings_face_require_confirmation		yüz, kilidi açma, kimlik doğrulama, oturum açma
+R	RestrictedSwitchPreference	Kilit ekranını atla	biometric_settings_lockscreen_bypass		Kilit ekranı, Kilitekranı, Atla, Geç
+R	LayoutPreference	Yüz modelini sil	security_settings_face_delete_faces_container		
+R	LayoutPreference	Yüz Tanıma Kilidi'ni kur	security_settings_face_enroll_faces_container		
+S	spatial_audio_settings	Üç Boyutlu Ses
+R	TopIntroPreference	Uyumlu medyadaki sesler daha yoğun hale gelir	spatial_audio_top_intro		
+R	SwitchPreferenceCompat	Telefon hoparlörleri	spatial_audio		
+R	SwitchPreferenceCompat	Kablolu kulaklık	spatial_audio_wired_headphones		
+S	system_dashboard_fragment	Sistem
+R	Preference	Diller	language_settings	com.android.settings.language.LanguageSettings	
+R	Preference	Klavye	Keyboard_settings	com.android.settings.inputmethod.KeyboardSettings	
+R	Preference	Dokunmatik alan ve fare	trackpad_settings	com.android.settings.inputmethod.TouchpadAndMouseSettings	
+R	Preference	Hareketler	gesture_settings	com.android.settings.gestures.GestureSettings	
+R	Preference	Tarih ve saat	date_time_settings	com.android.settings.datetime.DateTimeSettings	
+R	Preference	Ek sistem güncellemeleri	additional_system_update_settings		
+R	Preference	Sistem güncellemeleri	system_update_settings		yeni sürüme geçme, android
+R	Preference	Kullanıcılar	system_multiuser	com.android.settings.users.UserSettings	
+R	Preference	Cihaz sorun tanılama	device_diagnostics		
+R	Preference	Sıfırlama seçenekleri	reset_dashboard	com.android.settings.system.ResetDashboardFragment	
+S	thread_network_settings	Thread
+R	MainSwitchPreference	Thread'i kullanın	toggle_thread_network		
+S	transcode_settings	Medya kod dönüştürme ayarları
+R	SwitchPreferenceCompat	Kod dönüştürme varsayılanlarını geçersiz kıl	transcode_user_control		
+R	SwitchPreferenceCompat	Kod dönüştürmeyi etkinleştir	transcode_enable_all		
+R	SwitchPreferenceCompat	Kod dönüştürme bildirimlerini göster	transcode_notification		
+R	SwitchPreferenceCompat	Kod dönüştürme önbelleğini devre dışı bırak	transcode_disable_cache		
+S	user_aspect_ratio_details	En boy oranı (deneysel)
+R	TopIntroPreference	 	app_aspect_ratio_summary		
+R	RadioWithImagePreference	Uygulama varsayılanı	app_default_pref		
+R	RadioWithImagePreference	Tam ekran	fullscreen_pref		
+R	RadioWithImagePreference	Yarım ekran	half_screen_pref		
+R	RadioWithImagePreference	Cihaz en boy oranı	display_size_pref		
+S	vr_listeners_settings	VR yardımcı hizmetleri
+S	wifi_display_settings	Yayın
+S	zen_access_permission_details	Rahatsız Etmeyin erişimi
+R	FilterTouchesSwitchPreference	Rahatsız Etmeyin'e izin ver	zen_access_switch		
+S	zen_mode_custom_rule_configuration	Rahatsız Etmeyin
+R	Preference	Aramalar	zen_rule_calls_settings		
+R	Preference	Mesajlar	zen_rule_messages_settings		
+R	SwitchPreferenceCompat	Alarmlar	zen_rule_alarms		
+R	SwitchPreferenceCompat	Medya sesleri	zen_rule_media		
+R	SwitchPreferenceCompat	Dokunma sesleri	zen_rule_system		
+R	SwitchPreferenceCompat	Hatırlatıcılar	zen_rule_reminders		
+R	SwitchPreferenceCompat	Takvim etkinlikleri	zen_rule_events		
+S	zen_mode_select_bypassing_apps	Uygulamalar
+R	PreferenceCategory	Araya girebilecek uygulamalar	zen_mode_bypassing_apps_list		
+R	Preference	Uygulama ekle	zen_mode_bypassing_apps_add		
+S	accessibility_color_and_motion	Renk ve hareket
+R	Preference	Renk düzeltme	daltonizer_preference	com.android.settings.accessibility.ToggleDaltonizerPreferenceFragment	renk ayarlama
+R	Preference	Rengi ters çevirme	toggle_inversion_preference	com.android.settings.accessibility.ToggleColorInversionPreferenceFragment	ekran karartma, ekran rengini açma
+R	DarkModePreference	Koyu tema	dark_ui_mode_accessibility	com.android.settings.display.darkmode.DarkModeSettingsFragment	
+R	SwitchPreferenceCompat	Tüm uygulamaları koyu yap	toggle_force_invert		
+R	SwitchPreferenceCompat	Animasyonları kaldır	animator_duration_scale		
+R	SwitchPreferenceCompat	Geniş fare işaretçisi	toggle_large_pointer_icon		
+R	PreferenceCategory	Deneysel	experimental_category		
+S	accessibility_pointer_color_customization	İşaretçi rengi özelleştirmesi
+R	PointerFillStylePreference	İşaretçi rengi	pointer_fill_style		
+R	PointerStrokeStylePreference	İşaretçi çizgi rengi	pointer_stroke_style		
+S	accessibility_vibration_settings	Titreşim ve dokunma teknolojisi
+R	MainSwitchPreference	Titreşimi ve dokunma teknolojisini kullan	vibrate_on		dokunma teknolojisi, titreme, titreşim
+R	PreferenceCategory	Aramalar	vibration_category_call		
+R	SwitchPreferenceCompat	Zili çaldırma titreşimi	vibration_preference_ring		dokunma teknolojisi, titreşim, telefon, çağrı, hassasiyet, zili çaldırma
+R	SwitchPreferenceCompat	Önce titreştir, sonra sesi yavaşça yükselt	vibration_preference_ramping_ringer		dokunma teknolojisi, titreşim, telefon, çağrı, zili çaldırma, aşamalı
+R	PreferenceCategory	Bildirimler ve alarmlar	vibration_category_notification_alarm		
+R	SwitchPreferenceCompat	Bildirim titreşimi	vibration_preference_notification		dokunma teknolojisi, titreşim, hassasiyet, bildirim
+R	SwitchPreferenceCompat	Alarm titreşimi	vibration_preference_alarm		dokunma teknolojisi, titreşim, hassasiyet, alarm
+R	PreferenceCategory	Etkileşimli dokunma teknolojisi	vibration_category_haptics		
+R	SwitchPreferenceCompat	Dokunma geri bildirimi	vibration_preference_touch		dokunma teknolojisi, titreşim, ekran, hassasiyet
+R	SwitchPreferenceCompat	Medya titreşimi	vibration_preference_media		dokunma teknolojisi, titreşim, hassasiyet, medya
+R	SwitchPreferenceCompat	Klavye titreşimi	vibration_preference_keyboard		klavye, dokunma teknolojisi, titreşim
+S	accounts_private_dashboard_settings	Şifreler ve hesaplar
+R	PreferenceCategory	Şifreler	passwords_category		otomatik, doldurma, otomatik doldurma, şifre
+R	PreferenceCategory	Otomatik doldurma hizmeti	default_service_category		
+R	GearPreference	Otomatik doldurma hizmeti	default_autofill_private	com.android.settings.applications.defaultapps.DefaultAutofillPicker	otomatik, doldurma, otomatik doldurma, şifre
+R	SwitchPreferenceCompat	Gizli verileri otomatik senkronize et	auto_sync_private_account_data		
+S	alarms_and_reminders	Alarmlar ve hatırlatıcılar
+R	FilterTouchesRestrictedSwitchPreference	Alarm ve hatırlatıcı ayarlamasına izin ver	alarms_and_reminders_switch		
+S	app_locale_details	Uygulama dili
+S	auto_rotate_settings	Ekranı otomatik döndür
+R	MainSwitchPreference	Otomatik döndürmeyi kullan	auto_rotate_main_switch		
+R	SwitchPreferenceCompat	Otomatik döndürmeyi kullan	auto_rotate_switch		
+R	BannerMessagePreference	Kamera erişimi gerekiyor	face_rotate_permission		
+R	BannerMessagePreference	Kamera kilitli	camera_lock_state		
+R	SwitchPreferenceCompat	Yüz Algılama	face_based_rotate		
+S	billing_cycle	Veri uyarısı ve sınırı
+R	Preference	Mobil veri kullanım dönemi	billing_cycle		
+R	SwitchPreferenceCompat	Veri uyarısı ayarla	set_data_warning		
+R	Preference	Veri uyarısı	data_warning		
+R	SwitchPreferenceCompat	Veri sınırı ayarla	set_data_limit		
+R	Preference	Veri sınırı	data_limit		
+S	bluetooth_pairing_detail	Yeni cihaz eşle
+R	Preference	Cihaz adı	bt_pair_rename_devices		
+R	BluetoothProgressCategory	Kullanılabilir cihazlar	available_devices		
+S	captioning_settings	Altyazı tercihleri
+R	SettingsMainSwitchPreference	Altyazıları göster	captioning_preference_switch		
+R	Preference	Altyazı boyutu ve stili	captioning_appearance	com.android.settings.accessibility.CaptioningAppearanceFragment	
+R	Preference	Diğer seçenekler	captioning_more_options	com.android.settings.accessibility.CaptioningMoreOptionsFragment	
+S	configure_notification_settings	Bildirimler
+R	PreferenceCategory	Yönetin	general_notifications_category		
+R	Preference	Uygulama bildirimleri	all_notifications	com.android.settings.applications.manageapplications.ManageApplications	
+R	Preference	Bildirim geçmişi	notification_history		
+R	Preference	Gruplandırılmış bildirimler	bundle_notifications_preference	com.android.settings.notification.BundlePreferenceFragment	
+R	PreferenceCategory	Görüşme	conversation_category		
+R	Preference	Görüşmeler	conversations	com.android.settings.notification.app.ConversationListSettings	
+R	Preference	Baloncuklar	notification_bubbles	com.android.settings.notification.BubbleNotificationSettings	
+R	PreferenceCategory	Gizlilik	configure_notifications_lock		
+R	Preference	Bildirim okuma, yanıtlama ve kontrol etme	notification_access	com.android.settings.notification.NotificationAccessSettings	
+R	RestrictedListPreference	Kilit ekranındaki bildirimler	lock_screen_notifications		
+R	Preference	Kilit ekranındaki bildirimler	lock_screen_notifications_page	com.android.settings.notification.LockScreenNotificationsPreferencePageFragment	
+R	RestrictedSwitchPreference	Hassas bildirimler	lock_screen_redact		
+R	RestrictedSwitchPreference	Hassas iş profili bildirimleri	lock_screen_work_redact		
+R	SwitchPreferenceCompat	Kilit ekranını atla	notification_lockscreen_bypass		
+R	PreferenceCategory	Cihazlar arası senkronizasyon	sync_across_devices		
+R	PreferenceCategory	Genel	advanced_section_header		
+R	Preference	Bildirim şiddetini düşür	polite_notifications_preference	com.android.settings.notification.PoliteNotificationsPreferenceFragment	
+R	RestrictedPreference	Rahatsız Etmeyin	zen_mode_notifications	com.android.settings.notification.zen.ZenModeSettings	
+R	Preference	Işıklı Bildirim	flash_notifications_preference	com.android.settings.accessibility.FlashNotificationsPreferenceFragment	
+R	RestrictedPreference	Kablosuz acil durum uyarıları	app_and_notif_cell_broadcast_settings		
+R	SwitchPreferenceCompat	Durum çubuğunda sessiz bildirimleri gizle	silent_icons		
+R	SwitchPreferenceCompat	Bildirimin ertelenmesine izin ver	show_snooze_options		
+R	SwitchPreferenceCompat	Uygulama simgesinde bildirim noktası	notification_badging		
+R	SwitchPreferenceCompat	Işığı yakıp söndür	notification_pulse		
+R	SwitchPreferenceCompat	Gelişmiş bildirimler	notification_assistant		
+R	GlobalSettingSwitchPreference	Bildirim pencereleri	heads_up_notifications_enabled		
+S	dark_mode_settings	Koyu tema
+R	MainSwitchPreference	Koyu temayı kullan	dark_ui_activated		
+R	DropDownPreference	Program	dark_ui_auto_mode		tema, açık, koyu, mod, ışık hassasiyeti, ışık korkusu, karanlık yap, karart, koyu mod, migren
+R	Preference	Başlangıç zamanı	dark_theme_start_time		
+R	Preference	Bitiş zamanı	dark_theme_end_time		
+R	LineageSecureSettingSwitchPreference	Saf siyah	berry_black_theme		
+S	date_time_prefs_revamped	Tarih ve saat
+R	RestrictedSwitchPreference	Otomatik tarih ve saat	auto_time		
+R	RestrictedPreference	Tarih	date		
+R	RestrictedPreference	Saat	time		
+R	PreferenceCategory	Saat dilimi	timezone_preference_category		
+R	RestrictedSwitchPreference	Otomatik saat dilimi	auto_zone		
+R	BannerMessagePreference	Saat dilimi otomatik olarak ayarlanamıyor	location_time_zone_detection_status		
+R	SwitchPreferenceCompat	Saat dilimi için konumu kullan	location_time_zone_detection		
+R	RestrictedPreference	Saat dilimi	timezone	com.android.settings.datetime.timezone.TimeZoneSettings	saat dilimi
+R	PreferenceCategory	Geri bildirim	time_feedback_preference_category		geri bildirim, hata, saat, bölge, saat dilimi
+R	Preference	Saat geri bildirimi gönder	time_feedback		geri bildirim, hata, saat, bölge, saat dilimi
+R	PreferenceCategory	Saat biçimi	time_format_preference_category		24 saat biçimini kullan
+R	SwitchPreferenceCompat	24 saat biçimini kullan	24 hour		
+S	device_admin_settings	Cihaz yönetimi uygulamaları
+R	FooterPreference	Kullanılabilir cihaz yönetimi uygulaması yok	device_admin_footer		
+S	double_twist_gesture_settings	Selfie için kamerayı değiştir
+R	SwitchPreferenceCompat	Selfie için kamerayı değiştir	gesture_double_twist		hareketler
+S	external_display_resolution_settings	Ekran çözünürlüğü
+S	flash_notifications_settings	Işıklı Bildirim
+R	SwitchPreferenceCompat	Kamera flaşı	camera_flash_notification_preference		
+R	PrimarySwitchPreference	Yanıp sönen ekran ışığı	screen_flash_notification_preference		
+R	FlashNotificationsPreviewPreference	Önizleme	flash_notifications_preview		
+S	input_methods_subtype	Uygulamadaki ek ayarlar
+S	keyboard_settings	Klavye
+R	Preference	Dokunmatik klavye	virtual_keyboard_pref	com.android.settings.inputmethod.AvailableVirtualKeyboardFragment	Gboard
+R	Preference	Fiziksel klavye	physical_keyboard_pref		
+R	PreferenceCategory	Araçlar	input_assistance_category		
+R	Preference	Yazım denetleyici	spellcheckers_settings	com.android.settings.inputmethod.SpellCheckersSettings	
+R	Preference	Kişisel sözlük	key_user_dictionary_settings	com.android.settings.inputmethod.UserDictionaryList	
+R	PointerSpeedPreference	İşaretçi hızı	pointer_speed		
+R	LineageSecureSettingSwitchPreference	Dokunmatik ekrana dokunmadan gezinme	feature_touch_hovering		
+R	SwitchPreferenceCompat	Titreşimi yönlendir	vibrate_input_devices		
+R	WorkOnlyCategory	İş profili klavyeleri ve araçları	language_and_input_for_work_category		
+R	Preference	İş için yazım denetleyici	spellcheckers_settings_for_work_pref	com.android.settings.inputmethod.SpellCheckersSettings	
+R	Preference	İş için kişisel sözlük	user_dictionary_settings_for_work_pref	com.android.settings.inputmethod.UserDictionaryList	
+S	location_recent_requests_see_all	Son konum istekleri
+S	location_settings_header	Konum
+S	manage_external_storage_permission_details	Tüm dosyalara erişim
+R	FilterTouchesSwitchPreference	Tüm dosyaları yönetme erişimine izin ver	app_ops_settings_switch		
+S	modes_display_settings	Ekran ayarları
+R	PreferenceCategory	Görüntüleme seçenekleri	display_options		
+R	SwitchPreferenceCompat	Gri tonlama	effect_greyscale		
+R	SwitchPreferenceCompat	Ekran kapalı kalsın	effect_aod		
+R	SwitchPreferenceCompat	Duvar kağıdını karart	effect_wallpaper		
+R	SwitchPreferenceCompat	Koyu temayı etkinleştir	effect_dark_theme		
+S	modes_set_calendar	Etkinlik programı
+R	DropDownPreference	Şu etkinlikler sırasında aç:	calendar		
+R	DropDownPreference	Davet yanıtı şu olduğunda:	reply		
+S	network_provider_calls_sms	Aramalar ve SMS
+R	ListPreference	Aramalar	provider_model_calls_preference		
+R	ListPreference	SMS	provider_model_sms_preference		
+R	PreferenceCategory	Kablosuz çağrı	provider_model_calling_category		
+S	nfc_payment_settings	Temassız ödemeler
+R	GearPreference	Varsayılan ödeme uygulaması	nfc_payment_app	com.android.settings.nfc.DefaultPaymentSettings	
+R	ListPreference	Varsayılan ödeme uygulamasını kullan	nfc_foreground		
+S	physical_keyboard_a11y_settings	Fiziksel klavye erişilebilirliği
+R	PreferenceCategory	Erişilebilirlik	keyboard_a11y_page_category		
+R	SwitchPreferenceCompat	Yapışkan tuşlar	keyboard_a11y_page_sticky_keys		
+R	PrimarySwitchPreference	Geri sekme tuşları	keyboard_a11y_page_bounce_keys		
+R	PrimarySwitchPreference	Yavaş tuşlar	keyboard_a11y_page_slow_keys		
+R	PrimarySwitchPreference	Fare tuşları	keyboard_a11y_page_mouse_keys	com.android.settings.inputmethod.MouseKeysMainPageFragment	
+S	polite_notifications_settings	Bildirim şiddetini düşür
+R	MainSwitchPreference	Bildirim şiddetini düşürmeyi kullan	polite_notification_global_pref		
+R	SwitchPreferenceCompat	İş profillerine uygula	notification_polite_work_profile		
+S	previously_connected_devices	Kayıtlı cihazlar
+S	private_space_hide_locked	Özel alanı gizle
+R	MainSwitchPreference	Kilitli olduğunda özel alanı gizleyin	hide_when_locked		
+R	PreferenceCategory	Gizli olduğunda özel alana erişin	private_space_access		
+R	Preference	Arama çubuğuna "özel alan" yazın	search_when_locked_footer		
+R	Preference	Özel alanınızın kilidini açın	unlock_profile_footer		
+S	regional_preferences_first_day_of_week	Haftanın ilk günü
+R	PreferenceCategory	 	first_day_of_week_item_category		
+S	screen_resolution_settings	Ekran çözünürlüğü
+S	security_settings_fingerprint	Parmak izi
+R	Preference	Parmak izi ekle	key_fingerprint_add		
+R	PreferenceCategory	Parmak İzi Kilidi kullanırken	security_settings_fingerprint_unlock_category		
+R	RestrictedSwitchPreference	İstediğiniz zaman kilidi açmak için dokunun	security_settings_require_screen_on_to_auth		Ekran kilidini açma
+S	smart_battery_detail	Pil Yöneticisi
+R	SwitchPreferenceCompat	Uygulamaları otomatik olarak yönet	smart_battery		
+R	SwitchPreferenceCompat	Pil Yöneticisi'ni kullan	auto_restriction		
+R	Preference	Kısıtlanmış uygulamalar	restricted_app		
+S	special_access	Özel uygulama erişimi
+R	Preference	Tüm dosyalara erişim	manage_external_storage	com.android.settings.applications.manageapplications.ManageApplications	
+R	Preference	Bağlı iş uygulamaları ve kişisel uygulamalar	interact_across_profiles	com.android.settings.applications.specialaccess.interactacrossprofiles.InteractAcrossProfilesSettings	profiller arası bağlı uygulama uygulamalar iş ve kişisel
+R	Preference	Cihaz yönetimi uygulamaları	device_administrators	com.android.settings.applications.specialaccess.deviceadmin.DeviceAdminSettings	
+R	Preference	Diğer uygulamaların üzerinde göster	system_alert_window_app_list	com.android.settings.applications.manageapplications.ManageApplications	Sohbet başlığı, sistem, uyarı, pencere, iletişim, ekran, en üstte diğer uygulamalar, çizim
+R	Preference	Modlar'a erişim	zen_access	com.android.settings.notification.zen.ZenAccessSettings	
+R	Preference	Medya yönetimi uygulamaları	media_management_apps	com.android.settings.applications.manageapplications.ManageApplications	Medya, Dosya, Yönetim, Yönetici, Yönetme, Düzenleme, Düzenleyici, Uygulama, Uygulaması, Program
+R	Preference	Sistem ayarlarını değiştir	write_settings_apps	com.android.settings.applications.manageapplications.ManageApplications	yazma değiştirme sistem ayarları
+R	Preference	Bildirim okuma, yanıtlama ve kontrol etme	notification_access	com.android.settings.notification.NotificationAccessSettings	
+R	Preference	Medya çıkışını değiştir	media_routing_control		
+R	Preference	Tam ekran bildirimler	use_full_screen_intent		
+R	Preference	Sistem tercihlerini yaz	write_system_preferences		
+R	Preference	Pencere içinde pencere	picture_in_picture	com.android.settings.applications.specialaccess.pictureinpicture.PictureInPictureSettings	pip ekran içinde
+R	Preference	Premium SMS	premium_sms	com.android.settings.applications.specialaccess.premiumsms.PremiumSmsAccess	
+R	Preference	Sınırsız mobil veri	data_saver	com.android.settings.datausage.UnrestrictedDataAccess	
+R	Preference	Uzun süren arka plan görevleri	long_background_tasks	com.android.settings.applications.manageapplications.ManageApplications	uzun süren işler, veri aktarımı, arka plan görevleri
+R	Preference	Bilinmeyen uygulamaları yükleme	manage_external_sources	com.android.settings.applications.manageapplications.ManageApplications	uygulamalar yükleme bilinmeyen kaynaklar
+R	Preference	Alarmlar ve hatırlatıcılar	alarms_and_reminders	com.android.settings.applications.manageapplications.ManageApplications	program, alarm, hatırlatıcı, saat
+R	Preference	Kullanım erişimi	special_app_usage_access	com.android.settings.applications.manageapplications.ManageApplications	yazma değiştirme sistem ayarları
+R	Preference	VR yardımcı hizmetleri	enabled_vr_listeners	com.android.settings.applications.specialaccess.vrlistener.VrListenerSettings	vr sanal gerçeklik dinleyici stereo yardımcı hizmeti
+R	Preference	Kablosuz bağlantı denetimi	change_wifi_state	com.android.settings.applications.manageapplications.ManageApplications	kablosuz, kablosuz ağ, aç/kapat, kontrol
+R	Preference	Ekran açma kontrolü	turn_screen_on	com.android.settings.applications.manageapplications.ManageApplications	
+R	Preference	Daha fazla göster	special_access_more		
+R	Preference	NFC ile başlatma	change_nfc_tag_apps_state	com.android.settings.applications.manageapplications.ManageApplications	nfc, etiket, okuyucu
+S	system_language_picker	Dil ekle
+R	PreferenceCategory	Önerilen	system_language_suggested_category		
+R	PreferenceCategory	Tüm diller	system_language_all_supported_category		
+S	time_zone_prefs	Saat dilimi seç
+R	RestrictedPreference	Bölge	region		
+R	RestrictedPreference	Saat dilimi	region_zone		
+R	RestrictedPreference	UTC farkını seçin	fixed_offset		
+S	trust_agent_settings	Güven aracıları
+S	user_details_settings	
+R	SwitchPreferenceCompat	Bu kullanıcıyı yönetici yap	user_grant_admin		
+R	SwitchPreferenceCompat	Telefon aramalarını ve mesajları aç	enable_calling		
+R	RestrictedPreference	Uygulama ve içerik erişimi	app_and_content_access		
+R	RestrictedPreference	Mevcut uygulamaları yükleyin	app_copying		
+S	wallpaper_settings	Şuradan duvar kağıdı seçin:
+S	wifi_dpp_network_list	
+S	zen_access_settings	Rahatsız Etmeyin erişimi
+S	zen_mode_custom_rule_messages_settings	Mesajlar
+R	PreferenceCategory	Ses çıkaran kesintilere izin ver	zen_mode_settings_category_messages		
+S	zen_mode_settings	Rahatsız Etmeyin
+R	LayoutPreference	Rahatsız Etmeyin	zen_mode_toggle		dnd, zamanlama, bildirimler, engelleme, sessiz, titreşim, uyku, çalışma, odak, ses, sesi kapatma, gün, hafta içi, hafta sonu, hafta içi gece, etkinlik
+R	PreferenceCategory	Rahatsız Etmeyin modunda neler araya girebilir?	zen_mode_settings_category_behavior		
+R	Preference	Kişiler	zen_mode_behavior_people	com.android.settings.notification.zen.ZenModePeopleSettings	
+R	Preference	Uygulamalar	zen_mode_behavior_apps	com.android.settings.notification.zen.ZenModeBypassingAppsSettings	
+R	Preference	Alarmlar ve diğer araya girmeler	zen_sound_vibration_settings	com.android.settings.notification.zen.ZenModeSoundVibrationSettings	
+R	PreferenceCategory	Genel	zen_mode_settings_advanced		
+R	Preference	Programlar	zen_mode_automation_settings	com.android.settings.notification.zen.ZenModeAutomationSettings	
+R	ZenDurationDialogPreference	Hızlı Ayarlar süresi	zen_mode_duration_settings		
+S	accessibility_color_contrast	Renk kontrastı
+R	SwitchPreferenceCompat	Yüksek kontrastlı metin	toggle_high_text_contrast_preference		
+S	accessibility_settings	Erişilebilirlik
+R	PreferenceCategory	İndirilen uygulamalar	user_installed_services_category		
+R	PreferenceCategory	Ekran okuyucu	screen_reader_category		
+R	PreferenceCategory	Ekran	display_category		
+R	Preference	Görüntü ve metin boyutu	text_reading_options	com.android.settings.accessibility.TextReadingPreferenceFragment	
+R	Preference	Renk ve hareket	accessibility_color_and_motion	com.android.settings.accessibility.ColorAndMotionFragment	
+R	PrimarySwitchPreference	Ekstra loş	reduce_bright_colors_preference	com.android.settings.accessibility.ToggleReduceBrightColorsPreferenceFragment	ışık hassasiyeti, ışık korkusu, karanlık tema, migren, baş ağrısı, okuma modu, gece modu, parlaklığı azalt, beyaz nokta
+R	SwitchPreferenceCompat	Ekstra loş	even_dimmer_activated		
+R	Preference	Büyütme	magnification_preference_screen	com.android.settings.accessibility.ToggleScreenMagnificationPreferenceFragment	Pencere büyütücü, Yakınlaştırma, Büyütme, Az görme, Genişlet, büyüt
+R	PreferenceCategory	Etkileşim denetimleri	interaction_control_category		
+R	Preference	Zamanlama kontrolleri	tap_assistance_preference_screen	com.android.settings.accessibility.TapAssistanceFragment	
+R	Preference	Sistem kontrolleri	system_controls_preference_screen	com.android.settings.accessibility.SystemControlsFragment	
+R	Preference	Titreşim ve dokunma teknolojisi	vibration_preference_screen	com.android.settings.accessibility.VibrationSettings	dokunma teknolojisi, titreme, titreşim
+R	Preference	İşaretçi ve dokunmatik alan erişilebilirliği	pointer_and_touchpad	com.android.settings.inputmethod.PointerTouchpadFragment	
+R	Preference	Fiziksel klavye erişilebilirliği	physical_keyboard_a11y	com.android.settings.inputmethod.PhysicalKeyboardA11yFragment	
+R	PreferenceCategory	Altyazılar	captions_category		
+R	Preference	Canlı Altyazı	live_caption		Altyazı, altyazılar, alt yazılar, Canlı Altyazı, duyma zorluğu, duyma kaybı, gerçek zamanlı altyazı, sesle yazma, alt yazı
+R	Preference	Altyazı tercihleri	captioning_preference_screen	com.android.settings.accessibility.CaptioningPropertiesFragment	
+R	PreferenceCategory	Ses	audio_category		
+R	SwitchPreferenceCompat	Sesli açıklama	toggle_audio_description		sesli açıklama, ses, açıklama, az görme,
+R	Preference	Işıklı Bildirim	flash_notifications_preference_accessibility	com.android.settings.accessibility.FlashNotificationsPreferenceFragment	flaş, ışık, duyma zorluğu çeken, işitme kaybı
+R	Preference	İşitme cihazları	hearing_aid_preference		işitme cihazları, işitme zorluğu, işitme kaybı, koklear implantlar, ses yükseltme cihazları, ses işlemcileri, PSAP
+R	Preference	Ses ayarı	audio_adjustment_preference_screen	com.android.settings.accessibility.AudioAdjustmentFragment	
+R	PreferenceCategory	Konuşma	speech_category		
+R	PreferenceCategory	Genel			
+R	Preference	Erişilebilirlik kısayolları	accessibility_shortcuts_preference_screen	com.android.settings.accessibility.ShortcutsSettingsFragment	
+R	Preference	Metin okuma çıkışı	tts_settings_preference	com.android.settings.tts.TextToSpeechSettings	
+S	account_sync_settings	Hesap senkronizasyonu
+S	accounts_private_dashboard_settings_credman	Şifreler, geçiş anahtarları ve hesaplar
+R	PreferenceCategory	Tercih edilen hizmet	default_service_category		
+R	PrimaryProviderPreference	Tercih edilen hizmet	default_credman_autofill_private		
+R	PreferenceCategory	Ek hizmetler	credman_category		veri, geçiş anahtarı, şifre
+R	SwitchPreferenceCompat	Gizli verileri otomatik senkronize et	auto_sync_private_account_data		
+S	apn_settings	APN'ler
+S	app_memory_settings	Bellek kullanımı
+R	PreferenceCategory	Ortalama bellek kullanımı			
+R	Preference	Frekans	frequency		
+R	Preference	Maksimum kullanım	max_usage		
+R	PreferenceCategory	Ayrıntılar	processes		
+S	automatic_storage_management_settings	Depolama alanını yönet
+R	DropDownPreference	Fotoğrafları ve videoları kaldır	days		
+S	bluetooth_screen	Bluetooth
+R	SwitchPreferenceCompat	Yarın otomatik olarak aç	bluetooth_auto_on_settings_toggle		
+R	Preference	Cihaz adı	bluetooth_screen_bt_pair_rename_devices		
+R	RestrictedPreference	Yeni cihaz eşle	bluetooth_screen_add_bt_devices	com.android.settings.bluetooth.BluetoothPairingDetail	
+S	cellular_security	Mobil ağ güvenliği
+R	PreferenceCategory	Bildirimler	cellular_security_notifications_category		
+R	SwitchPreferenceCompat	Ağ bildirimleri	cellular_security_notifications		
+R	PreferenceCategory	Şifreleme			
+R	SwitchPreferenceCompat	Yalnızca şifrelenmiş ağlara izin ver	require_cellular_encryption		
+S	connected_devices	Bağlı cihazlar
+R	SlicePreference	 	bt_nearby_slice		
+R	PreferenceCategory	Etkin medya cihazları	audio_sharing_device_list		
+R	Preference	Ses paylaşımı	connected_device_audio_sharing_settings	com.android.settings.connecteddevice.audiosharing.AudioSharingDashboardFragment	
+R	PreferenceCategory	Medya cihazları	available_device_list		
+R	PreferenceCategory	Diğer cihazlar	connected_device_list		
+R	RestrictedPreference	Yeni cihaz eşle	add_bt_devices	com.android.settings.bluetooth.BluetoothPairingDetail	bluetooth
+R	PreferenceCategory	Kayıtlı cihazlar	previously_connected_devices		
+R	Preference	Tümünü göster	previously_connected_devices_see_all	com.android.settings.connecteddevice.PreviouslyConnectedDeviceDashboardFragment	
+R	PreferenceCategory	Hesapta daha önce kullanılan	fast_pair_devices		
+R	Preference	Tümünü göster	fast_pair_devices_see_all	com.android.settings.connecteddevice.fastpair.FastPairDeviceDashboardFragment	
+R	Preference	Bağlantı tercihleri	connection_preferences	com.android.settings.connecteddevice.AdvancedConnectedDeviceDashboardFragment	
+R	FooterPreference	Diğer cihazlara bağlanmak için Bluetooth'u açın.	discoverable_footer		
+S	data_saver	Veri Tasarrufu
+R	Preference	Sınırsız mobil veri	unrestricted_access	com.android.settings.datausage.UnrestrictedDataAccess	
+S	default_autofill_settings	Otomatik doldurma hizmeti
+S	device_info_storage_volume	Depolama
+S	draw_overlay_permissions_details	Diğer uyg. üzerinde göster
+R	FilterTouchesSwitchPreference	Diğer uygulamalar üzerinde gösterime izin ver	app_ops_settings_switch		
+S	external_display_settings	Harici Ekran
+S	fold_lock_behavior_settings	Cihaz katlıyken uygulamaları kullanmaya devam et
+S	input_touchpad_three_finger_tap_customization	Üç parmakla dokunmayı kullan
+R	TouchpadThreeFingerTapSelector	Üç parmakla dokunmayı kullan	input_touchpad_three_finger_tap_preference		
+S	keyboard_settings_enabled_locales_list	Fiziksel klavye
+S	location_services	Konum hizmetleri
+R	RestrictedPreference	Kablosuz ağ taraması	location_services_wifi_scanning	com.android.settings.location.WifiScanningFragment	
+R	RestrictedPreference	Bluetooth taraması	location_services_bluetooth_scanning	com.android.settings.location.BluetoothScanningFragment	
+S	location_settings_personal	Konum
+R	PreferenceCategory	En son erişim	recent_location_access		
+R	Preference	Tümünü göster	recent_location_access_see_all_button	com.android.settings.location.RecentLocationAccessSeeAllFragment	
+R	Preference	Uygulama konum izinleri	app_level_permissions_personal		
+R	Preference	Konum hizmetleri	location_services	com.android.settings.location.LocationServices	
+S	managed_profile_settings	İş profili ayarları
+R	MainSwitchPreference	İş uygulamaları	work_mode		
+R	RestrictedSwitchPreference	Kişisel uygulamalarda iş dizini kişilerini ara	contacts_search		
+R	SwitchPreferenceCompat	Profiller arası takvim	cross_profile_calendar		
+S	modes_edit_name_icon	Düzenleme modu
+R	PreferenceCategory	Simge seçin	modes_filters		
+S	modes_set_schedule	Zamana dayalı program
+R	SwitchPreferenceCompat	Alarm, bitiş zamanını geçersiz kılabilir	exit_at_alarm		
+S	network_provider_internet	Ağ ve internet
+R	RestrictedPreference	İnternet	internet_settings	com.android.settings.network.NetworkProviderSettings	ağ bağlantısı, internet, kablosuz, veri, wifi, wi-fi, wi fi, hücresel, mobil, hücresel operatör, 4g, 3g, 2g, lte
+R	RestrictedPreference	Aramalar ve SMS	calls_and_sms	com.android.settings.network.NetworkProviderCallsSmsFragment	
+R	RestrictedPreference	SIM'ler	mobile_network_list		hücresel, mobil, cep telefonu operatörü, kablosuz, veri, 4g, 3g, 2g, lte
+R	RestrictedSwitchPreference	Uçak modu	airplane_mode_on		
+R	RestrictedPreference	Hotspot ve tethering	tether_settings	com.android.settings.network.tether.TetherSettings	usb tethering, bluetooth tethering, kablosuz hotspot
+R	DataSaverPreference	Veri Tasarrufu	restrict_background_parent_entry	com.android.settings.datausage.DataSaverSummary	
+R	VpnInfoPreference	VPN	vpn_settings	com.android.settings.vpn2.VpnSettings	
+R	PrivateDnsModeDialogPreference	Gizli DNS	private_dns_settings		
+R	Preference	Uyarlanabilir bağlantı	adaptive_connectivity	com.android.settings.network.AdaptiveConnectivitySettings	
+R	Preference	Mobil ağ güvenliği	cellular_security_network_internet		
+S	night_display_settings	Gece Işığı
+R	MainSwitchPreference	Gece Işığı'nı kullan	night_display_activated		
+R	DropDownPreference	Program	night_display_auto_mode		
+R	Preference	Başlangıç zamanı	night_display_start_time		
+R	Preference	Bitiş zamanı	night_display_end_time		
+R	SeekBarPreference	Yoğunluk	night_display_temperature		ekran karartma, gece, renk tonu, gece tonu, parlaklık, ekran rengi, renk, renkli
+S	physical_keyboard_settings	Fiziksel klavye
+R	PreferenceCategory	Seçenekler	keyboard_options_category		
+R	Preference	Klavye kısayolları	keyboard_shortcuts_helper		
+R	Preference	Değiştirici tuşlar	modifier_keys_settings	com.android.settings.inputmethod.ModifierKeysSettings	
+R	PrimarySwitchPreference	Tuşları tekrarla	physical_keyboard_repeat_keys	com.android.settings.inputmethod.KeyboardRepeatKeysMainFragment	
+R	Preference	Fiziksel klavye erişilebilirliği	physical_keyboard_a11y	com.android.settings.inputmethod.PhysicalKeyboardA11yFragment	
+R	PreferenceCategory	Erişilebilirlik	keyboard_a11y_category		
+R	SwitchPreferenceCompat	Yapışkan tuşlar	accessibility_sticky_keys		
+R	SwitchPreferenceCompat	Geri sekme tuşları	accessibility_bounce_keys		
+R	SwitchPreferenceCompat	Yavaş tuşlar	accessibility_slow_keys		
+R	SwitchPreferenceCompat	Fare tuşları	accessibility_mouse_keys		
+R	PreferenceCategory	Ekstralar	keyboard_extras_category		
+R	RemotePreference	Gelişmiş ayarlar	advanced_keyboard_settings		
+S	power_background_usage_detail	Arka planda kullanıma izin ver
+R	MainSwitchPreference	Arka planda kullanıma izin ver	background_usage_allowability_switch		
+R	SelectorWithWidgetPreference	Optimize edilmiş	optimized_preference		
+R	SelectorWithWidgetPreference	Kısıtlanmamış	unrestricted_preference		
+S	print_job_settings	Yazdırma işi
+R	Preference	Yazdırma işi	print_job_preference		
+S	private_space_settings	Özel alan
+R	PreferenceCategory	Kilitle			
+R	Preference	Özel alan kilidi	private_space_use_one_lock	com.android.settings.privatespace.onelock.UseOneLockSettingsFragment	
+R	Preference	Özel alanı otomatik olarak kilitle	private_space_auto_lock	com.android.settings.privatespace.autolock.AutoLockSettingsFragment	
+R	PreferenceCategory	Gizle			
+R	Preference	Özel alanı gizle	private_space_hidden	com.android.settings.privatespace.HidePrivateSpaceSettings	
+R	PreferenceCategory	Sistem			
+R	Preference	Özel alanı sil	private_space_delete		
+S	regional_preferences_temperature	Sıcaklık
+R	PreferenceCategory	 	temperature_unit_category		
+S	screen_timeout_settings	Ekran zaman aşımı
+S	security_settings_fingerprint_limbo	Parmak izi
+R	Preference	Parmak izi ekle	key_fingerprint_add		
+R	PreferenceCategory	Parmak İzi Kilidi kullanırken	security_settings_fingerprint_unlock_category		
+R	RestrictedSwitchPreference	İstediğiniz zaman kilidi açmak için dokunun	security_settings_require_screen_on_to_auth		Ekran kilidini açma
+S	spellchecker_prefs	Yazım denetleyici
+R	Preference	Diller	spellchecker_language		
+S	system_navigation_gesture_settings	Gezinme modu
+R	SwitchPreferenceCompat	Seçerek Arat	search_gesture_press_hold		
+S	tts_engine_picker	Tercih edilen motor
+S	user_dictionary_list_fragment	Kişisel sözlük
+S	webview_app_settings	Web Görünümü kullanımı
+S	wifi_hotspot_security	Güvenlik
+R	SelectorWithWidgetPreference	WPA3-Personal	wifi_hotspot_security_wpa3		
+R	SelectorWithWidgetPreference	WPA2/WPA3-Personal	wifi_hotspot_security_wpa2_wpa3		
+R	SelectorWithWidgetPreference	WPA2-Personal	wifi_hotspot_security_wpa2		
+R	SelectorWithWidgetPreference	Yok	wifi_hotspot_security_none		
+S	zen_mode_apps_settings	Uygulamalar
+R	PreferenceCategory	Araya girebilecek uygulamalar	zen_mode_apps_category		
+R	SelectorWithWidgetPreference	Seçili uygulamalar	zen_mode_apps_priority		
+R	SelectorWithWidgetPreference	Yok	zen_mode_apps_none		
+S	zen_mode_custom_rule_settings	Rahatsız Etmeyin özelliğinin davranışı
+R	SelectorWithWidgetPreference	Varsayılan ayarları kullan	zen_custom_rule_setting_default		
+R	SelectorWithWidgetPreference	Bu program için özel ayarlar oluştur	zen_custom_rule_setting		
+S	zen_mode_sound_vibration_settings	Alarmlar ve diğer araya girmeler
+R	SwitchPreferenceCompat	Alarmlar	zen_mode_alarms		
+R	SwitchPreferenceCompat	Medya sesleri	zen_mode_media		
+R	SwitchPreferenceCompat	Dokunma sesleri	zen_mode_system		
+R	SwitchPreferenceCompat	Hatırlatıcılar	zen_mode_reminders		
+R	SwitchPreferenceCompat	Takvim etkinlikleri	zen_mode_events		
+S	accessibility_color_inversion_settings	Rengi ters çevirme
+S	accessibility_settings_for_setup_wizard	Görüş Ayarları
+R	Preference	Görüntü ve metin boyutu	text_reading_options	com.android.settings.accessibility.TextReadingPreferenceFragmentForSetupWizard	text_reading_options
+R	RestrictedPreference	Parlaklık düzeyi	brightness		ekranı karartma, dokunmatik ekran, pil, parlak
+R	RestrictedSwitchPreference	Otomatik parlaklık	auto_brightness_entry		
+R	Preference	Büyütme	screen_magnification_preference	com.android.settings.accessibility.ToggleScreenMagnificationPreferenceFragmentForSetupWizard	
+S	account_type_settings	Hesaplar
+R	Preference	Hesap senkronizasyonu	account_sync		
+S	accounts_work_dashboard_settings	Şifreler ve hesaplar
+R	PreferenceCategory	Şifreler	passwords_category		otomatik, doldurma, otomatik doldurma, şifre
+R	WorkOnlyCategory	Otomatik doldurma hizmeti	autofill_work_app_defaults		
+R	GearPreference	Otomatik doldurma hizmeti	default_autofill_work	com.android.settings.applications.defaultapps.DefaultAutofillPicker	
+R	SwitchPreferenceCompat	İş verilerini otomatik senk. et	auto_sync_work_account_data		
+S	app_bubble_notification_settings	Baloncuklar
+R	BubblePreference	Baloncuklar	bubble_pref		
+R	PreferenceCategory	Görüşmeler	bubble_conversations		
+S	app_notification_settings	Bildirimler
+R	PreferenceCategory	Görüşmeler	conversations		
+R	RestrictedSwitchPreference	Görüşme bölümü	invalid_conversation_switch		
+R	Preference	Baloncuklar	bubble_pref_link		
+R	PreferenceCategory	Bildirim paketleri	bundles		
+R	Preference	Kullanılmayan kategorileri göster	more		
+R	RestrictedSwitchPreference	Kesintilere izin ver	allow_sound		
+R	RestrictedListPreference	Kilit ekranı	visibility_override		
+R	RestrictedSwitchPreference	Rahatsız Etmeyin ayarını geçersiz kıl	bypass_dnd		
+R	RestrictedSwitchPreference	Tam ekran bildirimlere izin ver	fsi_permission		
+R	RestrictedSwitchPreference	Bildirim noktasına izin ver	badge		
+R	Preference	Uygulamadaki ek ayarlar	app_link		
+S	available_virtual_keyboard	Dokunmatik klavye
+S	bluetooth_device_details_fragment	Cihaz ayrıntıları
+R	PreferenceCategory	Benzer	bluetooth_related_tools		
+R	Preference	Canlı Altyazı	live_caption		
+R	Preference	Klavye ayarları	keyboard_settings		
+S	bubble_notification_settings	Baloncuklar
+R	MainSwitchPreference	Uygulamaların baloncuk göstermesine izin ver	global_notification_bubbles		
+S	change_nfc_tag_apps_details	NFC ile başlatma
+R	FilterTouchesSwitchPreference	NFC taramasında başlatmaya izin ver	app_ops_settings_switch		
+S	connected_devices_advanced	Bağlantı tercihleri
+R	Preference	Bluetooth	bluetooth_switchbar_screen	com.android.settings.connecteddevice.BluetoothDashboardFragment	
+R	Preference	Ses paylaşımı	audio_sharing_settings	com.android.settings.connecteddevice.audiosharing.AudioSharingDashboardFragment	
+R	RestrictedPreference	NFC	nfc_and_payment_settings	com.android.settings.connecteddevice.NfcAndPaymentFragment	
+R	Preference	Yayın	wifi_display_settings	com.android.settings.wfd.WifiDisplaySettings	ayna
+R	RestrictedPreference	Thread	thread_network_settings	com.android.settings.connecteddevice.threadnetwork.ThreadNetworkFragment	
+R	RestrictedPreference	Yazdırma	connected_device_printing	com.android.settings.print.PrintSettingsFragment	
+R	RestrictedSwitchPreference	Ultra Geniş Bant (UWB)	uwb_settings		
+S	data_usage	Veri kullanımı
+R	DataSaverPreference	Veri Tasarrufu	restrict_background	com.android.settings.datausage.DataSaverSummary	
+S	default_credman_picker	Şifreler, geçiş anahtarları ve otomatik doldurma için tercih edilen hizmet
+S	device_picker	
+R	BluetoothProgressCategory	Kullanılabilir cihazlar	bt_device_list		
+S	dream_fragment_overview	Ekran koruyucu
+R	MainSwitchPreference	Ekran koruyucu kullan	dream_main_settings_switch		
+R	PreferenceCategory	Ekran koruyucu seçin			
+R	Preference	Başlama zamanı	when_to_start	com.android.settings.dream.WhenToDreamPicker	
+R	SwitchPreferenceCompat	Ek bilgi göster	dream_complications_toggle		
+R	SwitchPreferenceCompat	Ev kontrollerini göster	dream_home_controls_toggle		
+S	external_sources_details	Bilinmeyen uygulamaları yükleme
+R	FilterTouchesRestrictedSwitchPreference	Bu kaynaktan izin ver	external_sources_settings_switch		
+S	gesture_navigation_settings	Hareketle Gezinme
+R	LineageSystemSettingSwitchPreference	Gezinme ipucu	navigation_bar_hint		
+R	PreferenceCategory	Dijital asistan	assistant_gesture_category		
+R	PreferenceCategory	Geri Gitme Hassasiyeti	back_sensitivity_category		
+R	LabeledSeekBarPreference	Sol kenar	gesture_left_back_sensitivity		
+R	LabeledSeekBarPreference	Sağ kenar	gesture_right_back_sensitivity		
+S	install_certificate_from_storage	Sertifika yükleme
+R	Preference	CA sertifikası	install_ca_certificate		
+R	Preference	VPN ve uygulama kullanıcı sertifikası	install_user_certificate		
+R	Preference	Kablosuz sertifikası	install_wifi_certificate		
+S	language_and_input	Diller ve giriş
+R	PreferenceCategory	Tercih Edilen Dil	languages_category		
+R	Preference	Diller	phone_language	com.android.settings.localepicker.LocaleListEditor	
+R	Preference	Uygulama dilleri	apps_language	com.android.settings.applications.manageapplications.ManageApplications	
+R	Preference	Bölgesel tercihler	regional_preferences	com.android.settings.regionalpreferences.RegionalPreferencesEntriesFragment	
+R	PreferenceCategory	Klavyeler	keyboards_category		
+R	Preference	Dokunmatik klavye	virtual_keyboard_pref	com.android.settings.inputmethod.AvailableVirtualKeyboardFragment	Gboard
+R	Preference	Fiziksel klavye	physical_keyboard_pref	com.android.settings.inputmethod.PhysicalKeyboardFragment	
+R	PreferenceCategory	Konuşma	speech_category		
+R	GearPreference	Ses girişi	voice_input_settings	com.android.settings.language.DefaultVoiceInputPicker	
+R	Preference	Metin okuma çıkışı	tts_settings_summary	com.android.settings.tts.TextToSpeechSettings	
+R	PreferenceCategory	Araçlar	input_assistance_category		
+R	Preference	Yazım denetleyici	spellcheckers_settings	com.android.settings.inputmethod.SpellCheckersSettings	
+R	Preference	Kişisel sözlük	key_user_dictionary_settings	com.android.settings.inputmethod.UserDictionaryList	
+R	PointerSpeedPreference	İşaretçi hızı	pointer_speed		
+R	SwitchPreferenceCompat	Titreşimi yönlendir	vibrate_input_devices		
+R	WorkOnlyCategory	İş profili klavyeleri ve araçları	language_and_input_for_work_category		
+R	Preference	İş için yazım denetleyici	spellcheckers_settings_for_work_pref	com.android.settings.inputmethod.SpellCheckersSettings	
+R	Preference	İş için kişisel sözlük	user_dictionary_settings_for_work_pref	com.android.settings.inputmethod.UserDictionaryList	
+S	location_services_bluetooth_scanning	Bluetooth taraması
+R	MainSwitchPreference	Bluetooth taraması	bluetooth_always_scanning_switch		
+S	location_settings_workprofile	Konum
+R	PreferenceCategory	En son erişim	recent_location_access		
+R	Preference	Tümünü göster	recent_location_access_see_all_button	com.android.settings.location.RecentLocationAccessSeeAllFragment	
+R	RestrictedSwitchPreference	İş profili konumu	managed_profile_location_switch		
+R	Preference	Uygulama konum izinleri	app_level_permissions_work		
+R	Preference	Konum hizmetleri	location_services_for_work	com.android.settings.location.LocationServicesForWork	
+S	media_controls_settings	Medya
+R	SwitchPreferenceCompat	Medya oynatıcıyı sabitle	media_controls_resume_switch		medya
+R	SwitchPreferenceCompat	Medyaları kilit ekranında göster	media_controls_lockscreen		
+R	SwitchPreferenceCompat	Asistan'ın medya önerilerini göster	media_controls_recommendations		
+S	modes_list_settings	Modlar
+R	Preference	Kendi modunuzu oluşturun	add_mode		
+S	modifier_keys_settings	Değiştirici tuşlar
+S	network_provider_settings	İnternet
+R	LayoutPreference	İnternet bağlantınız sıfırlanıyor…	resetting_your_internet		
+R	LayoutPreference	Uçak modu açık	airplane_mode_message		
+R	Preference	Ethernet	connected_ethernet_network		
+R	SwitchPreferenceCompat	Mobil veri	main_toggle_mobile_data		
+R	PreferenceCategory	 	provider_model_mobile_network		
+R	RestrictedSwitchPreference	Kablosuz	main_toggle_wifi		kablosuz, ağ bağlantısı, internet, kablosuz bağlantı, veri
+R	AddWifiNetworkPreference	Ağ ekleyin	add_wifi_network		
+R	Preference	Ağ tercihleri	configure_network_settings	com.android.settings.wifi.ConfigureWifiSettings	
+R	Preference	Kayıtlı ağlar	saved_networks	com.android.settings.wifi.savedaccesspoints2.SavedAccessPointsWifiSettings2	
+R	DataUsagePreference	Operatör harici veri kullanımı	non_carrier_data_usage		
+S	notification_access_bridged_apps_settings	Cihazda gösterilen uygulamalar
+S	pick_up_gesture_settings	Telefonu kontrol etmek için kaldır
+R	SwitchPreferenceCompat	Telefonu kontrol etmek için kaldır	gesture_pick_up		hareketler
+S	power_menu_settings	Güç düğmesini basılı tut
+R	PreferenceCategory	Erişmek için güç düğmesini basılı tutun	gesture_power_menu_long_press_category		
+R	SelectorWithWidgetPreference	Güç menüsü	gesture_power_menu_long_press_for_power_menu		
+R	SelectorWithWidgetPreference	Dijital asistan	gesture_power_menu_long_press_for_assistant		
+R	LabeledSeekBarPreference	Basılı tutma süresi	gesture_power_menu_long_press_for_assist_sensitivity		
+S	print_settings	Yazdırma
+R	PreferenceCategory	Yazdırma işleri	print_jobs_category		
+R	PreferenceCategory	Yazdırma hizmetleri	print_services_category		
+S	privatespace_one_lock	Özel alan kilidi
+R	MainSwitchPreference	Cihaz ekran kilidini kullan	private_lock_unification		
+R	Preference	Özel alan kilidi	change_private_space_lock		
+R	RestrictedPreference	Yüz Tanıma ve Parmak İzi Kilidi	private_space_biometrics	com.android.settings.privatespace.onelock.PrivateSpaceBiometricSettings	
+S	repeat_key_main_page	Tuşları tekrarla
+R	MainSwitchPreference	Tuşları tekrarla	repeat_keys_main_switch		
+R	LabeledSeekBarPreference	Tekrardan önce geciktir	repeat_keys_timeout_preference		
+R	LabeledSeekBarPreference	Tekrarlama hızı	repeat_keys_delay_preference		
+S	security_advanced_settings	Daha fazla güvenlik ayarı
+R	Preference	Cihaz yönetimi uygulamaları	manage_device_admin	com.android.settings.applications.specialaccess.deviceadmin.DeviceAdminSettings	
+R	Preference	Yönetilen cihaz bilgisi	enterprise_privacy	com.android.settings.enterprise.EnterprisePrivacySettings	
+R	Preference	Finanse edilen cihaz bilgisi	financed_privacy	com.android.settings.enterprise.EnterprisePrivacySettings	
+R	Preference	Finanse edilen cihaz bilgisi	financed_device_info		
+R	Preference	SIM kilidi	sim_lock_settings		
+R	Preference	Şifreleme ve kimlik bilgileri	encryption_and_credential	com.android.settings.security.EncryptionAndCredential	
+R	Preference	Güven aracıları	manage_trust_agents	com.android.settings.security.trustagent.TrustAgentSettings	
+R	Preference	Uygulama sabitleme	screen_pinning_settings	com.android.settings.security.ScreenPinningSettings	ekran sabitleme
+R	RestrictedPreference	Gelişmiş bellek koruması beta	memtag_page	com.android.settings.security.MemtagPage	MTE, Memory Tagging Extension
+R	PreferenceCategory	İş profili güvenliği	work_profile_category		
+R	RestrictedSwitchPreference	Tek bir kilit kullan	unification		iş profili, yönetilen profil, birleştir, birleştirme, iş, profil
+R	RestrictedPreference	İş profili kilidi	unlock_set_or_change_profile		kilidini açmak için kaydırma, şifre, desen, PIN
+R	SwitchPreferenceCompat	Profil desenini görünür yap	visiblepattern_profile		
+R	RestrictedPreference	İş profili için Yüz Tanıma Kilidi	face_settings_profile		
+R	RestrictedPreference	İş için parmak izi	fingerprint_settings_profile		
+R	RestrictedPreference	İş profili için Yüz Tanıma ve Parmak İzi Kilidi	biometric_settings_profile		
+S	security_settings_pattern_size	
+R	Preference	3 × 3	lock_pattern_size_3		
+R	Preference	4 × 4	lock_pattern_size_4		
+R	Preference	5 × 5	lock_pattern_size_5		
+R	Preference	6 × 6	lock_pattern_size_6		
+S	smart_forwarding_mdn_handler_header	Telefon numaraları girin
+R	EditTextPreference	SIM 1	slot0_phone_number		
+R	EditTextPreference	SIM 2	slot1_phone_number		
+S	storage_category_fragment	Depolama
+R	CardPreference	Yer aç	free_up_space		
+R	Preference	Dosyalar	pref_public_storage		
+R	StorageItemPreference	Resimler	pref_images		
+R	StorageItemPreference	Videolar	pref_videos		
+R	StorageItemPreference	Sesler	pref_audio		
+R	StorageItemPreference	Uygulamalar	pref_apps		
+R	StorageItemPreference	Oyunlar	pref_games		
+R	StorageItemPreference	Dokümanlar	pref_documents		
+R	StorageItemPreference	Diğer	pref_other		
+R	StorageItemPreference	Çöp Kutusu	pref_trash		
+R	PreferenceCategory	Sistem	storage_category_splitter		
+R	StorageItemPreference	Android %s	pref_system		
+R	StorageItemPreference	Geçici sistem dosyaları	temporary_files		
+R	PreferenceCategory	Diğer kullanıcılar	pref_non_current_users		
+S	tap_screen_gesture_settings	Telefonu kontrol etmek için dokun
+R	SwitchPreferenceCompat	Telefonu kontrol etmek için dokun	gesture_tap		hareketler
+S	top_level_settings	
+R	HomepagePreference	Ağ ve internet	top_level_network	com.android.settings.network.NetworkDashboardFragment	
+R	HomepagePreference	Ortak	top_level_communal	com.android.settings.communal.CommunalDashboardFragment	
+R	HomepagePreference	Bağlı cihazlar	top_level_connected_devices	com.android.settings.connecteddevice.ConnectedDeviceDashboardFragment	
+R	HomepagePreference	Uygulamalar	top_level_apps	com.android.settings.applications.AppDashboardFragment	
+R	HomepagePreference	Bildirimler	top_level_notifications	com.android.settings.notification.ConfigureNotificationSettings	
+R	RestrictedHomepagePreference	Modlar	top_level_priority_modes	com.android.settings.notification.modes.ZenModesListFragment	
+R	HomepagePreference	Pil	top_level_battery	com.android.settings.fuelgauge.batteryusage.PowerUsageSummary	
+R	HomepagePreference	Depolama	top_level_storage	com.android.settings.deviceinfo.StorageDashboardFragment	
+R	HomepagePreference	Ses ve titreşim	top_level_sound	com.android.settings.notification.SoundSettings	
+R	HomepagePreference	Ekran	top_level_display	com.android.settings.DisplaySettings	
+R	RestrictedHomepagePreference	Duvar Kağıdı	top_level_wallpaper		
+R	HomepagePreference	Erişilebilirlik	top_level_accessibility	com.android.settings.accessibility.AccessibilitySettings	
+R	HomepagePreference	Güvenlik ve gizlilik	top_level_safety_center		
+R	HomepagePreference	Güvenlik	top_level_security	com.android.settings.security.SecuritySettings	
+R	HomepagePreference	Gizlilik	top_level_privacy	com.android.settings.privacy.PrivacyDashboardFragment	
+R	HomepagePreference	Konum	top_level_location	com.android.settings.location.LocationSettings	
+R	HomepagePreference	Güvenlik ve acil durum	top_level_emergency	com.android.settings.emergency.EmergencyDashboardFragment	
+R	HomepagePreference	Şifreler, geçiş anahtarları ve hesaplar	top_level_accounts	com.android.settings.accounts.AccountDashboardFragment	
+R	HomepagePreference	Sistem	top_level_system	com.android.settings.system.SystemDashboardFragment	
+R	HomepagePreference	Telefon hakkında	top_level_about_device	com.android.settings.deviceinfo.aboutphone.MyDeviceInfoFragment	
+R	HomepagePreference	İpuçları ve destek	top_level_support		
+S	tts_settings	Metin okuma çıkışı
+R	GearPreference	Tercih edilen motor	tts_engine_preference	com.android.settings.tts.TtsEnginePreferenceFragment	
+R	ListPreference	Dil	tts_default_lang		
+R	SeekBarPreference	Konuşma hızı	tts_default_rate		
+R	SeekBarPreference	Perde	tts_default_pitch		
+S	user_settings	Kullanıcılar
+R	PreferenceCategory	Misafir (Siz)	guest_category		
+R	Preference	Misafir modundan çık	guest_exit		
+R	Preference	Misafir oturumunu sıfırla	guest_reset		
+R	PreferenceCategory	Kullanıcılar	user_list		
+R	RestrictedPreference	Kullanıcı veya profil ekle	user_add		
+R	RestrictedPreference	Misafir ekle	guest_add		
+R	RestrictedSwitchPreference	Misafir etkinliği silinsin	remove_guest_on_exit		sil, misafir, etkinlik, veri, ziyaretçi
+R	RestrictedSwitchPreference	Misafirin telefon etmesine izin ver	enable_guest_calling		
+R	RestrictedSwitchPreference	Kilit ekranından kullanıcı eklensin	user_settings_add_users_when_locked		
+S	when_to_dream_settings	Başlama zamanı
+S	wifi_hotspot_speed	Hız ve uyumluluk
+R	PreferenceCategory	Tercih edilen frekans	wifi_hotspot_speed		
+R	SelectorWithWidgetPreference	2,4 GHz	wifi_hotspot_speed_2g		
+R	SelectorWithWidgetPreference	5 GHz	wifi_hotspot_speed_5g		
+R	SelectorWithWidgetPreference	2,4 ve 5 GHz	wifi_hotspot_speed_2g_5g		
+R	SelectorWithWidgetPreference	6 GHz	wifi_hotspot_speed_6g		
+S	zen_mode_automation_settings	Programlar
+R	PreferenceCategory	Program	zen_mode_automatic_rules		
+R	Preference	Daha fazla ekle	zen_mode_add_automatic_rule		
+S	zen_mode_event_rule_settings	Programla
+R	DropDownPreference	Şu takvimdeki etkinlikler süresince:	calendar		
+R	DropDownPreference	Yanıtı şu olanlar:	reply		
+R	Preference	Rahatsız Etmeyin özelliğinin davranışı	zen_custom_setting		

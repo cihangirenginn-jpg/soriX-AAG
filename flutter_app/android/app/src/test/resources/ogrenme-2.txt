@@ -1,0 +1,79 @@
+# Written after the code had been tuned on ogrenme-1.txt and before it was tried on these.
+> markete gidiyorum | mobil veriyi aç
+= ben şimdi markete gidiyorum
+= markete gidiyorum ben
+~ markete gideceğim
+~ markete gittim
+~ marketlere gidiyorum
+! marketten geliyorum
+! markete gitmiyorum
+! markete gidiyor musun
+! pazara gidiyorum
+! markete yarın gidiyorum
+! kardeşim markete gidiyor
+> bebek uyudu | zili sessize al
+= şimdi bebek uyudu
+= bebek uyudu artık
+= nihayet bebek uyudu
+~ bebek uyuyor
+~ bebeğim uyudu
+~ bebek uyuyacak
+! bebek uyumadı
+! bebek uyandı
+! bebek uyudu mu
+! bebek ağlıyor
+! bebek maması aldım
+> başım çatlıyor | parlaklığı azalt
+= benim başım çatlıyor
+= başım çok çatlıyor
+~ başım çatladı
+~ başım çatlayacak
+! başım çatlamıyor
+! duvar çatlıyor
+! başım kaşınıyor
+> işten çıktım | wifi kapat
+= ben işten çıktım
+= işten çıktım şimdi
+~ işten çıkıyorum
+~ işimden çıktım
+~ işten çıkacağım
+! işten çıkmadım
+! işe çıktım
+! işten atıldım
+! evden çıktım
+> uykum geldi | gece ışığını aç
+= benim uykum geldi
+= yine uykum geldi
+= uykum geldi ya
+~ uykum geliyor
+~ uykumuz geldi
+! uykum gelmedi
+! uykum kaçtı
+! misafir geldi
+! uykum geldi mi
+> çocuk telefonla oynayacak | ekran kilidi ayarlarını aç
+= şimdi çocuk telefonla oynayacak
+~ çocuk telefonla oynuyor
+~ çocuklar telefonla oynayacak
+! çocuk telefonla oynamayacak
+! çocuk bahçede oynayacak
+! çocuk telefonu kırdı
+> koşuya çıkıyorum | müzik uygulamasını aç
+= ben koşuya çıkıyorum
+= hadi koşuya çıkıyorum
+~ koşuya çıkacağım
+~ koşuya çıktık
+~ koşmaya çıkıyorum
+! koşudan geldim
+! koşuya çıkmayacağım
+! balkona çıkıyorum
+> kitap okuyacağım | gece ışığını aç
+= ben kitap okuyacağım
+= biraz kitap okuyacağım
+~ kitap okuyorum
+~ kitap okumak istiyorum
+~ kitabımı okuyacağım
+! kitap okumayacağım
+! kitap aldım
+! gazete okuyacağım
+! kitap okumak istemiyorum

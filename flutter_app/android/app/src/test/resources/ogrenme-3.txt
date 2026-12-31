@@ -1,0 +1,31 @@
+# The same thing somewhere else, or about something of the same kind. Written before it was tried.
+> merdivenlerde ışık yanmıyor | feneri aç
+= merdivenlerde hiç ışık yanmıyor
+~ bodrumda ışık yanmıyor
+~ apartmanda ışık yanmıyor
+~ merdivende ışık yanmıyor
+~ koridorda ışık yanmadı
+! merdivenlerde ışık yanıyor
+! bodrumda ışık yanıyor
+! merdivenlerde ayağım kaydı
+! merdivenlerde adam bekliyor
+> satırları gözüm seçmiyor | yazıları büyüt
+= gözüm satırları seçmiyor
+~ harfleri gözüm seçmiyor
+~ sayıları gözüm seçmiyor
+! renkleri gözüm seçiyor
+! satırları kalemim yazmıyor
+> arkadaşımın fotoğrafını çekmek istiyorum | kamerayı aç
+= ben arkadaşımın fotoğrafını çekmek istiyorum
+~ kedimin fotoğrafını çekmek istiyorum
+~ manzaranın fotoğrafını çekmek istiyorum
+~ arkadaşımın fotoğrafını çekeceğim
+! arkadaşımın fotoğrafını silmek istiyorum
+! birisinin sesini duymak istiyorum
+! kedimin fotoğrafını çekmedim
+> evde misafir var | zili sessize al
+= şimdi evde misafir var
+~ evimde misafir var
+! evde misafir yok
+! evde ekmek var
+! evden misafir geldi

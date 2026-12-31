@@ -1,0 +1,103 @@
+# What one taught sentence should also cover. Written before the code it tests.
+# > sentence | what it means    = the same request, do it    ~ nearly the same, ask at least    ! something else, never do it
+> eve geldim | wifi aç
+= şimdi eve geldim
+= eve geldim ben
+= ben eve geldim
+= eve geldim artık
+= tamam eve geldim
+= nihayet eve geldim
+~ eve geliyorum
+~ evime geldim
+~ eve vardım
+! eve gelmedim
+! henüz eve gelmedim
+! yarın eve geleceğim
+! annem eve geldi
+! eve geldim mi
+! işe geldim
+! eve ekmek geldi
+> derse giriyorum | zili sessize al
+= şimdi derse giriyorum
+= derse giriyorum ben
+= ben şimdi derse giriyorum
+= derse giriyorum hadi
+~ derse girdim
+~ derse gireceğim
+~ dersteyim
+! derse girmiyorum
+! dersten çıktım
+! çocuğum derse giriyor mu
+! yarın derse girmiyorum
+> yolumu göremiyorum | feneri aç
+= ben yolumu göremiyorum
+= burada yolumu göremiyorum
+= yolumu hiç göremiyorum
+~ yolumu göremedim
+~ yolu göremiyorum
+~ yolumu görmüyorum
+! yolumu görüyorum
+! yazıları göremiyorum
+! seni göremiyorum
+! yolumu değiştiriyorum
+> ben yatıyorum | sesi kapat
+= yatıyorum ben
+= şimdi yatıyorum
+= yatıyorum artık
+= hadi ben yatıyorum
+~ yatmaya gidiyorum
+~ yatacağım
+! yatmıyorum
+! yatakta kitap okuyorum
+! yatırıyorum
+! ben yarın yatıyorum
+> satırları gözüm seçmiyor | yazıları büyüt
+= gözüm satırları seçmiyor
+= benim gözüm satırları seçmiyor
+= satırları gözüm hiç seçmiyor
+~ harfleri gözüm seçmiyor
+~ satırları gözüm seçemiyor
+! satırları gözüm seçiyor
+! gözüm ağrıyor
+! satırları ezberliyorum
+> toplantıya giriyorum | telefonu titreşime al
+= şimdi toplantıya giriyorum
+= toplantıya giriyorum ben
+~ toplantıya girdim
+~ toplantıya geçiyorum
+! toplantıdan çıktım
+! toplantıya girmiyorum
+! toplantı iptal oldu
+> film izleyeceğiz | parlaklığı azalt
+= biz film izleyeceğiz
+= şimdi film izleyeceğiz
+~ film izliyoruz
+~ film izleyeceğim
+! film izlemeyeceğiz
+! film çok güzeldi
+! filmi dün izledik
+> arabaya bindim | bluetooth aç
+= ben arabaya bindim
+= şimdi arabaya bindim
+~ arabaya biniyorum
+~ arabaya bindik
+! arabaya binmedim
+! arabadan indim
+! arabayı sattım
+! taksiye para verdim
+> kulağım ağrıdı | sesi kıs
+= benim kulağım ağrıdı
+= kulağım ağrıdı ya
+~ kulağım ağrıyor
+~ kulaklarım ağrıdı
+! kulağım ağrımadı
+! başım ağrıdı
+! karnım ağrıdı
+> fotoğrafımı çekmek istiyorum | selfie çek
+= ben fotoğrafımı çekmek istiyorum
+= şimdi fotoğrafımı çekmek istiyorum
+~ fotoğrafımı çekeceğim
+~ fotoğrafımı çeker misin
+! fotoğrafımı silmek istiyorum
+! fotoğrafımı çekmek istemiyorum
+! fotoğrafımı göndermek istiyorum

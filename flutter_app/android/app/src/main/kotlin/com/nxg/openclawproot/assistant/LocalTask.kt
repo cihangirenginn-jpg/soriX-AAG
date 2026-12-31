@@ -16,6 +16,12 @@ sealed interface LocalTask {
     data class Timer(val seconds: Int) : LocalTask
     /** A command of the catalog. */
     data class Run(val id: String) : LocalTask
+    /** A page of the phone's settings, see [Places]. */
+    data class Go(val place: String) : LocalTask
+    /** A kind of app, see [com.nxg.openclawproot.assistant.Use]. */
+    data class Open(val use: com.nxg.openclawproot.assistant.Use) : LocalTask
+    /** Shows a number ready to be called. The user presses the button. */
+    data class Dial(val name: String, val number: String) : LocalTask
 }
 
 /** Understands spoken requests about the app on the screen. Pure Kotlin, covered by unit tests. */

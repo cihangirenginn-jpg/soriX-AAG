@@ -65,4 +65,29 @@ class ReasonTest {
         assertEquals(does("whatsapp aç"), does("whatsapp uygulamasını aç"))
         assertEquals(LocalTask.Device(Command(Action.BATTERY)), Understanding.appNamed("pil"))
     }
+
+    @Test fun `half sure counts when the results agree`() {
+        assertEquals("feneri aç", Reason.idea("0.350\tfener.on\tfeneri aç\tS\t0.300\tmüziği aç\tS\t0.200\tfeneri aç")!!.words)
+        assertNull(Reason.idea("0.350\tfener.on\tfeneri aç\tS\t0.300\tmüziği aç"))
+        assertNull(Reason.idea("0.250\tfener.on\tfeneri aç\tS\t0.300\tfeneri aç"))
+    }
+
+    @Test fun `the notebook only gets firm guesses`() {
+        fun firm(s: String) = Reason.thought(s)!!.firm
+        assertEquals("feneri aç", firm("0.620\tfener.on\tfeneri aç"))
+        assertNull(firm("0.550\tfener.on\tfeneri aç\tS\t0.450\tfeneri aç"))
+        assertEquals("müziği aç", firm("0.300\tfener.on\tfeneri aç\tS\t0.560\tmüziği aç"))
+        assertNull(firm("0.950\t-\t\tS\t0.600\tmüziği aç"))
+    }
+
+    @Test fun `a guess the night no longer makes goes, an answer stays`() {
+        val file = java.io.File.createTempFile("defter", ".json").apply { delete() }
+        try {
+            val book = Notebook(file)
+            for (s in listOf("bir", "iki", "üç")) book.idea(s, "feneri aç", "feneri aç", 1)
+            book.answer("soz:uc", true)
+            book.only(listOf("iki"))
+            assertEquals(setOf("soz:iki", "soz:uc"), book.all().map { it.id }.toSet())
+        } finally { file.delete() }
+    }
 }

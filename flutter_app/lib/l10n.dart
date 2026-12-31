@@ -149,4 +149,76 @@ const _english = {
           '(remember that I drink tea without sugar).',
   'Bu notlar telefonda durur ve her sohbetin başında Google\'a gider.':
       'These notes stay on the phone and go to Google at the start of every chat.',
+  'Seni tanıması': 'Getting to know you',
+  'Tanıma defteri': 'Notebook',
+  'Senin hakkında fark ettikleri': 'What it noticed about you',
+  'Neleri görebilir': 'What it may see',
+  'Her veri için ayrı izin': 'A separate choice for each kind of data',
+  'Hepsi silinsin mi?': 'Delete everything?',
+  'Defter, komut günlüğü ve gözlediğim her şey silinir, geri getirilemez. Öğrettiğin sözler kalır.':
+      'The notebook, the diary of commands and everything I noticed will be deleted for good. The phrases you taught me stay.',
+  'Hepsini sil': 'Delete all',
+  'Senin hakkında fark ettiklerim. Hepsi yalnız bu telefonda durur. Yanlış olanı düzelt, istemediğini sil.':
+      'What I noticed about you. All of it stays on this phone. Correct what is wrong and delete what you do not want.',
+  'Henüz bir alışkanlık görmedim. Bir şeyi en az dört ayrı günde görmeden yazmam.':
+      'I have not seen a habit yet. I write nothing down before I have seen it on at least four days.',
+  'Seni tanımam için izin gerekiyor':
+      'I need your permission to get to know you',
+  'Neyi görebileceğimi tek tek sen seçersin. Mesajlarını, ekranını ve sesleri kaydetmem.':
+      'You choose one by one what I may see. I never record your messages, your screen or sounds.',
+  'İzinleri seç': 'Choose permissions',
+  'Şu an düşünüyorum. Birkaç dakika sürebilir.':
+      'I am thinking right now. This can take a few minutes.',
+  'Henüz gece çalışmadım. Telefon şarjdayken ve kullanmadığında düşünürüm.':
+      'I have not studied at night yet. I think while the phone is charging and not in use.',
+  'Son düşünme': 'Last time',
+  'Çalıştığım sözlerin': 'Your phrases I studied',
+  'Sınav': 'Exam',
+  'Yeni halim sınavı geçti, onu kullanıyorum.':
+      'My new self passed the exam, I am using it.',
+  'Yeni halim daha iyi olmadı, eskisiyle devam ediyorum.':
+      'My new self was not better, I keep the old one.',
+  'Gece okulu': 'Night school',
+  'Şimdi düşün': 'Think now',
+  'dk': 'min',
+  'sn': 's',
+  'Onayladın': 'Approved',
+  'Bunu kendin yap': 'Do this by yourself',
+  'Saati gelince sormadan yaparım': 'I do it at that time without asking',
+  'Benim yapmam için yazma izni ver': 'Give me write access so I can do it',
+  'Doğru': 'Right',
+  'Artık değil': 'Not any more',
+  'Yanlış': 'Wrong',
+  'soriX\'e söylediklerin': 'What you tell soriX',
+  'Komutların ve ne yaptığım. Bir hatayı düzeltmek ve seni anlamak için.':
+      'Your commands and what I did. To correct a mistake and to understand you.',
+  'Uygulama kullanımı': 'App usage',
+  'Hangi uygulamayı saat kaçta açtığın. İçinde ne yaptığını görmem.':
+      'Which app you open at what time. I do not see what you do in it.',
+  'Parlaklık ve ses': 'Brightness and volume',
+  'Ne zaman kısıp açtığın. Yazma izniyle, onayladığın alışkanlığı kendim yaparım.':
+      'When you turn them up or down. With write access I do the habits you approved.',
+  'Şarj ve kulaklık': 'Charger and headphones',
+  'Ne zaman taktığın. "Kulaklık takınca müzik açıyorsun" diyebilmem için.':
+      'When you plug them in. So I can say "you open music when you put on headphones".',
+  'Rehber': 'Contacts',
+  '"Annemi ara" dediğinde numarayı bulurum. Aramayı sen başlatırsın.':
+      'When you say "Annemi ara" (call my mother) I find the number. You start the call.',
+  'Takvim': 'Calendar',
+  '"Yarın ne işim var" dediğinde okurum.':
+      'I read it when you ask "Yarın ne işim var" (what do I have tomorrow).',
+  'Bir adım daha': 'One more step',
+  'Bu izni yalnız telefonun kendi sayfasından verebilirsin. Açılan listeden soriX-AAG\'yi seçip izni aç.':
+      'Only a page of the phone itself can give this permission. Choose soriX-AAG in the list and turn it on.',
+  'Sayfayı aç': 'Open the page',
+  'Her veriyi ayrı ayrı açarsın. Kapattığın an o konuda topladıklarımı da silerim.':
+      'You turn on each kind of data by itself. When you turn one off I also delete what I collected about it.',
+  'Hiç kaydetmediklerim': 'What I never record',
+  'Mesajların, ekranındaki yazılar, odadaki konuşmalar, bildirimlerin, şifrelerin ve konumun. Defter internete hiç gönderilmez.':
+      'Your messages, the text on your screen, talk in the room, your notifications, passwords and location. The notebook is never sent to the internet.',
+  'Oku': 'Read',
+  'Oku ve yaz': 'Read and write',
+  'Android izni eksik, vermek için dokun':
+      'Android permission missing, tap to give it',
+  'şimdi': 'now',
 };

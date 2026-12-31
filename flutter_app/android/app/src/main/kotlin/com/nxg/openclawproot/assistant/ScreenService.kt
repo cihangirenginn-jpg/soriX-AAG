@@ -45,6 +45,7 @@ class ScreenService : AccessibilityService() {
         private const val MAX_SIDE = 1280
         private const val NUMBERS_MS = 60_000L
         private const val SAY_MS = 4000L
+        private const val PANEL = "com.android.systemui"
 
         /** A picture of one window alone needs Android 14. A picture of everything could show other apps. */
         val canLook get() = Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE
@@ -384,12 +385,19 @@ class ScreenService : AccessibilityService() {
     private fun launcherApps() = packageManager.queryIntentActivities(Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER), 0)
         .map { it.loadLabel(packageManager).toString() to it.activityInfo.packageName }
 
-    private fun open(name: String): ActionResult {
-        val apps = launcherApps()
+    /** The app of that name, when there is one. */
+    private fun appFor(name: String, apps: List<Pair<String, String>>): Pair<String, String>? {
         val wanted = ScreenRules.words(name).joinToString(" ")
         val key = { app: Pair<String, String> -> ScreenRules.words(app.first).joinToString(" ") }
-        val app = apps.firstOrNull { key(it) == wanted }
+        return apps.firstOrNull { key(it) == wanted }
             ?: apps.firstOrNull { wanted.isNotEmpty() && (key(it).startsWith(wanted) || wanted.startsWith(key(it) + " ")) }
+    }
+
+    fun hasApp(name: String): Boolean = launcherApps().let { apps -> LocalParser.match(name, apps.map { it.first }).size == 1 || appFor(name, apps) != null }
+
+    private fun open(name: String): ActionResult {
+        val apps = launcherApps()
+        val app = appFor(name, apps)
             ?: return ActionResult(false, "\"$name\" yok." + ScreenRules
                 .closest(name, apps.filterNot { ScreenRules.blockedApp(it.second, it.first) }.map { it.first })
                 .let { if (it.isEmpty()) " Kullanıcıya uygulamanın adını sor." else " Benzerleri: " + it.joinToString(", ") })
@@ -413,6 +421,62 @@ class ScreenService : AccessibilityService() {
     /** What was in front when [vocabulary] last looked, which is at the start of every careful hearing. */
     @Volatile var view: ScreenContext.View? = null
         private set
+
+    /**
+     * Sets a switch the way a finger would, in the quick settings. Apps may not do it any other way.
+     * The names come from the panel itself, so its language does not matter. False when it did not work.
+     */
+    fun press(switch: QuickSwitch, on: Boolean): Boolean = try {
+        worker.submit<Boolean> { pressNow(switch, on) }.get(25, TimeUnit.SECONDS)
+    } catch (_: Exception) { false }
+
+    private fun pressNow(switch: QuickSwitch, on: Boolean): Boolean {
+        fun reached() = QuickSwitch.on(Rootless.read(this, switch.table, switch.key)) == on
+        if (reached()) return true
+        if (getSystemService(KeyguardManager::class.java).isKeyguardLocked) return false
+        val label = packageManager.getResourcesForApplication(PANEL).run {
+            getIdentifier(switch.label, "string", PANEL).let { if (it == 0) return false else getString(it) }
+        }
+        if (!performGlobalAction(GLOBAL_ACTION_QUICK_SETTINGS)) return false
+        try {
+            // A press that comes while the panel still moves is refused, so try until one is taken.
+            val tile = { n: AccessibilityNodeInfo -> n.isClickable && (n.contentDescription ?: n.text ?: "").startsWith(label, ignoreCase = true) }
+            if (!within(4000) { panel(tile)?.performAction(AccessibilityNodeInfo.ACTION_CLICK) == true }) return false
+            if (switch.toggle != null) {
+                // The tile opens a small window with the real switch. On older Androids it is the switch itself.
+                val name = "$PANEL:id/${switch.toggle}"
+                within(4000) {
+                    reached() || panel { it.viewIdResourceName == name && it.isEnabled && it.isChecked != on }
+                        ?.performAction(AccessibilityNodeInfo.ACTION_CLICK) == true
+                }
+            }
+            return within(6000) { reached() }
+        } finally {
+            panel { it.viewIdResourceName == "$PANEL:id/done_button" }?.performAction(AccessibilityNodeInfo.ACTION_CLICK)
+            Thread.sleep(300)
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) performGlobalAction(GLOBAL_ACTION_DISMISS_NOTIFICATION_SHADE)
+            else performGlobalAction(GLOBAL_ACTION_BACK)
+        }
+    }
+
+    private fun within(ms: Long, done: () -> Boolean): Boolean {
+        val end = SystemClock.elapsedRealtime() + ms
+        while (true) {
+            if (done()) return true
+            if (SystemClock.elapsedRealtime() >= end) return false
+            Thread.sleep(150)
+        }
+    }
+
+    /** The first thing in the windows of the system panel that fits. */
+    private fun panel(fits: (AccessibilityNodeInfo) -> Boolean): AccessibilityNodeInfo? {
+        fun find(n: AccessibilityNodeInfo, depth: Int): AccessibilityNodeInfo? {
+            if (fits(n)) return n
+            if (depth < 60) for (i in 0 until n.childCount) n.getChild(i)?.let { find(it, depth + 1) }?.let { return it }
+            return null
+        }
+        return windows.firstNotNullOfOrNull { w -> w.root?.takeIf { it.packageName?.toString() == PANEL }?.let { find(it, 0) } }
+    }
 
     /** Does one spoken task and waits for it. */
     fun runTask(task: LocalTask): ActionResult = try {
@@ -466,7 +530,7 @@ class ScreenService : AccessibilityService() {
                 }
             }
             is LocalTask.Search -> search(task.text)
-            is LocalTask.Device, is LocalTask.Run -> ActionResult(false, "Bu bir ekran işlemi değil")
+            is LocalTask.Device, is LocalTask.Run, is LocalTask.Go, is LocalTask.Open, is LocalTask.Dial -> ActionResult(false, "Bu bir ekran işlemi değil")
         }
     }
 
@@ -542,7 +606,7 @@ class ScreenService : AccessibilityService() {
     }
 
     /** A short answer over any app, because the phone has no Turkish voice of its own. */
-    fun say(text: String) = main.post {
+    fun say(text: String, forMs: Long = SAY_MS) = main.post {
         bubble?.let(::hide)
         val view = TextView(this).apply {
             this.text = text.take(200)
@@ -555,7 +619,7 @@ class ScreenService : AccessibilityService() {
         layout.flags = layout.flags or WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE
         if (show(view, layout)) {
             bubble = view
-            main.postDelayed({ if (bubble === view) { hide(view); bubble = null } }, SAY_MS)
+            main.postDelayed({ if (bubble === view) { hide(view); bubble = null } }, forMs)
         }
     }
 

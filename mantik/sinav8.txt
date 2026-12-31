@@ -1,0 +1,100 @@
+teyzemin sesini özledim bir konuşalım|telefon;whatsapp
+kapıcıya haber vermem lazım su akıyor|telefon;mesaj;whatsapp
+hanıma yoldayım diye yazacağım|mesaj;whatsapp
+oğlan askerde görüntülü bakalım bir|whatsapp
+okuldan ileti gelecekti geldi mi|eposta;mesaj;bildirimpaneli
+geçen yaz denizde çekilmiştik ona bakalım|galeri
+nikah resimlerimizi arıyorum|galeri
+gelinliğin fotoğrafını çekip anneme atacağım|kamera;whatsapp
+kelebek kondu şunu bir ölümsüzleştireyim|kamera;videocek
+bebek ilk kez yürüyor çabuk kaydet|videocek;kamera
+suratıma bir bakayım resmimi çek|selfie;kamera
+hastaneye nasıl giderim buradan|yol;harita
+hangi sokaktayım ben şimdi|harita
+nişan salonunu bulamıyoruz|harita;yol
+arabada giderken türkü dinleyelim|muzik;radyo
+evi süpürürken hareketli bir şey açsana|muzik;radyo
+canım sıkıldı izleyecek bir şey bul|video;web.televizyon
+çocuğa çizgi film lazım|video;magaza
+banka programını telefona yüklemem gerek|magaza
+satranç oynamak istiyorum telefonda|magaza
+turist bir şey sordu anlayamadım|ceviri
+ilacın kutusu ingilizce ne diyor|ceviri
+kira kontratım nerede kaldı|dosyalar;indirilenler
+az önce internetten çektiğim belge kayıp|indirilenler;dosyalar
+yarın kaçta dişçideyim|takvim
+annemin yaş günü yirmi mayıs aklımda kalsın|yenietkinlik;takvim
+tamircinin numarası vardı bende|rehber;telefon
+yeni tanıştığım adamın numarasını alayım|yenikisi;rehber
+üç arkadaş hesabı bölüşeceğiz|hesapmak
+yüz lira yüzde yirmi inerse ne eder|hesapmak
+makarna on dakika kaynayacak|sayaclar
+sabah ezanından önce kalkmam şart|alarmlar;alarmac
+kömürlüğe ineceğim göz gözü görmüyor|fener.on
+kanepenin altına küpem kaçtı|fener.on
+sabah oldu telefonun lambası hala yanıyor|fener.off
+mahkeme salonundayım|sessizzil;titresim;rahatsiz.on
+çalarsa titresin yeter|titresim
+iki kere aradılar hiç duymamışım|zilac;v.ac;normalzil
+bir iki saat kimseyle muhatap olmak istemiyorum|rahatsiz.on
+spikerin dediğini işitmiyorum|v.ac
+yan daire duvara vuruyor|v.kis
+güneşin altında ekran ayna gibi|parlak.artir
+yatakta ekran far gibi vuruyor|parlak.azalt;geceisigi.on;karanlik.on
+prospektüsteki gibi ufacık yazılar|yazibuyuk
+harfler koskocaman bir kelime sığıyor|yazikucuk
+akşama kadar dışarıdayım yüzde on kaldı|tasarruf.on
+telefon öyle ağırlaştı ki basıyorum geç açıyor|arkaplan
+yeğenim telefonumu kurcalamasın|kilitle;kilitayar
+bu yazışmayı eşime göstereceğim saklansın|goruntu
+hocanın anlattığını sonra dinleyeceğim|kaydedici
+arkadaki resimden bıktım başka bir şey olsun|duvarkagidisec
+yanımdakinin neti yok benden kullansın|hotspot
+yeni saat aldım telefona tanıtacağım|eslestir;bluetooth.on
+kabinde anons yapıldı kalkıyoruz|ucak.on
+gurbete gidiyorum rubleyi değil doları sorayım|web.dolar
+çeyrek takacağım ne tutar|web.altin
+bu saatte ilaç nereden alınır|web.eczane
+köprü yolu tıkalı mıdır|web.trafik
+akşama ne pişirsem bilemedim|web.tarif
+yarın pikniğe gidiyoruz ıslanır mıyız|web.yarinhava;web.hava
+komşunun kedisi doğurmuş|-
+dün akşam çok geç yattım|-
+bu evin kirası da artmış|-
+kardeşim üniversiteyi bitirdi|-
+annem börek yapmış|-
+otobüs yine geç geldi|-
+patronla aram pek iyi değil|-
+yeğenim araba almış|-
+geçen gün eski mahalleye gittik|-
+fotoğrafta çok güzel çıkmışsın|-
+o filmi ben de sevmiştim|-
+telefonu masanın üstüne koymuştum|-
+abim müzik öğretmeni oldu|-
+mesajı görünce çok sevindim|-
+haritacılık bölümünü kazanmış|-
+biz de öyle düşünmüştük|-
+senin işin gücün yok mu|-
+ışıkları çok güzel süslemişler|-
+hocanın dersi çok sıkıcıydı|-
+çocuk okuldan ağlayarak geldi|-
+ne kadar da büyümüş maşallah|-
+yarın misafir gelecek galiba|-
+markette her şey pahalı|-
+ben sana demedim mi|-
+kahveyi şekersiz içerim|-
+bu koltuk çok rahatmış|-
+dolar yüzünden iflas etti adam|-
+saatim bozuldu tamirciye verdim|-
+uyku tutmadı bütün gece|-
+elektrikçi yarın gelecekmiş|-
+bizim köyde hava çok temiz|-
+adam telefonda bağırıp duruyordu|-
+gözlüğümü evde unuttum yine|-
+maçı kaybettik ne yapalım|-
+pasta çok lezzetli olmuş|-
+kamerayı kardeşime hediye ettim|-
+eskiden mektup yazardık|-
+dayımın numarası değişmiş|-
+sessiz sakin bir yermiş|-
+otuz yıldır burada oturuyoruz|-

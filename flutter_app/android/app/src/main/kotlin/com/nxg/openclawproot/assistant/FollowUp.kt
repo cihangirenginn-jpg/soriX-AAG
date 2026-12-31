@@ -30,7 +30,7 @@ class FollowUp {
             it is LocalTask.Web && Catalog.entries.values.none { e -> e.kind == 'W' && e.run == it.text } ||
                 it is LocalTask.Device && it.command.needsConfirmation ||
                 // "Gecen yaz" and "annemi ara dedim" are everyday words. They must not end up in a text field.
-                it is LocalTask.Type || it is LocalTask.Search ||
+                it is LocalTask.Type || it is LocalTask.Search || it is LocalTask.Dial ||
                 // "Nasilsin" was probably said to somebody else.
                 it is LocalTask.Run && Catalog.entries[it.id]?.kind == 'A'
         }

@@ -17,6 +17,8 @@
 | `Understanding.kt`, `IntentModel.kt` | Rules first, then a small trained model |
 | `Reason.kt`, `NameWatch.kt` | Asks the language model when nothing else understood |
 | `Brain.kt` | Learned phrases and the diary |
+| `Kin.kt` | Whether two sentences say the same, nearly the same or the opposite |
+| `Diary.kt` | Answers "neden yaptın", "neyi anlamadın", "dün ne yaptın" |
 | `ScreenService.kt`, `ScreenContext.kt` | Reads and taps the app in front |
 | `Catalog.kt`, `resources/anlama/komutlar.txt` | The list of commands |
 | `FollowUp.kt` | Going on without the wake word |
@@ -73,10 +75,20 @@ training data. `anlama-tuzak.txt` holds sentences that must not do anything.
 
 `mantik.cpp` runs on the phone as a program of its own. `katman.cpp` trains the final decision on a computer.
 `dersler.txt` holds the lessons: the job, the sentence the assistant understands, and examples. The exams `sinav1.txt` to
-`sinav3.txt` were written before the lessons they test.
+`sinav11.txt` were written before the lessons and results they test. `sinav8.txt` and `sinav10.txt` have been looked at
+since, `sinav9.txt` and `sinav11.txt` have not: only their totals are known. Write a new exam before the next training.
+`EngineMeasure` counts what the user would get for them: rules, model, results and the settings search together.
+
+`sonuclar.txt` says what is different after a job, one line each: name, the sentence the assistant understands, the
+result. A new job needs only such a line. Keep the copy in `resources/anlama/` the same, `Diary.kt` explains with it. A sentence is compared with all results (`fits` in `ortak.h`), and the trained
+layer decides about the jobs it knows and about everyday talk.
+
+At night the same program runs with `-gece` on the phone, see `Night.kt`. It trains the layer once more with the user's
+own phrases and keeps the new one only when `sinav.bin` does not get worse.
 
 1. `mantik/derle.sh` builds the programs. Copy `libmantik.so` into `jniLibs/arm64-v8a`.
-2. `mantik/egit.sh` trains in WSL and prints the exam results. Copy `katman.bin` into `assets/mantik`.
+2. `mantik/egit.sh` trains in WSL and prints the exam results. Copy the `.bin` files and `isler.txt` into
+   `assets/mantik`.
 
 The language model is `Qwen3.5-0.8B-Q4_0.gguf` (507 MB) from
 [unsloth/Qwen3.5-0.8B-GGUF](https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF). The app looks for it in its private

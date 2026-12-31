@@ -1,0 +1,55 @@
+abimle iki çift laf edeyim|telefon;whatsapp
+usta nerede kaldı bir sorayım|telefon;mesaj;whatsapp;rehber
+kızıma iyi geceler yazayım|mesaj;whatsapp
+gurbetteki oğlumu yüz yüze göreyim|whatsapp
+bankadan bir yazı gelmişti ona bakayım|eposta;mesaj
+askerlik fotoğraflarımı torunlara göstereceğim|galeri
+geçen bayram çektiğim kareler duruyor mu|galeri
+en yakın benzinci hangi tarafta|harita;yol
+ormanda yönümü kaybettim|harita
+otogara varmam ne kadar sürer|yol;harita
+şöyle oynak bir şeyler çalsın|muzik;radyo
+kafamı dağıtacak bir şey dinleyeyim|muzik;radyo
+otobüs gelene kadar bir şey izleyeyim|video
+gülmeye ihtiyacım var|video
+belediyenin uygulaması bende yok|magaza
+kızım boyama oyunu istiyor|magaza
+almanca mektup gelmiş ne yazıyor|ceviri
+garson ne dedi hiç anlamadım yabancı|ceviri
+sigorta poliçem telefonda bir yerdeydi|dosyalar;indirilenler
+maçı spikerden dinleyelim|radyo;web.mac
+aklıma güzel bir söz geldi unutmayayım|fikir;kaydedici
+pazartesi doktora gidecek miydim|takvim
+boyacının telefonunu bulayım|rehber
+tavan arasında bir şey arıyorum zifiri|fener.on
+sinemaya girdik telefon ötmesin|sessizzil;titresim;rahatsiz.on
+yazılar karınca gibi|yazibuyuk
+gece okurken gözlerim acıyor|geceisigi.on;parlak.azalt;karanlik.on
+on kilometre yolum var şarj idare etsin|tasarruf.on
+yaşlılar duymuyor biraz yükselt|v.ac
+misafire internet vereceğim telefondan|hotspot
+komşumuz emekli oldu|-
+bugün pazar çok kalabalıktı|-
+dayım yurt dışından döndü|-
+annemle dün konuştuk|-
+arkadaşım bana küstü|-
+düğünde halay çektik|-
+o şarkıyı hiç sevmem|-
+kızım resim dersinden yüz aldı|-
+köyün yolu çok bozuk|-
+postacı bugün gelmedi|-
+fotoğrafçı düğüne geç kaldı|-
+bizim oğlan almanca öğreniyor|-
+haritayı duvara astım|-
+telefonum yere düştü kırılacaktı|-
+radyocu amca vefat etmiş|-
+filmde herkes ağladı|-
+sen kimsin de bana karışıyorsun|-
+abim ustayla kavga etmiş|-
+torunlar bugün gelmedi|-
+mektup yazmak eskidenmiş|-
+gurbet zor be kardeşim|-
+bugün çok güldük valla|-
+çocuklar oyuna dalmış|-
+benzine yine zam geldi diyorlar|-;web.benzin
+otobüste biri bayıldı|-

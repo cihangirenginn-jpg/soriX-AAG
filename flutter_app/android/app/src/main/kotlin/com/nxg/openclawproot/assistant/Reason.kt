@@ -35,6 +35,41 @@ object Reason {
     /** [words] is a sentence our own rules understand. Empty when the model is sure that nothing was wanted. */
     class Idea(val sure: Double, val words: String)
 
+    /**
+     * Everything the program thinks of a sentence. [near] is the sentence of the user that means almost
+     * the same, with what it does. [results] are things whose outcome fits, nobody had to teach these.
+     */
+    class Thought(val sure: Double, val words: String, val near: Pair<Double, String>?, val results: List<Pair<Double, String>>) {
+        /** Half sure is enough when the results say the same: two ways of looking that agree. */
+        val idea get() = if (sure >= SURE) Idea(sure, words) else if (sure >= HALF && results.take(3).any { it.second == words }) Idea(SURE, words) else null
+
+        /** What it would write into the notebook, where nobody asked for a guess. Measured: 95 of 100 are right. */
+        val firm get() = words.takeIf { it.isNotEmpty() && sure >= FIRM } ?: results.firstOrNull()?.takeIf { (words.isNotEmpty() || sure < CHAT) && it.first >= FIRM_FIT }?.second
+
+        /** What is worth a question. Tuned on 156 sentences, then confirmed with 56 others. */
+        fun fitting(heard: Boolean = false): List<String> {
+            val mine = near?.takeIf { it.first >= SAME }?.second
+            val chat = words.isEmpty()
+            val least = when {
+                chat && sure >= CHAT -> return listOfNotNull(mine)
+                chat || heard -> FITS_WELL
+                else -> FITS
+            }
+            val best = results.firstOrNull()?.first ?: 0.0
+            return (listOfNotNull(mine) + results.filter { it.first >= least && it.first >= best - BEHIND }.map { it.second }).distinct()
+        }
+    }
+
+    /** Two sentences that mean the same reach 0.50 to 0.74, unrelated ones never came above 0.42. */
+    private const val SAME = 0.5
+    private const val CHAT = 0.8
+    private const val HALF = 0.3
+    private const val FIRM = 0.6
+    private const val FIRM_FIT = 0.55
+    private const val FITS = 0.4
+    private const val FITS_WELL = 0.45
+    private const val BEHIND = 0.15
+
     private val worker = Executors.newSingleThreadExecutor()
     private val clock = Executors.newSingleThreadScheduledExecutor()
     private var program: Process? = null
@@ -44,21 +79,36 @@ object Reason {
     /** When it may be closed, in the time of [System.nanoTime]. Only touched by [worker]. */
     private var closeAt = 0L
 
-    private fun model(context: Context) = File(context.filesDir, "mantik/model.gguf")
+    fun program(context: Context): String = File(context.applicationInfo.nativeLibraryDir, "libmantik.so").path
+
+    /** The user has taught something or taken it back. A program that is open reads the list again. */
+    fun learned(context: Context) {
+        val app = context.applicationContext
+        worker.execute {
+            try {
+                Mine.write(app, AssistantEngine.brain(app))
+                if (program?.isAlive == true) program!!.outputStream.run { write("\t\n".toByteArray()); flush() }
+            } catch (e: IOException) { Log.w(TAG, "not told", e) }
+        }
+    }
+
+    fun model(context: Context) = File(context.filesDir, "mantik/model.gguf")
 
     fun available(context: Context) = model(context).length() > 0 && File(context.applicationInfo.nativeLibraryDir, "libmantik.so").exists()
 
     /** [done] gets null when it has no idea, or could not run. */
-    fun ask(context: Context, said: String, done: (Idea?) -> Unit) {
+    fun ask(context: Context, said: String, done: (Thought?) -> Unit) {
         val app = context.applicationContext
         worker.execute {
+            // The user comes first. There is no memory for both.
+            Night.stop()
             val began = System.nanoTime()
             // A program that hangs would hold up every later question. Closing it ends the reading below.
             val guard = clock.schedule({ program?.destroyForcibly() }, LIMIT_MS, TimeUnit.MILLISECONDS)
             val idea = try {
                 if (program?.isAlive == true || start(app)) {
                     program!!.outputStream.run { write((clean(said) + "\n").toByteArray()); flush() }
-                    answers!!.readLine()?.let(::idea)
+                    answers!!.readLine()?.let(::thought)
                 } else null
             } catch (e: IOException) {
                 Log.w(TAG, "no answer", e)
@@ -76,6 +126,7 @@ object Reason {
         val app = context.applicationContext
         if (!available(app)) return
         worker.execute {
+            Night.stop()
             val guard = clock.schedule({ program?.destroyForcibly() }, LIMIT_MS, TimeUnit.MILLISECONDS)
             try {
                 if (program?.isAlive != true) start(app)
@@ -110,14 +161,19 @@ object Reason {
 
     fun release() = worker.execute(::stop)
 
+    /** Closes it and waits, because the night school needs the memory. */
+    fun closed() { worker.submit(::stop).get(20, TimeUnit.SECONDS) }
+
+    fun roomy(context: Context) = ActivityManager.MemoryInfo().also { context.getSystemService(ActivityManager::class.java).getMemoryInfo(it) }.availMem >= MEMORY
+
     private fun start(context: Context): Boolean {
         stop()
         val free = ActivityManager.MemoryInfo().also { context.getSystemService(ActivityManager::class.java).getMemoryInfo(it) }.availMem
         if (free < MEMORY) { Log.w(TAG, "too little memory: ${free shr 20} MB"); return false }
-        // The layer belongs to this version of the app, the model stays the same for all of them.
-        val layer = File(context.filesDir, "mantik/katman.bin")
-        context.assets.open("mantik/katman.bin").use { from -> layer.outputStream().use { from.copyTo(it) } }
-        val p = ProcessBuilder(File(context.applicationInfo.nativeLibraryDir, "libmantik.so").path, model(context).path, layer.path, "$THREADS")
+        val layer = Mine.layer(context)
+        Mine.write(context, AssistantEngine.brain(context))
+        val p = ProcessBuilder(program(context), model(context).path, layer.path, Mine.asset(context, "sonuc.bin").path,
+            Mine.list(context).path, Mine.numbers(context).path, "$THREADS")
             .redirectError(File("/dev/null")).start()
         program = p
         answers = p.inputStream.bufferedReader()
@@ -137,10 +193,18 @@ object Reason {
     /** One line, in the small letters it was trained with. */
     fun clean(said: String) = said.lowercase(java.util.Locale("tr")).replace(Regex("[^\\p{L}\\p{N}]+"), " ").trim().take(LONGEST)
 
-    fun idea(line: String): Idea? {
+    fun idea(line: String): Idea? = thought(line)?.idea
+
+    fun thought(line: String): Thought? {
         val part = line.split("\t")
         val sure = part[0].toDoubleOrNull() ?: return null
-        if (part.size != 3 || sure < SURE) return null
-        return Idea(sure, part[2].trim())
+        if (part.size < 3 || part.size % 3 != 0) return null
+        var near: Pair<Double, String>? = null
+        val results = mutableListOf<Pair<Double, String>>()
+        for (i in 3 until part.size step 3) {
+            val alike = part[i + 1].toDoubleOrNull() ?: return null
+            if (part[i] == "H") near = alike to part[i + 2] else results += alike to part[i + 2].trim()
+        }
+        return Thought(sure, part[2].trim(), near, results)
     }
 }

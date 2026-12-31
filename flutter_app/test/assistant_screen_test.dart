@@ -25,6 +25,10 @@ void main() {
   }
 
   Future<void> openSettings(WidgetTester tester) async {
+    // Tall enough to show every row of the list at once.
+    tester.view.physicalSize = const Size(1200, 4200);
+    addTearDown(tester.view.reset);
+    await tester.pumpAndSettle();
     await tester.tap(find.byTooltip('Ayarlar'));
     await tester.pumpAndSettle();
   }

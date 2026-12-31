@@ -12,6 +12,74 @@ class AssistantLogEntry {
       [this.syllables = '']);
 }
 
+/// Something the assistant noticed about its user.
+class NotebookEntry {
+  final String id;
+  final String text;
+  final bool right;
+
+  /// It may be done without asking, and whether the user wants that.
+  final bool canAlone;
+  final bool alone;
+
+  NotebookEntry.fromMap(Map<dynamic, dynamic> map)
+      : id = map['id'] as String,
+        text = map['text'] as String,
+        right = map['right'] as bool? ?? false,
+        canAlone = map['canAlone'] as bool? ?? false,
+        alone = map['alone'] as bool? ?? false;
+}
+
+/// How the last night went. [exam] is the number of questions, 0 when nothing was trained.
+class NightReport {
+  final DateTime? at;
+  final Duration took;
+  final int lessons, exam, before, after;
+  final bool better;
+
+  NightReport.fromMap(Map<dynamic, dynamic> map)
+      : at = map['an'] == null
+            ? null
+            : DateTime.fromMillisecondsSinceEpoch((map['an'] as num).toInt()),
+        took = Duration(milliseconds: (map['sure'] as num? ?? 0).toInt()),
+        lessons = (map['sozler'] as num? ?? 0).toInt(),
+        exam = (map['sinav'] as num? ?? 0).toInt(),
+        before = (map['eski'] as num? ?? 0).toInt(),
+        after = (map['simdi'] as num? ?? 0).toInt(),
+        better = map['yeni'] as bool? ?? false;
+}
+
+class Notebook {
+  final List<NotebookEntry> entries;
+  final int events;
+  final bool watching, mayWrite, canThink;
+  final NightReport report;
+
+  Notebook.fromMap(Map<dynamic, dynamic> map)
+      : entries = [
+          for (final e in map['entries'] as List? ?? const [])
+            NotebookEntry.fromMap(e as Map),
+        ],
+        events = (map['events'] as num? ?? 0).toInt(),
+        watching = map['watching'] as bool? ?? false,
+        mayWrite = map['mayWrite'] as bool? ?? false,
+        canThink = map['canThink'] as bool? ?? false,
+        report = NightReport.fromMap(map['report'] as Map? ?? const {});
+}
+
+/// One kind of data. [level] is 0 for off, 1 for reading and 2 for writing too.
+class AccessRow {
+  final String id;
+  final int level, most;
+  final bool granted;
+
+  AccessRow.fromMap(Map<dynamic, dynamic> map)
+      : id = map['id'] as String,
+        level = map['level'] as int,
+        most = map['most'] as int,
+        granted = map['granted'] as bool;
+}
+
 /// Snapshot of the native assistant. The logic lives in Kotlin so that it keeps
 /// working when the Flutter UI is gone; this side only displays it.
 class AssistantState {
@@ -25,6 +93,12 @@ class AssistantState {
 
   /// The language model is working out what was meant.
   final bool thinking;
+
+  /// The night school is at work.
+  final bool night;
+
+  /// The user came from the question of the morning and wants to see the notebook.
+  final bool notebook;
   final String pending;
 
   /// Gemini conversation: off, connecting, live or working.
@@ -62,6 +136,8 @@ class AssistantState {
     this.syllables = '',
     this.armed = false,
     this.thinking = false,
+    this.night = false,
+    this.notebook = false,
     this.pending = '',
     this.chat = 'off',
     this.speaking = false,
@@ -89,6 +165,8 @@ class AssistantState {
         syllables: map['syllables'] as String? ?? '',
         armed: map['armed'] as bool? ?? false,
         thinking: map['thinking'] as bool? ?? false,
+        night: map['night'] as bool? ?? false,
+        notebook: map['notebook'] as bool? ?? false,
         pending: map['pending'] as String? ?? '',
         chat: map['chat'] as String? ?? 'off',
         speaking: map['speaking'] as bool? ?? false,
@@ -157,6 +235,35 @@ class AssistantService {
   /// Forgets a learned sentence. False when it was already gone.
   static Future<bool> unlearn(String said) async =>
       await _channel.invokeMethod<bool>('unlearn', {'said': said}) ?? false;
+
+  static Future<Notebook> _notebook(String method, [Object? arguments]) async =>
+      Notebook.fromMap(await _channel.invokeMethod<Map<dynamic, dynamic>>(
+              method, arguments) ??
+          const {});
+  static Future<Notebook> notebook() => _notebook('notebook');
+  static Future<Notebook> answerEntry(String id, {required bool right}) =>
+      _notebook('answerEntry', {'id': id, 'right': right});
+  static Future<Notebook> aloneEntry(String id, {required bool on}) =>
+      _notebook('aloneEntry', {'id': id, 'on': on});
+  static Future<Notebook> clearNotebook() => _notebook('clearNotebook');
+  static Future<void> notebookShown() => _channel.invokeMethod('notebookShown');
+  static Future<void> thinkNow() => _channel.invokeMethod('thinkNow');
+
+  static Future<List<AccessRow>> _rows(String method,
+          [Object? arguments]) async =>
+      [
+        for (final e
+            in await _channel.invokeMethod<List<dynamic>>(method, arguments) ??
+                const [])
+          AccessRow.fromMap(e as Map),
+      ];
+  static Future<List<AccessRow>> access() => _rows('access');
+  static Future<List<AccessRow>> setAccess(String id, int level) =>
+      _rows('setAccess', {'id': id, 'level': level});
+
+  /// Opens the page where Android asks for access to the usage of apps.
+  static Future<void> usagePage() => _channel.invokeMethod('usagePage');
+
   static Future<void> setLanguage(String code) =>
       _channel.invokeMethod('setLanguage', {'code': code});
   static Future<void> checkRoot() => _channel.invokeMethod('checkRoot');

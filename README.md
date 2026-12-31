@@ -28,6 +28,7 @@ give a command, and the phone does it. No server, no subscription, no computer.
 | Say it indirectly | "Merdivenlerde ışık yanmıyor" | "The stairs are dark": it asks whether you want the flashlight |
 | Teach it | "Yolumu göremiyorum deyince feneri aç" | When I say I cannot see my way, turn on the flashlight |
 | Correct it | "Yanlış" | "Wrong", then say what you wanted |
+| Ask why | "Neden yaptın" | "Why did you do that?" |
 
 There are 326 built-in commands. For 15 seconds after an answer you can go on without saying "Asistan".
 
@@ -39,15 +40,30 @@ flowchart LR
   wake --> ear[seda v0.2<br>writes the command]
   ear --> rules[Rules and a small<br>intent model]
   rules -->|understood| act[Phone action]
-  rules -->|not understood| qwen[Qwen3.5 0.8B<br>suggests a known job]
+  rules -->|not understood| qwen[Qwen3.5 0.8B suggests a known job<br>and the phone's settings are searched]
   qwen --> ask[Asks you first]
+  learn --> night[Night school<br>while charging]
+  night --> qwen
   ask -->|yes| act
   ask -->|yes| learn[Learned phrases]
   learn --> rules
 ```
 
-The language model never acts on its own. It can only pick one of 102 known jobs, and it always asks first. In a blind
-test of 54 indirect sentences the assistant picked the right one 46 times with the model on the phone.
+The language model never acts on its own. It can only pick from known jobs, and it always asks first. It has two ways to
+find one: a small trained layer for sentences like those in its lessons, and a comparison with what each job changes
+("a dark place becomes bright"), which needs no lessons at all. In three tests we wrote ourselves, the right job was offered
+for 154 of 175 requests, and 15 of 118 sentences of everyday talk led to a needless question. So it does get things wrong,
+which is why it asks.
+
+## It gets to know you
+
+- **Night school.** While the phone charges and is not in use, it trains its layer with the phrases you taught it. On the
+  test phone this took six to ten minutes. A new state that does worse in the old exam is thrown away.
+- **Notebook.** It counts what you do again and again and writes it down: "Every day around 23.30 you lower the
+  brightness. Seen 6 times, not sure yet." You approve, deny or delete every line. The counting is plain code, so the
+  language model cannot make things up about you.
+- **What it may see.** App usage, brightness and volume, charger and headphones, contacts and calendar each have their own
+  switch, off at first. Messages, the screen, sounds, notifications and your location are never recorded.
 
 | Part | Technology |
 |---|---|
@@ -69,8 +85,9 @@ You need an arm64 phone with Android 10 or later.
 Good to know:
 
 - It has only been tested on one phone: a rooted Xiaomi Mi 9 Lite with LineageOS 22.2 (Android 15).
-- Without root some commands do not work, such as Wi-Fi, brightness and power. After a restart you get a notification to
-  tap instead of an automatic start.
+- Root is optional. Without it, turn on **Screen control** for Wi-Fi, Bluetooth, airplane mode, opening apps and listening
+  in the background. Brightness and the silent mode ask for a permission of their own.
+- Some commands still need root, such as mobile data, location, restarting and switching off.
 - **Screen control** is an accessibility service. It can read and tap the open app, so turn it on only if you want that.
 - The language model (507 MB) is not in the APK. Everything else works without it. See
   [how to add it](docs/development.md#reasoning-engine). For now that needs root.
@@ -83,12 +100,13 @@ Good to know:
 - Searches such as "Dolar kaç lira" open the browser.
 - Free conversation with Google Gemini is optional, off by default and needs your own key. During such a chat your voice
   goes to Google. **Work on the phone only** switches it off completely.
-- Learned phrases and the diary of actions stay on the phone. Text that looks like a password or a number is not stored.
+- Learned phrases, the notebook and the diary of actions stay on the phone. Text that looks like a password or a number is not stored.
 - It asks before it deletes, sends or buys something.
 
 ## Known limits
 
 - It still mishears some words from a distance and in noise.
+- Much of what is new in 1.7.0 was tried on the phone by typing, not yet by voice.
 - Listening all night used about 1.8 percent of the battery per hour on the test phone, measured with version 1.0.0 or
   earlier.
 

@@ -1,0 +1,97 @@
+fener.on|feneri aç|karanlık bir yer aydınlanır, kişi önünü görür
+fener.off|feneri kapat|telefonun ışığı söner, boşuna yanmaz
+zilac|zil sesini aç|telefon çalınca duyulur, aramalar kaçmaz
+sessizzil|zili sessize al|telefon çalınca ses çıkmaz, ortam bozulmaz
+titresim|telefonu titreşime al|arama gelince ses çıkmaz ama telefon titrer
+rahatsiz.on|rahatsız etme modunu aç|arama ve bildirimler kişiyi rahatsız etmez
+v.ac|sesi aç|çalan şey daha yüksek duyulur
+v.kis|sesi kıs|çalan şey daha az gürültü yapar
+parlak.artir|parlaklığı artır|ekran aydınlıkta rahat görünür
+parlak.azalt|parlaklığı azalt|ekran göz yormaz
+geceisigi.on|gece ışığını aç|ekran sararır, gece göz yormaz
+yazibuyuk|yazıları büyüt|küçük yazılar rahat okunur
+tasarruf.on|pil tasarrufunu aç|azalan şarj daha uzun dayanır
+arkaplan|arka planı temizle|yavaşlayan telefon hızlanır
+kilitle|ekranı kilitle|başkası telefona dokunamaz
+kilitayar|kilit ekranı ayarlarını aç|şifresiz kimse telefona giremez
+goruntu|ekran görüntüsü al|ekrandaki şey resim olarak saklanır, gönderilebilir
+kaydedici|ses kaydediciyi aç|konuşulan şey kaydedilir, sonra dinlenir
+fikir|ses kaydediciyi aç|akla gelen şey sesle not edilir, unutulmaz
+duvarkagidisec|duvar kağıdını değiştir|ekranın arkasında istenen resim durur
+bildirimpaneli|bildirimleri göster|kimin ne yazdığı görülür
+hotspot|hotspot ayarlarını aç|başka telefonlar bu telefonun internetini kullanır
+eslestir|yeni cihaz eşleştir|yeni alınan kulaklık telefona tanıtılır
+alarmlar|alarmları göster|telefon istenen saatte kişiyi uyandırır
+sayaclar|sayaçları göster|süre dolunca telefon haber verir
+hesapmak|hesap makinesini aç|sayılar toplanır, yüzde hesaplanır
+yenietkinlik|etkinlik ekle|önemli bir gün unutulmaz
+takvim|takvimi aç|hangi günün dolu, hangisinin boş olduğu görülür
+yenikisi|yeni kişi ekle|birinin telefon numarası kaydedilir
+rehber|rehberi aç|kayıtlı birinin numarası bulunur
+telefon|telefon uygulamasını aç|kişi bir yakınını arayıp onunla konuşur
+mesaj|mesajları aç|birine kısa bir haber yazılıp gönderilir
+whatsapp|whatsapp aç|arkadaşlarla yazışılır, görüşülür
+eposta|e-posta uygulamasını aç|gelen mailler okunur
+kamera|kamerayı aç|görülen şeyin fotoğrafı çekilir
+selfie|selfie çek|kişi kendi fotoğrafını çeker
+videocek|video çek|hareketli bir an kaydedilir
+galeri|galeriyi aç|eskiden çekilen resimlere bakılır
+harita|haritayı aç|kişi nerede olduğunu ve yolu görür
+yol|yol tarifi al|kişi gideceği yere nasıl varacağını öğrenir
+muzik|müziği aç|kişi istediği şarkıyı dinler
+video|komik video izle|kişi eğlenceli bir şeyler izler
+magaza|uygulama mağazasını aç|telefona yeni oyun ya da uygulama yüklenir
+ceviri|çeviri yap|yabancı bir sözün anlamı öğrenilir
+dosyalar|dosyaları aç|telefondaki belgeler bulunur
+indirilenler|indirilenleri aç|internetten inen dosya bulunur
+radyo|radyoyu aç|canlı radyo yayını dinlenir
+web.hava|hava nasıl|kişi bugün yağmur mu güneş mi olacağını öğrenir
+web.yarinhava|yarın hava nasıl|yarın yağmur yağıp yağmayacağı öğrenilir
+web.altin|altın kaç lira|çeyrek altının kaç lira olduğu öğrenilir
+web.eczane|nöbetçi eczane nerede|gece ilaç alınacak yer bulunur
+web.trafik|trafik nasıl|yolların açık mı tıkalı mı olduğu görülür
+web.haber|son haberler|dünyada ne olduğu öğrenilir
+web.restoran|yakındaki restoranlar|yemek yenecek yer bulunur
+web.tarif|yemek tarifi|bir yemeğin nasıl yapıldığı öğrenilir
+web.televizyon|televizyonda ne var|akşam hangi dizinin olduğu öğrenilir
+fener.on|feneri aç|karanlıkta düşen eşya bulunur, basamak görülür
+sessizzil|zili sessize al|derste, sinemada, camide telefon çalmaz, kimse uyanmaz
+rahatsiz.on|rahatsız etme modunu aç|kişi bir süre kimseyle uğraşmadan dinlenir
+v.ac|sesi aç|videodaki konuşma duyulmuyorsa duyulur
+v.kis|sesi kıs|uyuyan bebek uyanmaz, komşu şikayet etmez
+parlak.artir|parlaklığı artır|güneşte ekran seçilir
+tasarruf.on|pil tasarrufunu aç|priz yokken telefon akşama kadar kapanmaz
+arkaplan|arka planı temizle|kasan, donan, takılan telefon düzelir
+kilitle|ekranı kilitle|çocuk telefonla oynayamaz
+kilitayar|kilit ekranı ayarlarını aç|biri telefonu karıştırmasın diye şifre konur
+goruntu|ekran görüntüsü al|ekranda görünen yazı başkasına gösterilir
+kaydedici|ses kaydediciyi aç|toplantıda, derste konuşulanlar kaçmaz, sonra dinlenir
+bildirimpaneli|bildirimleri göster|yeni mesaj gelip gelmediği anlaşılır
+hotspot|hotspot ayarlarını aç|yandaki kişinin interneti yoksa buradan bağlanır
+alarmlar|alarmları göster|kişi sabah erken kalkar, geç kalmaz
+sayaclar|sayaçları göster|ocaktaki yemek yanmaz, fırındaki kek vaktinde çıkar
+hesapmak|hesap makinesini aç|hesap kişi başı bölünür, indirim bulunur
+yenietkinlik|etkinlik ekle|doğum günü, randevu, sınav tarihi bir yere yazılır
+takvim|takvimi aç|randevunun hangi gün olduğu öğrenilir
+rehber|rehberi aç|ustanın, tanıdığın numarası bulunur
+telefon|telefon uygulamasını aç|annesinin, dostunun sesini duyar, hal hatır sorar
+telefon|telefon uygulamasını aç|birine telefon edilir
+mesaj|mesajları aç|geç kalacağı karşıdakine bildirilir
+whatsapp|whatsapp aç|uzaktaki kişinin yüzü görüntülü görülür
+eposta|e-posta uygulamasını aç|iş yerinden, okuldan gelen yazı okunur
+kamera|kamerayı aç|güzel bir manzara, bir an ölümsüzleşir
+videocek|video çek|çocuğun oyunu, dansı, ilk adımı filme alınır
+galeri|galeriyi aç|çocukluk, tatil, düğün resimleri başkasına gösterilir
+harita|haritayı aç|durak, park, benzinlik gibi yakındaki yer bulunur
+harita|haritayı aç|kaybolan kişi yerini öğrenir
+yol|yol tarifi al|oraya kaç dakikada, hangi yoldan gidileceği öğrenilir
+muzik|müziği aç|ortam şenlenir, kişi oynar, neşelenir
+video|komik video izle|canı sıkılan, bekleyen kişinin vakti geçer
+magaza|uygulama mağazasını aç|çocuk yeni bir oyun oynar
+ceviri|çeviri yap|ingilizce, almanca, arapça yazı türkçe olur
+dosyalar|dosyaları aç|kaydedilen evrak, sözleşme, ödev bulunur
+radyo|radyoyu aç|maç anlatımı, spiker dinlenir
+web.trafik|trafik nasıl|yola çıkmadan sıkışıklık öğrenilir
+web.haber|son haberler|ülkede, gündemde neler olduğu bilinir
+web.restoran|yakındaki restoranlar|karnı acıkan kişi yemek yiyecek yer bulur
+web.tarif|yemek tarifi|akşama ne pişirileceği, malzemesi öğrenilir

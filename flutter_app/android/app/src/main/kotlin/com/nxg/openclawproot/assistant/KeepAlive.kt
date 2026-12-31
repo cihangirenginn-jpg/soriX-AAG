@@ -29,8 +29,9 @@ object StartLimit {
 
 /**
  * Brings listening back after a reboot, an update or a crash, but only if the user had
- * turned it on. Android forbids opening the microphone from the background, so the service
- * is started through root. Without root the user gets a notification to tap instead.
+ * turned it on. Android forbids opening the microphone from the background, except to an app with
+ * a running accessibility service. Without that the service is started through root, and without
+ * root the user gets a notification to tap instead.
  */
 object KeepAlive {
     private const val TAG = "KeepAlive"
@@ -72,22 +73,29 @@ object KeepAlive {
         ListenLog.event(context, if (starts == null) "vazgecildi:$reason" else "otomatik:$reason")
         if (starts == null) { retryLater(context); notice(context); return }
         prefs(context).edit().putString(STARTS, starts.joinToString(",")).commit()
-        if (launch(context)) repeat(50) { if (VoiceService.alive) return; Thread.sleep(100) }
+        for (launch in listOf(::plainly, ::throughRoot)) {
+            if (launch(context)) repeat(50) { if (VoiceService.alive) return; Thread.sleep(100) }
+        }
         retryLater(context)
         notice(context)
     }
 
-    private fun launch(context: Context) = RootShell.run(
+    private fun plainly(context: Context): Boolean = ScreenService.enabled && try {
+        context.startForegroundService(Intent(context, VoiceService::class.java)) != null
+    } catch (_: RuntimeException) { false }
+
+    private fun throughRoot(context: Context): Boolean = RootShell.run(
         "am start-foreground-service -n ${context.packageName}/${VoiceService::class.java.name}"
     ).first == 0
 
     /**
-     * Android gives a background service only silence. Starting it once more through root
-     * renews its right to the microphone. Returns at once.
+     * Android gives a background service only silence. Starting it once more
+     * renews its right to the microphone. Nobody tells us which way helped, so both are used.
+     * Returns at once.
      */
     fun renewMicrophone(context: Context) {
         val app = context.applicationContext
-        worker.execute { if (wanted(app)) launch(app) }
+        worker.execute { if (wanted(app)) { plainly(app); throughRoot(app) } }
     }
 
     /** One bad quarter of an hour must not end listening for the whole night. */

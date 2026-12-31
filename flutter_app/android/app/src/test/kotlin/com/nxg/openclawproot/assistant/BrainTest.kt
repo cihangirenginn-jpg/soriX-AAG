@@ -100,4 +100,16 @@ class BrainTest {
         assertEquals(1, lessons.readLines().size)
         assertEquals("feneri aç", brain().recall("yolumu göremiyorum")?.means)
     }
+
+    /** Turning the diary off also deletes it. Lessons stay. */
+    @Test fun aDiaryThatIsNotWantedIsGone() {
+        val b = brain()
+        b.teach("yolumu göremiyorum", "feneri aç")
+        b.record("kömürlük çok kasvetli oldu", "Anlayamadım", false)
+        assertEquals(1, b.unsolved().size)
+        b.clearDiary()
+        assertEquals(0, b.unsolved().size)
+        assertEquals(0, brain().unsolved().size)
+        assertEquals(1, brain().all().size)
+    }
 }

@@ -18,9 +18,15 @@ object AssistantEngine {
     private const val REMEMBER_MS = 60000L
     /** Longer than usual: we speak the question first. */
     private const val ANSWER_MS = 13000L
+    /** Three names have to be read out and thought about first. */
+    private const val CHOOSE_MS = 22000L
+    private const val CLEAR_ALIKE = 0.75
     private const val MAX_LOG = 50
     private const val SHOW_MS = 6000L
+    private const val MOST_TRIES = 2
     private const val WAKE_MS = 10000L
+    /** It was heard well, but was no request: "bugün çok yoruldum". */
+    const val NOTHING_TO_DO = "Seni duydum ama bunun için yapabileceğim bir iş bulamadım"
     const val NOT_UNDERSTOOD = "Bunu yapamıyorum ya da yanlış duydum"
     private val CANCEL = setOf("iptal", "hayir")
 
@@ -31,8 +37,7 @@ object AssistantEngine {
     /** After an answer the next command needs no wake word. */
     val followUp = FollowUp()
     /** What we asked "... mi dedin?" about. */
-    private var guessed: List<LocalTask> = emptyList()
-    private var guessedText = ""
+    private var guessed: List<Choice> = emptyList()
     private var guessedAt = 0L
     /** The user's own words for it. Learned with their "evet". */
     private var guessedSaid = ""
@@ -44,6 +49,13 @@ object AssistantEngine {
     /** We asked what this should have meant. The next command is the answer. */
     private var teaching = ""
     private var teachingAt = 0L
+    /** How often something else failed since we asked. After that the talk has moved on. */
+    private var tries = 0
+    /** This was not understood. What works right after it is perhaps the same wish in other words. */
+    private var missed = ""
+    private var missedAt = 0L
+    /** The answer to our question was not clear, and we have said so once. */
+    private var askedAgain = false
     private var pending: List<Command> = emptyList()
     private var pendingText = ""
     private var pendingUntil = 0L
@@ -96,6 +108,8 @@ object AssistantEngine {
             "language" to language,
             "notes" to notes,
             "lessons" to lessons,
+            "night" to Night.working,
+            "notebook" to notebook,
             "armed" to (now < armedUntil || followUp.isOpen(now)),
             "pending" to if (pending.isNotEmpty() && now < pendingUntil) pendingText else "",
             "log" to log.toList()
@@ -105,6 +119,13 @@ object AssistantEngine {
     /** What was heard, only in test builds: a normal build never writes down what was said in the room. */
     fun trace(context: Context, line: () -> String) {
         if (context.applicationInfo.flags and android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE != 0) android.util.Log.i("Heard", line())
+    }
+
+    /** The user tapped our question, so the screen should show the notebook. */
+    private var notebook = false
+    fun showNotebook(value: Boolean) {
+        synchronized(this) { notebook = value }
+        publish()
     }
 
     fun publish() = main.post { listener?.invoke(snapshot()) }
@@ -157,7 +178,8 @@ object AssistantEngine {
     fun refreshMemory(context: Context) {
         val all = Conversation.memory(context).all()
         val learned = brain(context).all().map { mapOf("said" to it.said, "means" to it.means) }
-        synchronized(this) { notes = all; lessons = learned }
+        val changed = synchronized(this) { (lessons != learned).also { notes = all; lessons = learned } }
+        if (changed) Reason.learned(context)
         publish()
     }
 
@@ -165,14 +187,43 @@ object AssistantEngine {
         brain ?: synchronized(this) { brain ?: Brain(java.io.File(context.applicationContext.filesDir, "beyin")).also { brain = it } }
 
     /** Adds to the list on the screen and to the diary. Texts for other apps are not ours to keep. */
-    private fun note(shown: String, reply: String, ok: Boolean, steps: List<LocalTask> = emptyList(), work: Boolean = true) {
+    private fun note(shown: String, reply: String, ok: Boolean, steps: List<LocalTask> = emptyList(), work: Boolean = true, ours: Boolean = false, keep: Boolean = true, because: Because = Because(Why.UNKNOWN)) {
         add(shown, reply, ok)
-        val foreign = steps.any { it is LocalTask.Type || it is LocalTask.Search || it is LocalTask.Web }
-        brain?.record(if (foreign) "(yazı)" else shown, if (foreign) "Yazı işi yapıldı" else reply, ok, work)
+        if (!diary || !keep) return
+        val foreign = steps.any { it is LocalTask.Type || it is LocalTask.Search || it is LocalTask.Web || it is LocalTask.Dial }
+        brain?.record(if (foreign) "(yazı)" else shown, if (foreign) "Yazı işi yapıldı" else reply, ok, work, ours, if (foreign) Because(Why.UNKNOWN) else because)
     }
 
-    private fun tell(context: Context, shown: String, message: String, listen: Boolean) {
-        note(shown, message, true, work = false)
+    /** Whether the user lets us keep a diary of the commands. */
+    @Volatile private var diary = true
+    fun refreshAccess(context: Context) { diary = Access.may(context, Source.COMMANDS) }
+
+    private val writer = Executors.newSingleThreadExecutor()
+    /** Small things for the disk that nobody waits for. */
+    fun quietly(work: () -> Unit) = writer.execute { try { work() } catch (e: RuntimeException) { android.util.Log.w("Quietly", e) } }
+
+    /** A command that worked is something the user does, and may become a habit. */
+    private fun trail(context: Context, steps: List<LocalTask>) {
+        val step = steps.singleOrNull() ?: return
+        if (diary && FollowUp.allows(steps)) quietly { Mine.name(context, step)?.let { Watch.trail(context).add(listOf(Seen(System.currentTimeMillis(), "is:$it"))) } }
+    }
+
+    /** Does what the user has approved to be done alone. Without a sound, it may be in the middle of the night. */
+    fun habit(context: Context, e: Notebook.Entry) {
+        val steps = Brain.steps(e.does)
+        if (!Notebook.harmless(e.does) || Conversation.inCall(context)) return
+        worker.execute {
+            Watch.ours()
+            val results = steps.map { if (it is LocalTask.Device) DeviceActions(context).execute(it.command) else CatalogActions(context).run((it as LocalTask.Run).id) }
+            val text = results.joinToString(", ") { it.message }
+            note("Alışkanlığın: ${e.does}", text, results.all { it.ok }, because = Because(Why.HABIT, e.does))
+            if (!uiVisible) ScreenService.instance?.say("Alışkanlığın: $text")
+        }
+    }
+
+    /** [keep] is false for what belongs to the user's calendar: it is said and shown, but not written down. */
+    private fun tell(context: Context, shown: String, message: String, listen: Boolean, keep: Boolean = true) {
+        note(shown, message, true, work = false, keep = keep)
         if (!uiVisible) ScreenService.instance?.say(message)
         Speaker.say(context, message)
         if (listen) listenOn(context)
@@ -182,11 +233,12 @@ object AssistantEngine {
     private fun fromNotes(context: Context, said: String, shown: String, talk: Boolean): Boolean {
         if (said.isBlank()) return false
         val brain = brain(context)
+        if (corrected(context, said, talk)) return true
         if (Brain.denies(said)) {
             val wrong = synchronized(this) { done?.takeIf { SystemClock.elapsedRealtime() - it.at < REMEMBER_MS }.also { done = null } } ?: return false
             brain.wrong(wrong.said, wrong.means)
             refreshMemory(context)
-            synchronized(this) { teaching = wrong.said; teachingAt = SystemClock.elapsedRealtime() }
+            wonder(wrong.said)
             tell(context, shown, "Yanlış anladım, not ettim. Ne yapmamı istemiştin?", false)
             if (talk) arm(ANSWER_MS)
             return true
@@ -197,49 +249,130 @@ object AssistantEngine {
             tell(context, shown, problem ?: "Öğrendim. \"$words\" deyince: $means", talk)
             return true
         }
-        brain.answer(said)?.let { tell(context, shown, it, talk); return true }
-        val known = brain.recall(said) ?: return false
+        if (Diary.kind(said) != null && !diary) { tell(context, shown, "Komut günlüğü kapalı, bu yüzden hatırlamıyorum", talk); return true }
+        brain.puzzle(said)?.let { open ->
+            wonder(open)
+            tell(context, shown, brain.answer(said)!!, false)
+            if (talk) arm(ANSWER_MS)
+            return true
+        }
+        (brain.answer(said) ?: Watch.notebook(context).answer(said))?.let { synchronized(this) { teaching = "" }; tell(context, shown, it, talk); return true }
+        if (Agenda.day(said) != null) {
+            worker.execute { Agenda.answer(context, said)?.let { answer -> main.post { tell(context, shown, answer, talk, keep = false) } } }
+            return true
+        }
+        People.wanted(said)?.takeIf { Access.may(context, Source.CONTACTS) }?.let { name ->
+            val person = People.find(context, name) ?: return@let
+            question(context, said, "${person.first} kişisini ara", listOf(LocalTask.Dial(person.first, person.second)), "istedin")
+            return true
+        }
+        val exact = brain.recall(said)
+        val known = exact ?: brain.same(said) ?: return false
         val steps = Brain.steps(known.means)
         if (steps.isEmpty()) return false
-        runLocal(context, steps, shown, talk, means = known.means, said = said)
+        runLocal(context, steps, shown, talk, means = known.means, said = said, because = if (exact != null) Because(Why.LESSON, known.means) else Because(Why.SAME, known.means, known.said))
         return true
     }
 
+    /** The next command says what [said] should have meant. */
+    @Synchronized private fun wonder(said: String) { teaching = said; teachingAt = SystemClock.elapsedRealtime(); tries = 0 }
+
+    /** "Hayır, sesi kıs": the no and what was wanted instead in one breath. */
+    private fun corrected(context: Context, said: String, talk: Boolean): Boolean {
+        val instead = Brain.correction(said) ?: return false
+        val brain = brain(context)
+        val now = SystemClock.elapsedRealtime()
+        val (choices, words, wrong) = synchronized(this) { Triple(if (now - guessedAt < CONFIRM_MS) guessed else emptyList(), guessedSaid, done?.takeIf { now - it.at < REMEMBER_MS }) }
+        if (choices.isEmpty() && wrong == null) return false
+        if (understand(instead).steps.isEmpty() && brain.recall(instead) == null && brain.same(instead) == null) return false
+        synchronized(this) { guessed = emptyList(); done = null }
+        if (choices.isNotEmpty()) deny(context, choices, words) else { brain.wrong(wrong!!.said, wrong.means); wonder(wrong.said) }
+        refreshMemory(context)
+        submit(context, instead, instead, talk)
+        return true
+    }
+
+    /** None of [choices] was meant by [words]. */
+    private fun deny(context: Context, choices: List<Choice>, words: String) {
+        val known = Brain.known(words)
+        if (words.isNotEmpty()) {
+            for (c in choices) if (c.steps.none { it is LocalTask.Dial }) brain(context).wrong(words, c.means.takeUnless { known })
+            if (!known) wonder(words)
+        }
+        note(choices.joinToString(", ") { it.shown }, "Tamam, yapmadım", true, choices.flatMap { it.steps }, work = false, because = Because(Why.DENIED))
+    }
+
     /** Asks before doing. "Evet" does it and is remembered, "hayir" is remembered too. */
-    private fun question(context: Context, said: String, perhaps: String, steps: List<LocalTask>, verb: String = "dedin") {
-        synchronized(this) { guessed = steps; guessedText = perhaps; guessedSaid = said; guessedAt = SystemClock.elapsedRealtime() }
-        note(said, "\"$perhaps\" mı $verb?", true, work = false)
+    private fun question(context: Context, said: String, perhaps: String, steps: List<LocalTask>, verb: String = "dedin", means: String = perhaps) {
+        synchronized(this) { guessed = listOf(Choice(perhaps, means, steps)); guessedSaid = said; guessedAt = SystemClock.elapsedRealtime(); askedAgain = false }
+        note(said, "\"$perhaps\" mı $verb?", true, steps, work = false, ours = true, because = Because(Why.ASKED, perhaps))
         if (!uiVisible) ScreenService.instance?.say("\"$perhaps\" mı $verb?")
         Speaker.say(context, "$perhaps, bunu mu $verb?")
         arm(ANSWER_MS)
     }
 
+    /** Asks which of several is meant. "Iki", its name, or "hicbiri" answers it. */
+    private fun choose(context: Context, said: String, choices: List<Choice>) {
+        choices.singleOrNull()?.let { return question(context, said, it.shown, it.steps, "istedin", it.means) }
+        synchronized(this) { guessed = choices; guessedSaid = said; guessedAt = SystemClock.elapsedRealtime(); askedAgain = false }
+        note(said, "Hangisi?\n" + Places.list(choices), true, work = false, ours = true, because = Because(Why.ASKED, choices[0].shown))
+        if (!uiVisible) ScreenService.instance?.say("Hangisi?\n" + Places.list(choices), CHOOSE_MS)
+        Speaker.say(context, Places.question(choices))
+        arm(CHOOSE_MS)
+    }
+
+    /** Our name was heard: what the phone has to offer may be needed in a moment. */
+    fun warm(context: Context) {
+        val app = context.applicationContext
+        worker.execute { Places.of(app) }
+    }
+
+    private fun noApp(name: String) = "\"$name\" adında bir uygulama bulamadım"
+
+    /** Whether the only thing asked for is an app that this phone does not have by that name. */
+    private fun unknownApp(steps: List<LocalTask>): String? =
+        (steps.singleOrNull() as? LocalTask.OpenApp)?.name?.takeIf { ScreenService.instance?.hasApp(it) == false }
+
     /**
-     * Nothing here knows the sentence, so the language model may say what it is about. It is only
-     * believed as far as a question. [heard] when something already sounds a little like a command:
-     * then only a good idea is better. [otherwise] is what happens without an idea.
+     * Nothing here knows the sentence, so the language model may say what it is about, and the phone
+     * is searched for a place with such a name. The model is only believed as far as a question.
+     * [heard] when something already sounds a little like a command: then only something good is
+     * better. [app] is the name of an app that is not there. [otherwise] is what happens without an idea.
      */
-    private fun think(context: Context, said: String, heard: Boolean, otherwise: () -> Unit) {
-        if (!Reason.available(context) || Memory.secret(said)) return otherwise()
+    private fun think(context: Context, said: String, heard: Boolean, app: String? = null, talk: Boolean = true, otherwise: () -> Unit) {
         val mine = turn
         synchronized(this) { thinking = true }
         publish()
         if (!uiVisible) ScreenService.instance?.say("Düşünüyorum")
-        Reason.ask(context, said) { idea ->
+        // The threads this may run on have nothing above them that would catch a mistake.
+        fun decide(thought: Reason.Thought?) {
+            val idea = thought?.idea
+            val brain = brain(context)
+            val hits = try {
+                if (Understanding.refuses(said)) emptyList() else Places.of(context).find(said, 2 * Places.MOST).filter { !brain.isRefused(said, Places.choice(it.place).means) }
+            } catch (e: RuntimeException) { android.util.Log.w("Places", "search failed", e); emptyList() }
+            val near = try { app?.let { Places.app(it, Places.apps(context)) }?.let { "$it uygulamasını aç" } } catch (_: RuntimeException) { null }
             main.post {
                 if (mine != turn) return@post
                 synchronized(this) { thinking = false }
                 publish()
-                val good = idea?.takeIf { !heard || it.sure >= Reason.SURER }
-                val steps = good?.let { Brain.steps(it.words) }.orEmpty()
+                val does = idea?.let { i -> Brain.steps(i.words).takeIf { it.isNotEmpty() && !brain.isRefused(said, i.words) && !brain.against(said, i.words) }?.let { Choice(i.words, i.words, it) } }
+                val place = Places.clear(hits)
+                val fitting = thought?.fitting(heard).orEmpty().filter { !brain.isRefused(said, it) && !brain.against(said, it) }.mapNotNull { w ->
+                    Brain.steps(w).takeIf { it.isNotEmpty() && unknownApp(it) == null }?.let { Choice(w.removePrefix("ayar: "), w, it) }
+                }
+                val choices = Places.offer(idea, does, hits, heard, fitting)
                 when {
-                    steps.isNotEmpty() && !brain(context).isRefused(said, good!!.words) -> question(context, said, good.words, steps, "istedin")
+                    near != null && !brain.isRefused(said, near) && Brain.steps(near).isNotEmpty() -> question(context, said, near, Brain.steps(near))
+                    place != null -> runLocal(context, listOf(LocalTask.Go(place.name)), said, talk, said = said, because = Because(Why.PLACE, place.name))
+                    choices.isNotEmpty() -> choose(context, said, choices)
                     // It is sure that this was no request, so a guess by the sound would only be silly.
-                    good != null && good.words.isEmpty() && good.sure >= Reason.SURER -> fail(context, said, NOT_UNDERSTOOD, talk = true)
+                    idea != null && idea.words.isEmpty() && idea.sure >= Reason.SURER -> fail(context, said, NOTHING_TO_DO, talk = true)
                     else -> otherwise()
                 }
             }
         }
+        if (Reason.available(context) && !Memory.secret(said)) Reason.ask(context, said, ::decide) else worker.execute { decide(null) }
     }
 
     /** Something new was said to us, whatever is still being thought about is over. */
@@ -250,39 +383,80 @@ object AssistantEngine {
 
     /** The answer to [question]. */
     private fun answered(context: Context, said: String, talk: Boolean): Boolean {
-        val (steps, about, words) = synchronized(this) {
-            Triple(if (SystemClock.elapsedRealtime() - guessedAt < CONFIRM_MS) guessed else emptyList(), guessedText, guessedSaid).also { guessed = emptyList() }
+        if (corrected(context, said, talk)) return true
+        val (choices, words) = synchronized(this) {
+            ((if (SystemClock.elapsedRealtime() - guessedAt < CONFIRM_MS) guessed else emptyList()) to guessedSaid).also { guessed = emptyList() }
         }
-        if (steps.isEmpty()) return false
+        if (choices.isEmpty()) return false
         val brain = brain(context)
+        val only = choices.singleOrNull()
         when (CommandParser.fold(said)) {
-            "evet", "evet evet", "aynen", "he", "hi hi", "dogru", "evet dogru" -> {
-                // A title belongs to its screen, it is not a command for everywhere.
-                val title = steps.singleOrNull() is LocalTask.Tap
-                if (Brain.known(words)) brain.right(words) else if (!title) brain.teach(words, about)
-                refreshMemory(context)
-                runLocal(context, steps, about, talk, means = about.takeUnless { title || Brain.known(words) }, said = words)
-            }
-            "hayir", "yok", "degil", "hayir degil" -> {
-                if (words.isNotEmpty()) brain.wrong(words, about.takeUnless { Brain.known(words) })
-                note(about, "Tamam, yapmadım", true, work = false)
-                Speaker.say(context, "Tamam, tekrar söyle")
+            "evet", "evet evet", "aynen", "he", "hi hi", "dogru", "evet dogru" ->
+                if (only != null) chosen(context, only, words, talk)
+                else {
+                    // "Evet" to three things says nothing.
+                    synchronized(this) { guessed = choices; guessedAt = SystemClock.elapsedRealtime() }
+                    Speaker.say(context, "Numarasını söyle")
+                    if (talk) arm(ANSWER_MS)
+                }
+            "hayir", "yok", "degil", "hayir degil", "hicbiri", "hicbirisi", "hayir hicbiri" -> {
+                deny(context, choices, words)
+                Speaker.say(context, "Tamam. Ne yapmamı istemiştin?")
                 if (talk) arm(ANSWER_MS)
             }
-            else -> return false
+            else -> {
+                val picked = if (only == null) Places.pick(said, choices) else null
+                if (picked != null) { chosen(context, picked, words, talk); return true }
+                // A short word that means nothing else was the answer, only badly heard. Ask once more and keep the choices.
+                val short = CommandParser.fold(said).split(" ").let { it.size <= (if (only == null) 2 else 1) && it[0].isNotEmpty() }
+                if (askedAgain || !short || understand(said).let { it.steps.isNotEmpty() || it.ask != null } || Understanding.appNamed(said) != null || brain.recall(said) != null || brain.same(said) != null || Diary.kind(said) != null) return false
+                synchronized(this) { guessed = choices; guessedAt = SystemClock.elapsedRealtime(); askedAgain = true }
+                val again = if (only != null) "Evet mi, hayır mı?" else "Anlayamadım. Numarasını söyle ya da hiçbiri de."
+                if (!uiVisible) ScreenService.instance?.say(if (only != null) again else again + "\n" + Places.list(choices), CHOOSE_MS)
+                Speaker.say(context, again)
+                if (talk) arm(ANSWER_MS)
+            }
         }
         return true
     }
 
-    /** After something was done: what "yanlis" would be about, and the answer to what we asked. */
-    private fun learn(context: Context, said: String, means: String?, steps: List<LocalTask>, ok: Boolean) {
-        val open = synchronized(this) {
-            if (ok) done = Done(said, means, SystemClock.elapsedRealtime())
-            teaching.takeIf { it.isNotEmpty() && ok && SystemClock.elapsedRealtime() - teachingAt < CONFIRM_MS }.also { teaching = "" }
-        } ?: return
-        if (!FollowUp.allows(steps) || brain(context).teach(open, means ?: said) != null) return
+    private fun chosen(context: Context, choice: Choice, words: String, talk: Boolean) {
+        val brain = brain(context)
+        // A title belongs to its screen, it is not a command for everywhere. A name belongs to the contacts.
+        val title = choice.steps.singleOrNull().let { it is LocalTask.Tap || it is LocalTask.Dial }
+        if (Brain.known(words)) brain.right(words) else if (!title) brain.teach(words, choice.means)
         refreshMemory(context)
+        runLocal(context, choice.steps, choice.shown, talk, means = choice.means.takeUnless { title || Brain.known(words) }, said = words, because = Because(Why.YES, choice.shown))
     }
+
+    /**
+     * After something was done: what "yanlis" would be about, and the answer to what we asked. Returns
+     * what has been learned from it. That is always said, so the user can take it back with "yanlış".
+     */
+    private fun learn(context: Context, said: String, means: String?, steps: List<LocalTask>, ok: Boolean): String {
+        // It did not work, so the user will probably try again.
+        if (!ok) { missedAgain(); return "" }
+        val now = SystemClock.elapsedRealtime()
+        val (open, lost) = synchronized(this) {
+            done = Done(said, means, now)
+            val pair = teaching.takeIf { it.isNotEmpty() && now - teachingAt < REMEMBER_MS } to missed.takeIf { it.isNotEmpty() && now - missedAt < REMEMBER_MS }
+            teaching = ""; missed = ""
+            pair
+        }
+        val does = means ?: said
+        if (open != null) {
+            if (!Brain.explains(open, said, steps) || brain(context).teach(open, does) != null) return ""
+            synchronized(this) { done = Done(open, does, now) }
+            refreshMemory(context)
+            return ". Bundan sonra \"$open\" deyince bunu yaparım"
+        }
+        // Nobody said that it belongs together, so it only becomes a question in the notebook.
+        if (lost != null && diary && " " in lost && !Memory.secret(lost) && Brain.explains(lost, said, steps) && Brain.steps(does).isNotEmpty() && !Brain.known(lost) && !brain(context).isRefused(lost, does))
+            quietly { Watch.notebook(context).idea(lost, does, does.removePrefix("ayar: "), System.currentTimeMillis()) }
+        return ""
+    }
+
+    @Synchronized private fun missedAgain() { if (++tries >= MOST_TRIES) teaching = "" }
 
     fun setPartial(text: String) {
         synchronized(this) { if (partial == text) return; partial = text; if (text.isNotEmpty()) syllables = Syllables.shown(text) }
@@ -389,15 +563,16 @@ object AssistantEngine {
         trace(context) { "follow \"${heard.free}\" / \"${heard.screen}\" ${heard.sure} / \"${heard.catalog}\" ${heard.catalogSure}" }
         showSyllables(heard)
         val said = SecondPass.request(heard.free)
-        if (Brain.denies(said) && fromNotes(context, said, said, true)) return
-        brain(context).recall(said)?.let { if (fromNotes(context, said, said, true)) return }
+        // "Neden yaptın" is asked right after it was done, and nobody says our name for that.
+        if ((Brain.denies(said) || Brain.correction(said) != null || Diary.plain(said)) && fromNotes(context, said, said, true)) return
+        (brain(context).recall(said) ?: brain(context).same(said))?.let { if (fromNotes(context, said, said, true)) return }
         if (FollowUp.ends(said)) { followUp.close(); beep(ToneGenerator.TONE_PROP_ACK); publish(); return }
         val steps = SecondPass.understand(heard, ScreenService.instance?.numbered == true, before(), minuteOfDay()).steps
         val shown = shown(heard, said)
         // Nobody called us, so only somebody who is busy in the settings is taken at a bare word.
         if ((ScreenContext.yields(steps) || named(heard, said, steps)) && ScreenService.instance?.view?.app == ScreenContext.SETTINGS) {
             val (hit, page) = onScreen(context, heard, said)
-            if (hit?.sure == true) { runLocal(context, listOf(LocalTask.Tap(hit.title, null)), shown, talk = true, called = false, means = hit.title, said = said); return }
+            if (hit?.sure == true) { runLocal(context, listOf(LocalTask.Tap(hit.title, null)), shown, talk = true, called = false, means = hit.title, said = said, because = Because(Why.SCREEN, hit.title)); return }
             if (steps.isEmpty() && page.isNotEmpty()) { runLocal(context, page, shown, talk = true, called = false); return }
         }
         if (FollowUp.allows(steps)) runLocal(context, steps, shown, talk = true, called = false)
@@ -447,8 +622,11 @@ object AssistantEngine {
         if (answered(context, said, talk = true) || ended(context, said, meaning, talk = true) || fromNotes(context, said, shown, talk = true)) return true
         val brain = brain(context)
         val (hit, page) = if (ScreenContext.yields(meaning.steps) || named(heard, said, meaning.steps)) onScreen(context, heard, said) else null to emptyList()
-        if (hit?.sure == true) { runLocal(context, listOf(LocalTask.Tap(hit.title, null)), shown, talk = true, means = hit.title, said = said); return true }
+        if (hit?.sure == true) { runLocal(context, listOf(LocalTask.Tap(hit.title, null)), shown, talk = true, means = hit.title, said = said, because = Because(Why.SCREEN, hit.title)); return true }
         if (meaning.steps.isEmpty() && meaning.ask == null && page.isNotEmpty()) { runLocal(context, page, shown, talk = true); return true }
+        if (Places.named(said, meaning.steps) && !Conversation.available(context)) { think(context, said, false) { runLocal(context, meaning.steps, shown, talk = true) }; return true }
+        val app = unknownApp(meaning.steps)
+        if (app != null && !Conversation.available(context)) { think(context, said, false, app) { fail(context, shown, noApp(app), talk = true) }; return true }
         if (meaning.steps.isNotEmpty()) {
             if (brain.doubtful(shown) && FollowUp.allows(meaning.steps)) { question(context, shown, shown, meaning.steps); return true }
             runLocal(context, meaning.steps, shown, talk = true)
@@ -456,8 +634,9 @@ object AssistantEngine {
         }
         if (meaning.ask != null && !Conversation.available(context)) { ask(context, meaning.ask, shown); return true }
         brain.near(said)?.let { l -> Brain.steps(l.means).takeIf { it.isNotEmpty() }?.let { question(context, said, l.means, it); return true } }
-        val sound = SecondPass.bySound(heard)?.takeUnless { brain.isRefused(said, it.first.text) }
-        if (sound != null && sound.second) { runLocal(context, sound.first.steps, sound.first.text, talk = true, means = sound.first.text, said = said); return true }
+        // What the good ear wrote down clearly is not made into something that only sounds like it.
+        val sound = SecondPass.bySound(heard)?.takeUnless { brain.isRefused(said, it.first.text) || heard.clear && SecondPass.alike(said, it.first.text) < CLEAR_ALIKE }
+        if (sound != null && sound.second) { runLocal(context, sound.first.steps, sound.first.text, talk = true, means = sound.first.text, said = said, because = Because(Why.SOUND, sound.first.text)); return true }
         // The screen in front is a better hint than the sound of some command from anywhere.
         if (hit != null && meaning.ask == null) { question(context, said, hit.title, listOf(LocalTask.Tap(hit.title, null))); return true }
         if (sound == null && said.isEmpty() || Conversation.available(context)) return false
@@ -494,7 +673,8 @@ object AssistantEngine {
     }
 
     private fun fail(context: Context, shown: String, message: String, talk: Boolean = false) {
-        synchronized(this) { armedUntil = 0 }
+        synchronized(this) { armedUntil = 0; if (message == NOT_UNDERSTOOD) { missed = shown; missedAt = SystemClock.elapsedRealtime() } }
+        missedAgain()
         note(shown, message, false)
         if (!uiVisible) ScreenService.instance?.say("\"$shown\"\n$message")
         beep(ToneGenerator.TONE_PROP_NACK)
@@ -505,7 +685,7 @@ object AssistantEngine {
     /** Runs the steps in order and stops at the first that fails: the rest was meant for another screen. */
     private fun runLocal(context: Context, steps: List<LocalTask>, shown: String, talk: Boolean = false, called: Boolean = true,
         /** Set when a lesson or a question decided, not the rules. */
-        means: String? = null, said: String = SecondPass.request(shown)) {
+        means: String? = null, said: String = SecondPass.request(shown), because: Because = Because(Why.RULE)) {
         synchronized(this) { armedUntil = 0 }
         next()
         val commands = steps.filterIsInstance<LocalTask.Device>().map { it.command }
@@ -522,6 +702,9 @@ object AssistantEngine {
                     step is LocalTask.Device -> actions.execute(step.command)
                         // The next step needs the app that was just opened.
                         .also { if (steps.size > 1 && step.command.action == Action.OPEN_APP) Thread.sleep(1500) }
+                    step is LocalTask.Go -> Places.go(context.applicationContext, step.place)
+                    step is LocalTask.Open -> Use.open(context.applicationContext, step.use)
+                    step is LocalTask.Dial -> dial(context.applicationContext, step)
                     step is LocalTask.Run -> CatalogActions(context.applicationContext).run(step.id)
                     else -> ScreenService.instance?.runTask(step) ?: ActionResult(false, "Ekran kontrolü kapalı. soriX-AAG'de parmak simgesinden aç.")
                 }
@@ -532,15 +715,24 @@ object AssistantEngine {
             if (!ok && !called && FollowUp.failsSilently(steps)) return@execute
             val only = steps.singleOrNull().takeIf { ok }
             remember((only as? LocalTask.Device)?.command, (only as? LocalTask.Run)?.id)
-            val message = done.joinToString(", ")
-            note(shown, message, ok, steps)
-            learn(context, said, means, steps, ok)
+            val message = done.joinToString(", ") + learn(context, said, means, steps, ok)
+            note(shown, message, ok, steps, because = because)
+            if (ok) trail(context, steps)
             // Numbers explain themselves, and the message would cover some of them.
             if (!uiVisible && !(ok && steps.last() is LocalTask.Numbers)) ScreenService.instance?.say(message)
             beep(if (ok) ToneGenerator.TONE_PROP_ACK else ToneGenerator.TONE_PROP_NACK)
             Speaker.say(context, message)
             if (talk) listenOn(context)
         }
+    }
+
+    /** The number is only shown. Calling somebody is always the user's own tap. */
+    private fun dial(context: Context, to: LocalTask.Dial): ActionResult {
+        val from = ScreenService.instance ?: context.takeIf { uiVisible } ?: return ActionResult(false, "Ekran kontrolü kapalı. soriX-AAG'de parmak simgesinden aç.")
+        return try {
+            from.startActivity(android.content.Intent(android.content.Intent.ACTION_DIAL, android.net.Uri.fromParts("tel", to.number, null)).addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK))
+            ActionResult(true, "${to.name} hazır, aramak için yeşil düğmeye bas")
+        } catch (_: android.content.ActivityNotFoundException) { ActionResult(false, "Bu telefonda arama uygulaması yok") }
     }
 
     /** [talk] when it was spoken. A typed command must not open the microphone. */
@@ -557,6 +749,8 @@ object AssistantEngine {
         if (meaning.steps.isEmpty() && meaning.ask == null) brain(context).near(text)?.let { l ->
             Brain.steps(l.means).takeIf { it.isNotEmpty() }?.let { question(context, text, l.means, it); return }
         }
+        if (Places.named(text, meaning.steps) && !Conversation.available(context)) { think(context, text, false, talk = talk) { runLocal(context, meaning.steps, shown, talk) }; return }
+        unknownApp(meaning.steps)?.takeIf { !Conversation.available(context) }?.let { app -> think(context, text, false, app, talk) { fail(context, shown, noApp(app), talk) }; return }
         if (commands.isEmpty() && meaning.steps.isNotEmpty()) { runLocal(context, meaning.steps, shown, talk); return }
         if (meaning.ask != null && !Conversation.available(context)) { ask(context, meaning.ask, shown); return }
         if (commands.isEmpty() && Conversation.available(context)) {
@@ -566,7 +760,7 @@ object AssistantEngine {
         if (commands.isEmpty()) {
             val app = Understanding.appNamed(text)
             if (app != null) runLocal(context, listOf(app), shown, talk)
-            else think(context, text, false) { fail(context, shown, NOT_UNDERSTOOD, talk) }
+            else think(context, text, false, talk = talk) { fail(context, shown, NOT_UNDERSTOOD, talk) }
             return
         }
         if (commands.any { it.needsConfirmation }) {
@@ -645,9 +839,9 @@ object AssistantEngine {
             val results = commands.map { actions.execute(it) }
             val ok = results.all { it.ok }
             if (done == null) remember(commands.singleOrNull()?.takeIf { ok })
-            val message = results.joinToString(", ") { it.message }
-            note(shown, message, ok)
-            if (done == null) learn(context, SecondPass.request(shown), null, commands.map { LocalTask.Device(it) }, ok)
+            val message = results.joinToString(", ") { it.message } + if (done == null) learn(context, SecondPass.request(shown), null, commands.map { LocalTask.Device(it) }, ok) else ""
+            note(shown, message, ok, because = Because(Why.RULE))
+            if (done == null && ok) trail(context, commands.map { LocalTask.Device(it) })
             // In a conversation the model says the result, a beep would talk over it.
             if (done != null) done(ok, message)
             else {

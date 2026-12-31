@@ -6,6 +6,7 @@ import '../l10n.dart';
 import '../services/assistant_service.dart';
 import '../theme.dart';
 import '../widgets/voice_mark.dart';
+import 'notebook_screen.dart';
 import 'settings_screen.dart';
 
 /// Home screen: talk or type a Turkish command and see what the phone did.
@@ -43,6 +44,10 @@ class _AssistantScreenState extends State<AssistantScreen> {
       if (!mounted) return;
       language = s.language;
       setState(() => _live.value = s);
+      if (s.notebook) {
+        AssistantService.notebookShown();
+        if (!_notebookOpen) _openNotebook();
+      }
     });
   }
 
@@ -52,6 +57,16 @@ class _AssistantScreenState extends State<AssistantScreen> {
     _input.dispose();
     _live.dispose();
     super.dispose();
+  }
+
+  bool _notebookOpen = false;
+
+  Future<void> _openNotebook() async {
+    _notebookOpen = true;
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(builder: (_) => NotebookScreen(state: _live)),
+    );
+    _notebookOpen = false;
   }
 
   void _message(String text) =>

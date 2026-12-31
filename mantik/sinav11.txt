@@ -1,0 +1,91 @@
+şu an hangi kablosuzdan giriyorum internete|agadi;wifi.on
+yazılıma yama gelmiş mi|guncelleme
+uygulamalar durmadan öter oldu bıktım|bildirimsus;bildirimayar
+prize taktım ama doluyor mu emin değilim|sarjoluyormu;pil
+siteler gelmiyor hat mı koptu|internetvarmi
+kabul etsem mi etmesem mi sen söyle|evethayir
+cumartesi hangi filme bilet alsak|web.sinema
+işlemci çok mu ısındı oyunda|islemcisicak;pilsicaklik
+ligde kaçıncıyız|web.puan
+tarifi okurken ekran kararmasın hiç|uyanikkal.on;sure300
+sağ başparmağımı da kaydettireyim|parmakizi
+sabahları alarm yüreğimi ağzıma getiriyor|alarmkis
+bu gece dizim yayınlanıyor mu|web.televizyon
+gazete okurken ekran hemen kararıyor|sure300;uyanikkal.on
+telefonun menüsü ingilizceye dönmüş|dil
+yazarken tuşlar çok küçük geliyor|klavye;yazibuyuk
+düğün resimlerini televizyona verelim|yansit
+hangi hattan arıyorum belli değil|sim
+şu uygulama artık bana haber yollamasın|bildirimayar;bildirimsus
+kablosuz çok zayıf çekiyor kendi hattımdan gireyim|wifi.off;mobil.on
+sabah çalmış ama duymamışım daha yüksek olsun|alarmac
+az önce silip attığım uyarıda ne yazıyordu|bildirimgecmis
+teknik servisin telefonunu ekleyeyim listeye|yenikisi
+yurtta neler oluyor bir öğrenelim|web.haber
+biraz önce baktığım programa geri geçeyim|oncekiuyg;sonuyg
+bu siteye buradan girilmiyor başka ülkeden girmem lazım|vpn
+kullanmadığım programlardan kurtulayım|uygulamalar;depolama
+benzine zam gelmiş diyorlar kaç oldu|web.benzin
+yıldızlar bugün benim için ne söylüyor|web.burc
+cenazeden çıktık telefon yine çalabilir|normalzil;rahatsiz.off
+dinlendim artık bildirim alabilirim|rahatsiz.off
+uygulamalar yerimi bilmesin|konum.off
+kurban bayramı hangi güne denk geliyor|web.resmitatil;takvim
+bu ekrandan çıkıp en başa döneyim|anaekran
+yanlış şeye dokundum eski sayfa gelsin|geri
+en son neleri açmışım|sonuyg
+bugün ayın yedisi miydi|tarih
+telefonda en çok yeri ne tutuyor|depolama
+pili en çok tüketen ne|pilkullanim
+bu ay internetimin ne kadarı gitti|verikullanim
+ekran bembeyaz siyah olsa daha iyi|karanlik.on
+eve vardım kendi modemime geçeyim|wifi.on
+kurye beni haritada göremiyor|konum.on
+iftar kaçta bugün|web.namaz
+türkü çalan bir istasyon bulalım|radyo
+durdurduğum şarkı sürsün|oynat
+pilin ömrü ne kadar kalmış|pilsaglik
+küpeli kulaklığımı ilk defa takacağım telefona|eslestir;bluetooth.on
+euro bugün kaçtan gidiyor|web.euro
+kimse şifresiz girmesin telefonuma|kilitayar
+kaç gigabayt boşum kaldı|bosalan;depolama
+sallandık galiba az önce|web.deprem
+kapı çalıyor şarkı beklesin|duraklat
+filmi yatay izleyeceğim ekran dönmüyor|dondurme.on
+yatarken ekran yan dönüp duruyor|dondurme.off
+bu telefon hangi marka model|model
+ondan evvelki parça daha güzeldi|onceki
+bu türküyü geç sıkıldım|sonraki
+telefon elimi yakıyor|pilsicaklik
+paketim bitmek üzere az harcasın|veritasarruf.on
+saate bakamıyorum elim dolu vakit ne|saat
+dedem sigarayı bıraktı|-
+komşunun arabası çalındı|-
+ablam saçını sarıya boyatmış|-
+bizim köyde su kesik|-
+evin sigortası attı yine|-
+ligden düştük üzgünüm|-
+filmin biletlerini kaybetmişim|-
+bayramda kimse gelmedi|-
+benzinlikte çalışıyor|-
+namazdan yeni geldi|-
+burnu akıyor çocuğun|-
+kabloya takılıp düştüm|-
+yerler buz gibi|-
+modemin yerini değiştirdik|-
+kulaklığım çantada kalmış|-
+şifreli kapı taktırdık|-
+eski hattımı kapattırdım|-
+türkçe öğretmeni çok tatlı|-
+dün akşam televizyon bozuldu|-
+parmağımı kapıya sıkıştırdım|-
+kapıyı kilitlemeyi unutma|-
+yerimi sana veririm otur|-
+arka bahçe çok karanlık diyor annem|-
+evet dedim ya sana|-
+son otobüsü kaçırmayalım|-
+güncel borcum çok|-
+öğle yemeği yedin mi|-
+hangi gün geleceğini söylemedi|-
+haftanın yorgunluğu çöktü|-
+altıncı kata taşındılar|-

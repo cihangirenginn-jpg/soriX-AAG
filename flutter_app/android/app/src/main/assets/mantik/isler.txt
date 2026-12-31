@@ -1,0 +1,118 @@
+zilac|zil sesini aç
+sessizzil|zili sessize al
+geceisigi.on|gece ışığını aç
+parlak.azalt|parlaklığı azalt
+parlak.artir|parlaklığı artır
+tasarruf.on|pil tasarrufunu aç
+fener.on|feneri aç
+fener.off|feneri kapat
+veritasarruf.on|veri tasarrufunu aç
+ucak.on|uçak modunu aç
+ucak.off|uçak modunu kapat
+yazibuyuk|yazıları büyüt
+yazikucuk|yazıları küçült
+rahatsiz.on|rahatsız etme modunu aç
+rahatsiz.off|rahatsız etme modunu kapat
+dondurme.off|ekran döndürmeyi kapat
+dondurme.on|ekran döndürmeyi aç
+bluetooth.on|bluetooth aç
+sonraki|sonraki şarkı
+onceki|önceki şarkı
+duraklat|müziği duraklat
+oynat|müziği devam ettir
+v.ac|sesi aç
+v.kis|sesi kıs
+pilsicaklik|pil kaç derece
+bosalan|ne kadar boş yer var
+model|telefonun modeli ne
+pil|şarj yüzde kaç
+pilsaglik|pil sağlığı nasıl
+web.hava|hava nasıl
+web.yarinhava|yarın hava nasıl
+web.dolar|dolar kaç lira
+web.euro|euro kaç lira
+web.altin|altın kaç lira
+web.eczane|nöbetçi eczane nerede
+web.trafik|trafik nasıl
+web.mac|bugün hangi maçlar var
+web.deprem|son depremler
+web.tarif|yemek tarifi
+alarmlar|alarmları göster
+karanlik.on|karanlık temayı aç
+wifi.on|wifi aç
+wifi.off|wifi kapat
+konum.on|konumu aç
+konum.off|konumu kapat
+goruntu|ekran görüntüsü al
+kaydedici|ses kaydediciyi aç
+arkaplan|arka planı temizle
+titresim|telefonu titreşime al
+normalzil|telefonu sesliye al
+alarmac|alarm sesini aç
+alarmkis|alarm sesini kıs
+bildirimsus|bildirim sesini kapat
+bildirimgecmis|bildirim geçmişini aç
+sarjoluyormu|şarj oluyor mu
+agadi|hangi ağa bağlıyım
+internetvarmi|internet var mı
+hotspot|hotspot ayarlarını aç
+selfie|selfie çek
+videocek|video çek
+yenikisi|yeni kişi ekle
+indirilenler|indirilenleri aç
+evethayir|evet mi hayır mı
+web.benzin|benzin kaç lira
+web.puan|puan durumu
+web.namaz|namaz vakitleri
+web.haber|son haberler
+web.restoran|yakındaki restoranlar
+web.sinema|vizyondaki filmler
+web.televizyon|televizyonda ne var
+web.burc|burç yorumları
+web.resmitatil|resmi tatiller ne zaman
+guncelleme|sistem güncellemesini aç
+anaekran|ana ekrana dön
+geri|geri dön
+sonuyg|son uygulamaları göster
+oncekiuyg|önceki uygulamaya dön
+kilitle|ekranı kilitle
+kilitayar|kilit ekranı ayarlarını aç
+vpn|vpn ayarlarını aç
+bildirimpaneli|bildirimleri göster
+duvarkagidisec|duvar kağıdını değiştir
+kamera|kamerayı aç
+saat|saat kaç
+tarih|bugün ayın kaçı
+sayaclar|sayaçları göster
+hesapmak|hesap makinesini aç
+sure300|ekran beş dakika açık kalsın
+uyanikkal.on|şarjdayken ekran açık kalsın
+dil|dil ayarlarını aç
+klavye|klavye ayarlarını aç
+depolama|depolama ayarlarını aç
+pilkullanim|pil kullanımını göster
+verikullanim|veri kullanımını göster
+yansit|ekran yansıtma ayarlarını aç
+yenietkinlik|etkinlik ekle
+uygulamalar|uygulama ayarlarını aç
+sim|sim kart ayarlarını aç
+bildirimayar|bildirim ayarlarını aç
+parmakizi|parmak izi ayarlarını aç
+eslestir|yeni cihaz eşleştir
+islemcisicak|işlemci kaç derece
+-|
+takvim|takvimi aç
+rehber|rehberi aç
+telefon|telefon uygulamasını aç
+mesaj|mesajları aç
+whatsapp|whatsapp aç
+eposta|e-posta uygulamasını aç
+galeri|galeriyi aç
+harita|haritayı aç
+yol|yol tarifi al
+muzik|müziği aç
+video|komik video izle
+magaza|uygulama mağazasını aç
+ceviri|çeviri yap
+dosyalar|dosyaları aç
+radyo|radyoyu aç

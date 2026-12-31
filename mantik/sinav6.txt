@@ -1,0 +1,65 @@
+koltuğun arkasına küpem kaçtı bakacağım|fener.on
+bodrum merdiveni zindan gibi|fener.on
+gözüm yanıyor bu ışıktan|parlak.azalt;geceisigi.on;karanlik.on
+dışarıda ekranda hiçbir şey görünmüyor|parlak.artir
+yarına kadar priz yok|tasarruf.on
+imam hutbeye çıktı telefon sussun|sessizzil;titresim;rahatsiz.on
+iki saat ders çalışacağım kimse rahatsız etmesin|rahatsiz.on;sessizzil
+annem arayacak ama kaçırırım diye korkuyorum|zilac
+bebek yeni daldı bu gürültü ne|v.kis;v.sustur;sessizzil
+büyükannem harfleri okuyamıyor|yazibuyuk
+arkadaşım telefonu kurcalayacak kapat hemen|kilitle
+telefon ağırlaştı donuyor|arkaplan
+şu yazışmayı kanıt olarak saklayayım|goruntu
+hocanın anlattıklarını sonra tekrar dinleyeyim|kaydedici;fikir
+tabletin interneti yok benimkinden girsin|hotspot
+pilavı on beş dakikaya ocaktan alacağım|sayac;sayaclar
+sabah namazına kaldır beni|alarmkur;alarmlar
+üç kişi yedi yüz lirayı bölüşeceğiz|hesapmak;hesap
+cuma günü dişçim var aklımda kalmaz|yenietkinlik;hatirlat;takvim
+bu hafta neler yapacaktım|takvim
+tanıştığım kızın numarasını kaydedeyim|yenikisi;rehber
+tesisatçının numarasına bakacağım|rehber
+babamın sesini duymak istiyorum|telefon;rehber
+eşime ekmek almasını söyleyeyim|mesaj;whatsapp
+güneş batıyor manzara şahane|kamera;videocek
+saçım nasıl olmuş kendime bakayım|selfie
+çocuğun ilk adımlarını kaçırmayayım|videocek;kamera
+düğün resimlerine bakıp duygulanayım|galeri
+canım sıkıldı güldür beni|video
+biraz türkü olsa da efkar dağıtsak|muzik;radyo
+buranın yabancısıyım neredeyim ben|harita
+teyzemin evine hangi sokaktan çıkılır|yol;harita
+turist bir şey soruyor anlamıyorum|ceviri
+maaş bordromu bulamıyorum telefona atmıştım|dosyalar;indirilenler
+şu bulmaca oyunundan ben de istiyorum|magaza
+yeni aldığım kulaklığı telefona tanıtayım|eslestir
+gece yarısı çocuk ateşlendi ilaç lazım|web.eczane
+mont giysem mi giymesem mi|web.hava
+buzdolabında tavuk var ne yapsam|web.tarif
+köprü yine kilit mi acaba|web.trafik
+komşunun oğlu askere gitti|-
+bugün işte çok yoruldum|-
+çayın demini az koymuşsun|-
+kayınvalidem bize küsmüş|-
+sen de haklısın aslında|-
+geçen yaz denize gitmiştik|-
+bu elbise sana yakışmamış|-
+otobüste yer bulamadım ayakta geldim|-
+kedi yine koltuğu tırmalamış|-
+ne zaman adam olacaksın sen|-
+patron maaşlara zam yapmamış|-
+balkondaki çiçekler solmuş|-
+dedem eskiden berberdi|-
+kapıda kim var bir baksana|-
+yemeğin altını kısar mısın|-
+oğlan üniversiteyi kazandı|-
+soba dumanı eve doldu|-
+bu akşam misafir gelecek|-
+ayağım çok ağrıyor bugün|-
+sana ne desem boş|-
+komşu yine matkapla çalışıyor|-
+hafta sonu köye gidelim diyorum|-
+bardağı düşürdüm kırıldı|-
+pencereyi aç da hava girsin|-
+o film çok sıkıcıydı|-

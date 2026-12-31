@@ -8,4 +8,5 @@
     <include domain="sharedpref" path="." />
     <exclude domain="sharedpref" path="FlutterSharedPreferences.xml" />
     <exclude domain="sharedpref" path="assistant_secrets.xml" />
+    <exclude domain="sharedpref" path="assistant_access.xml" />
 </full-backup-content>

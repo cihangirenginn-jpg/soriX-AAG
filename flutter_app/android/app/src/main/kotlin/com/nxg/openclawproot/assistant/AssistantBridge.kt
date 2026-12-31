@@ -23,6 +23,8 @@ object AssistantBridge {
         AssistantEngine.refreshLocal(app)
         AssistantEngine.refreshSpeaker(app)
         AssistantEngine.refreshLanguage(app)
+        AssistantEngine.refreshAccess(app)
+        Night.plan(app)
         KeepAlive.ensure(app, "uygulama")
         MethodChannel(messenger, "com.nxg.openclawproot/assistant").setMethodCallHandler { call, result ->
             when (call.method) {
@@ -64,8 +66,51 @@ object AssistantBridge {
                 "unlearn" -> {
                     val done = AssistantEngine.brain(app).forget(call.argument<String>("said") ?: "")
                     AssistantEngine.refreshMemory(app)
+                    if (done) AssistantEngine.quietly { Mine.unlearn(app) }
                     result.success(done)
                 }
+                "notebook" -> AssistantEngine.quietly {
+                    // Somebody who opens it wants to see what is true now.
+                    if (!Night.working) Night.count(app)
+                    val book = notebook(app)
+                    main.post { result.success(book) }
+                }
+                "answerEntry" -> AssistantEngine.quietly {
+                    val right = call.argument<Boolean>("right") == true
+                    val entry = Watch.notebook(app).answer(call.argument<String>("id") ?: "", right)
+                    if (entry?.kind == Notebook.SAID) {
+                        val said = entry.id.removePrefix("soz:")
+                        if (right) AssistantEngine.brain(app).teach(said, entry.does) else AssistantEngine.brain(app).wrong(said, entry.does)
+                        // It is a lesson from now on and stands in that list.
+                        if (right) Watch.notebook(app).remove(entry.id)
+                        AssistantEngine.refreshMemory(app)
+                    }
+                    Night.arm(app)
+                    val book = notebook(app)
+                    main.post { result.success(book) }
+                }
+                "aloneEntry" -> AssistantEngine.quietly {
+                    Watch.notebook(app).alone(call.argument<String>("id") ?: "", call.argument<Boolean>("on") == true)
+                    Night.arm(app)
+                    val book = notebook(app)
+                    main.post { result.success(book) }
+                }
+                "clearNotebook" -> AssistantEngine.quietly {
+                    Night.stop(); Access.clearedNow(app); AssistantEngine.brain(app).clearDiary()
+                    Watch.notebook(app).clear(); Watch.trail(app).clear(); Night.forget(app); Night.arm(app)
+                    val book = notebook(app)
+                    main.post { result.success(book) }
+                }
+                "notebookShown" -> { AssistantEngine.showNotebook(false); result.success(true) }
+                "access" -> result.success(Access.all(app))
+                "setAccess" -> {
+                    Access.set(app, call.argument<String>("id") ?: "", call.argument<Int>("level") ?: 0)
+                    AssistantEngine.refreshAccess(app)
+                    AssistantEngine.quietly { Night.arm(app) }
+                    result.success(Access.all(app))
+                }
+                "usagePage" -> result.success(try { app.startActivity(Access.usagePage()); true } catch (_: android.content.ActivityNotFoundException) { false })
+                "thinkNow" -> { if (!Night.working) Thread({ Night.think(app) }, "night").start(); result.success(true) }
                 "checkRoot" -> { AssistantEngine.checkRoot(); result.success(true) }
                 else -> result.notImplemented()
             }
@@ -78,6 +123,20 @@ object AssistantBridge {
             override fun onCancel(arguments: Any?) { AssistantEngine.listener = null }
         })
     }
+
+    private val main = Handler(Looper.getMainLooper())
+
+    private fun notebook(app: Context): Map<String, Any> = mapOf(
+        "entries" to Watch.notebook(app).shown().map {
+            mapOf("id" to it.id, "kind" to it.kind, "text" to it.text, "right" to (it.state == Notebook.State.RIGHT), "alone" to it.alone,
+                "canAlone" to (it.kind == Notebook.HABIT && !it.fading && it.minute >= 0 && Notebook.harmless(it.does)), "fading" to it.fading)
+        },
+        "events" to Watch.trail(app).all().size,
+        "watching" to Source.entries.any { it != Source.COMMANDS && it.permission == null && Access.may(app, it) },
+        "mayWrite" to Access.may(app, Source.SETTINGS, Access.WRITE),
+        "canThink" to Reason.available(app),
+        "report" to Night.report(app)
+    )
 
     /**
      * Debug builds only: recognises 16 kHz mono WAV files from the app's external files

@@ -1,5 +1,57 @@
 # Changelog
 
+## 1.7.0 (2026-12-31)
+
+The builds 1.8.0 to 1.11.0 were only on the test phone. This release holds all of them. It has been tried on the phone by
+typing, most of the newest parts not yet by voice.
+
+Learning
+
+- Night school: while the phone charges and nobody uses it, it trains its small layer with your own phrases, on the phone
+  itself. The new state is kept only when it passes the old exam.
+- A phrase you taught reaches further. "Şimdi eve geldim" does what "eve geldim" was taught for, "eve geliyorum" is asked
+  about, and the opposite, "eve gelmedim", is not offered.
+- Learns from "hayır": it asks what you wanted, and links your next command to what you had said first. It always tells you
+  so, and "yanlış" takes it back. "Hayır, sesi kıs" also works in one breath.
+- Notebook: soriX-AAG counts what you do again and again and writes it down in plain sentences, together with firm guesses
+  about what it did not understand. You approve, deny or delete each one. An approved habit about brightness or volume can
+  be done at its time, if you want that.
+- "What it may see": a separate choice for each kind of data. Everything that watches is off at first. Turning one off
+  deletes what was collected.
+
+Understanding
+
+- Understands by the result: every job has a line that says what is different afterwards ("a dark place becomes bright").
+  The language model compares a new sentence with these results, so a job no longer needs lessons. It still asks first.
+- The small model learned from 1,214 more sentences. In three exams we wrote beforehand, the right thing is offered for 154
+  of 175 requests instead of 131, and 15 of 118 everyday sentences lead to a needless question instead of 18.
+- Requests nobody planned for: it searches the pages and rows of the phone's own settings, offline, and offers up to three
+  choices. Answer with "bir", "iki", "üç", the name or "hiçbiri". It only opens pages, it never changes a setting this way.
+- Weather for a place, a day or rain: "konya'da hava nasıl", "cumartesi hava nasıl olacak". It opens a search.
+- "Yarın sabah altıda uyanacağımı hatırla" sets the alarm, "uygulama indirmek istiyorum" opens the app store.
+- "Annemi ara" finds the number in your contacts and "yarın ne işim var" reads your calendar, if you allow it.
+- Short words the ear gets wrong are put right by the word next to them: "adam kur", "telfi çek", "anne menüye dön".
+
+Explaining itself
+
+- "Neden yaptın", "neden yapmadın" and "bunu neden sordun" are answered with the reason that was written down at that time.
+- "Neyi anlamadın" lists what is still open. "Dün ne yaptın", "bu hafta ne yaptın" and "dün ne öğrendin" read the diary.
+
+Without root
+
+- Most commands no longer need root. They use the permissions of the app first and root only when that does not work.
+- Wi-Fi, Bluetooth, airplane mode and night light are switched in the quick settings, which open for a moment. This needs
+  screen control.
+- Listening can start by itself without root while screen control is on.
+- When a permission is missing and there is no root, soriX-AAG names it and opens its page.
+
+Fixed
+
+- The ringer could not be turned up again after it had been silenced.
+- "Tarayıcıyı aç" could switch on the torch, and other clearly heard sentences were replaced by commands that only sounded
+  like them.
+- Choices were lost when the answer was not understood. It now asks once more, and "aç" counts as "üç" there.
+
 ## 1.6.0 (2026-12-30)
 
 - New name: soriX-AAG (AI Android Agent). Settings, permissions and learned phrases are kept.

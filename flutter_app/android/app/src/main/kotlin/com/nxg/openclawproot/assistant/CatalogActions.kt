@@ -23,7 +23,7 @@ import java.util.Date
 import java.util.Locale
 import kotlin.random.Random
 
-/** Runs the commands of the catalog. Only constants from our own file reach the root shell. */
+/** Runs the commands of the catalog. Only constants from our own file reach the shell. */
 class CatalogActions(private val context: Context) {
     private val tr = Locale("tr")
 
@@ -46,10 +46,10 @@ class CatalogActions(private val context: Context) {
     }
 
     private fun shell(command: String, done: String): ActionResult {
-        val (code, out) = RootShell.run(command)
+        val (code, out) = Rootless.run(context, command)
         return when {
             code == -2 -> ActionResult(false, "Root izni cevaplanmadı. Magisk penceresine bak.")
-            code == -1 || out.contains("permission denied", ignoreCase = true) -> ActionResult(false, "Root izni yok. Magisk'te izin vermelisin.")
+            code == -1 || out.contains("permission denied", ignoreCase = true) -> ActionResult(false, Rootless.missing(context, command) ?: "Root izni yok. Magisk'te izin vermelisin.")
             // "am start" reports a missing page only in its text.
             code != 0 || out.contains("Exception") || out.contains("Error:") -> ActionResult(false, "Bu telefonda yapılamadı")
             else -> ActionResult(true, done)
@@ -58,7 +58,7 @@ class CatalogActions(private val context: Context) {
 
     private fun state(e: CatalogEntry): ActionResult {
         val (get, yes) = e.run.split(" >> ")
-        val (code, out) = RootShell.run(get)
+        val (code, out) = Rootless.run(context, get)
         if (code != 0) return ActionResult(false, "${e.answer} durumunu okuyamadım")
         return ActionResult(true, "${e.answer} ${if (out.trim().split(Regex("\\s+")).last() == yes) "açık" else "kapalı"}")
     }
@@ -67,13 +67,18 @@ class CatalogActions(private val context: Context) {
         val audio = context.getSystemService(AudioManager::class.java)
         val (what, change) = e.run.split(":")
         if (what == "mode") {
-            // Through root, because Android wants a separate permission for silent mode.
             return shell("cmd audio set-ringer-mode ${listOf("SILENT", "VIBRATE", "NORMAL")[change.toInt()]}", e.answer)
         }
         val stream = what.toInt()
+        val silent = stream in Loud.RINGING && audio.ringerMode != AudioManager.RINGER_MODE_NORMAL
+        if (silent) {
+            if (!Loud.raises(change)) return ActionResult(true, "${e.answer} zaten kapalı")
+            // Android refuses a louder ringer while the phone is silent.
+            shell("cmd audio set-ringer-mode NORMAL", "").let { if (!it.ok) return it }
+        }
         val max = audio.getStreamMaxVolume(stream)
         val now = audio.getStreamVolume(stream) * 100 / max
-        val percent = when (change) { "+" -> now + 20; "-" -> now - 20; else -> change.toInt() }.coerceIn(0, 100)
+        val percent = Loud.target(now, change, silent)
         audio.setStreamVolume(stream, Math.round(percent * max / 100f).coerceAtLeast(audio.getStreamMinVolume(stream)), 0)
         return ActionResult(true, "${e.answer} yüzde ${audio.getStreamVolume(stream) * 100 / max}")
     }

@@ -15,6 +15,14 @@ object Mend {
     /** Taken from recordings: what is heard for a short word next to one that settles it. */
     private val PAIRS = mapOf("sesi" to mapOf("kiz" to "kıs", "kisi" to "kıs", "kirs" to "kıs"))
 
+    /** The same for the word before: "adam kur" is "alarm kur", "anne menüye dön" is "ana menüye dön". */
+    private val BEFORE = mapOf(
+        "kur" to mapOf("adam" to "alarm", "alan" to "alarm", "aldim" to "alarm", "alarim" to "alarm"),
+        "cek" to mapOf("telfi" to "selfi", "serfi" to "selfi", "sefi" to "selfi", "celfi" to "selfi", "selvi" to "selfi"),
+        "menuye" to mapOf("anne" to "ana", "anaya" to "ana"), "sayfaya" to mapOf("anne" to "ana", "anaya" to "ana"),
+        "ekrana" to mapOf("anne" to "ana", "anaya" to "ana")
+    )
+
     /** "Kapattı" for a quick "kapat". Somebody who called us gives orders, and does not tell stories. */
     private val ENDINGS = mapOf(
         "kapatti" to "kapat", "duraklatti" to "duraklat", "durakla" to "duraklat", "duraklar" to "duraklat",
@@ -36,6 +44,7 @@ object Mend {
         val fixed = said.mapIndexed { i, w ->
             val f = CommandParser.fold(w)
             PAIRS[said.getOrNull(i - 1)?.let(CommandParser::fold)]?.get(f)
+                ?: BEFORE[said.getOrNull(i + 1)?.let(CommandParser::fold)]?.get(f)
                 ?: (if (called && i > 0 && i == said.lastIndex) ENDINGS[f] else null)
                 ?: if (f.length < LEAST || f in words || Understanding.bare(f) != null) w
                 // Two words it could be are none.

@@ -1,0 +1,100 @@
+babaannemin hatırını sorayım|telefon;whatsapp;mesaj
+doktorun sekreterine ulaşmam gerekiyor|telefon;rehber
+geç geleceğimi evdekilere bildireyim|mesaj;whatsapp;telefon
+torunun yüzünü göresim geldi|whatsapp;galeri
+iş başvurusuna cevap yazmışlar mı|eposta
+bebekken nasıldı bir bakalım resimlerine|galeri
+karlı günlerde çektiklerimi bulayım|galeri
+şu gün batımını kaçırmayayım|kamera
+halaya durdular kaydedelim|videocek;kamera
+arkadaşlarla hep beraber bir poz verelim|selfie;kamera
+camiyi arıyorum yakınlarda var mı|harita
+düğün salonuna kaç dakikada varırız|yol;harita
+buraları hiç tanımıyorum neresi burası|harita
+neşemiz yerine gelsin bir şeyler çalsın|muzik;radyo
+eski şarkılardan dinleyesim var|muzik;radyo
+sıra beklerken oyalanacak bir şey|video;magaza
+hastanenin randevu programı lazım telefona|magaza
+bulmaca oyunu var mı bakalım|magaza
+kadın rusça konuşuyor bir şey anlamıyorum|ceviri
+kullanma kılavuzu almanca yazılmış|ceviri
+ehliyetimin taraması telefonda olacaktı|dosyalar;indirilenler;galeri
+indirdiğim dilekçe nereye gitti|indirilenler;dosyalar
+bu hafta boş günüm var mı|takvim
+ayın üçünde veli toplantısı var unutmam lazım değil|yenietkinlik;takvim
+elektrikçiyi kaydetmiştim nerede numarası|rehber;telefon
+komşu numarasını verdi kaydedeyim|yenikisi;rehber
+pazarda ne harcadım toplayayım|hesapmak
+metrekareyi hesaplamam lazım|hesapmak
+yumurta altı dakikada pişsin haber ver|sayaclar;sure300
+yarın tren erken kalkıyor uyuyakalmayayım|alarmlar;alarmac
+sigortalar attı mum arıyorum|fener.on
+arabanın altına bir şey düştü seçemiyorum|fener.on
+bulduk artık telefonun ışığı boşa yanmasın|fener.off
+mevlit okunuyor telefon ses etmesin|sessizzil;titresim;rahatsiz.on
+ses istemem ama aranınca elimde hissedeyim|titresim
+aranıyorum da haberim olmuyor|zilac;normalzil
+biraz kestireceğim rahat bırakın beni|rahatsiz.on
+filmdeki adam mırıldanıyor sanki|v.ac
+kulağımın dibinde bangır bangır|v.kis
+öğle güneşinde ekranı seçemiyorum|parlak.artir
+karanlık odada ekran gözüme giriyor|parlak.azalt;geceisigi.on;karanlik.on
+haberleri okurken gözümü kısıyorum yazı ufak|yazibuyuk
+yazılar o kadar büyük ki sayfa bitmiyor|yazikucuk
+priz bulana kadar beni idare etsin telefon|tasarruf.on
+telefon kaplumbağa gibi çalışıyor|arkaplan
+masada bırakıyorum kimse açamasın|kilitle;kilitayar
+dekontu ekranda gördüm resmini saklayayım|goruntu
+annemin anlattığı masalı saklamak istiyorum sesiyle|kaydedici
+açılışta torunumun resmi görünsün|duvarkagidisec
+arkadaşın paketi bitmiş ben vereyim internet|hotspot
+arabanın ses sistemini telefona tanıtayım|eslestir;bluetooth.on
+uçağın kapısı kapanıyor|ucak.on
+tatile gidiyoruz euro ne alemde|web.euro
+düğünde bilezik takacağız gramı kaça|web.altin
+çocuk ateşlendi gece açık yer var mı ilaç için|web.eczane
+işe geç kalır mıyım yollar nasıl|web.trafik
+kıymayla ne yapılır akşama|web.tarif
+memlekette neler oluyor bakalım|web.haber
+karnım zil çalıyor dışarıda yiyelim|web.restoran
+sabah pencereden baktım bulutlu yağar mı|web.hava
+eniştem emekliye ayrıldı|-
+dün pazardan domates aldık|-
+kızın notları düzelmiş|-
+apartmanda su kesikti|-
+bana kimse bir şey söylemedi|-
+çok yoruldum bugün|-
+tren rayları yenileniyormuş|-
+ablamın gözleri babama benzer|-
+geçen hafta sinemaya gitmiştik|-
+fotoğraf çekilmeyi hiç sevmez|-
+bu şarkı bana gençliğimi hatırlatır|-
+telefonla konuşurken yolda düştü|-
+amcam eskiden radyo tamir ederdi|-
+kahvede bütün gün oturuyorlar|-
+karanlık çökmeden köye vardık|-
+hepsi de iyi insanlar|-
+niye bana öyle bakıyorsun|-
+takvimdeki resim çok güzelmiş|-
+çocuklar bahçede top oynuyor|-
+ders çalışmadan geçti sınavı|-
+düğün çok kalabalıktı|-
+galiba biraz üşütmüşüm|-
+kasap eti pahalıya vermiş|-
+iyi ki doğdun demeyi unutmuşum|-
+çayı biraz demli severim|-
+bu ayakkabı ayağımı vuruyor|-
+altın bileziğini kaybetmiş|-
+araba yine çalışmadı sabah|-
+rüyamda dedemi gördüm|-
+boyacı duvarı yanlış renge boyamış|-
+yaylada hava serindi|-
+kadın telefonda ağlıyordu|-
+yazısı çok okunaklıdır|-
+takım bu sene iyi oynuyor|-
+çorba biraz tuzlu olmuş|-
+videocu dükkanı kapanmış|-
+çantamı otobüste unuttum|-
+komşular yeni taşındı|-
+evde kimse yok gibi|-
+otelin manzarası harikaydı|-

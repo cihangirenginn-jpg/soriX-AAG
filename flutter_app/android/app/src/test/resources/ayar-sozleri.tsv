@@ -1,0 +1,74 @@
+eski	parmak izi ekle	parmak izi	0.984	parmakizi	parmak izi ayarlarını aç	S	0.270	selfie çek	S	0.267	parlaklığı azalt	S	0.251	galeriyi aç	S	0.205	duvar kağıdını değiştir	S	0.193	ekran görüntüsü al
+eski	ekran kilidini değiştir	ekran kilidi	0.238	kilitayar	kilit ekranı ayarlarını aç	S	0.662	parlaklığı artır	S	0.578	parlaklığı azalt	S	0.475	duvar kağıdını değiştir	S	0.453	ekran görüntüsü al	S	0.404	gece ışığını aç
+eski	klavye dilini değiştirmek istiyorum	klavye|dil	0.989	klavye	klavye ayarlarını aç	S	0.316	ekran görüntüsü al	S	0.243	parlaklığı artır	S	0.243	kilit ekranı ayarlarını aç	S	0.236	çeviri yap	S	0.193	indirilenleri aç
+eski	telefonun imei numarası ne	imei	0.535	rehber	rehberi aç	S	0.775	yeni kişi ekle	S	0.606	rehberi aç	S	0.496	hotspot ayarlarını aç	S	0.401	kilit ekranı ayarlarını aç	S	0.328	dosyaları aç
+eski	hangi uygulama çok pil yiyor	pil kullanım	0.994	pilkullanim	pil kullanımını göster	S	0.451	uygulama mağazasını aç	S	0.274	hotspot ayarlarını aç	S	0.271	pil tasarrufunu aç	S	0.228	arka planı temizle	S	0.215	parlaklığı artır
+eski	bilgisayara telefondan internet ver	paylaş|tether|hotspot	0.985	hotspot	hotspot ayarlarını aç	S	0.635	indirilenleri aç	S	0.625	hotspot ayarlarını aç	S	0.419	dosyaları aç	S	0.397	uygulama mağazasını aç	S	0.364	yeni kişi ekle
+eski	varsayılan tarayıcıyı değiştir	varsayılan uyg|tarayıcı	0.205	klavye	klavye ayarlarını aç	S	0.409	indirilenleri aç	S	0.376	ekran görüntüsü al	S	0.308	hotspot ayarlarını aç	S	0.278	parlaklığı artır	S	0.259	uygulama mağazasını aç
+eski	uygulamalar kameramı kullanamasın	kamera	0.222	sonuyg	son uygulamaları göster	S	0.368	zil sesini aç	S	0.313	hotspot ayarlarını aç	S	0.283	duvar kağıdını değiştir	S	0.282	ekranı kilitle	S	0.269	uygulama mağazasını aç
+eski	yazı tipini değiştir	yazı tipi	0.638	klavye	klavye ayarlarını aç	S	0.461	ekran görüntüsü al	S	0.417	yazıları büyüt	S	0.356	çeviri yap	S	0.273	e-posta uygulamasını aç	S	0.217	indirilenleri aç
+eski	başıma bir şey gelirse kim aransın	acil	0.640	bildirimpaneli	bildirimleri göster	S	0.365	telefon uygulamasını aç	S	0.340	bildirimleri göster	S	0.317	yol tarifi al	S	0.278	mesajları aç	S	0.237	haritayı aç
+eski	ekran ne zaman kapansın	zaman aşımı|ekranı kapat	0.572	sure300	ekran beş dakika açık kalsın	S	0.573	parlaklığı artır	S	0.497	parlaklığı azalt	S	0.492	gece ışığını aç	S	0.413	duvar kağıdını değiştir	S	0.325	pil tasarrufunu aç
+eski	kulaklıkta ses bir taraftan az geliyor	denge	0.568	v.ac	sesi aç	S	0.424	telefonu titreşime al	S	0.368	zili sessize al	S	0.328	yeni cihaz eşleştir	S	0.292	sesi aç	S	0.278	sesi kıs
+eski	sildiğim bildirimleri göster	bildirim geçmişi	0.904	bildirimgecmis	bildirim geçmişini aç	S	0.447	rahatsız etme modunu aç	S	0.402	ekran görüntüsü al	S	0.295	galeriyi aç	S	0.290	dosyaları aç	S	0.234	mesajları aç
+eski	geçiş efektleri olmasın	animasyon|hareket	0.118	klavye	klavye ayarlarını aç	S	0.280	video çek	S	0.271	parlaklığı artır	S	0.219	duvar kağıdını değiştir	S	0.212	galeriyi aç	S	0.197	ekran görüntüsü al
+eski	wifi şifresini arkadaşıma göster	kablosuz.*paylaş|paylaş|qr	0.564	kilitayar	kilit ekranı ayarlarını aç	S	0.469	kilit ekranı ayarlarını aç	S	0.355	yeni kişi ekle	S	0.321	ekran görüntüsü al	S	0.308	hotspot ayarlarını aç	S	0.280	indirilenleri aç
+eski	yatarken telefon rahatsız etmesin	uyku|yat|rahatsız	0.873	rahatsiz.on	rahatsız etme modunu aç	S	0.443	rahatsız etme modunu aç	S	0.439	telefonu titreşime al	S	0.430	zili sessize al	S	0.408	alarmları göster	S	0.388	ekranı kilitle
+eski	telefonu fabrika ayarına döndür	sıfırla|fabrika	0.448	eslestir	yeni cihaz eşleştir	S	0.415	arka planı temizle	S	0.368	uygulama mağazasını aç	S	0.354	hotspot ayarlarını aç	S	0.352	telefonu titreşime al	S	0.346	kilit ekranı ayarlarını aç
+eski	telefonun adını değiştir	cihaz adı|telefon adı	0.554	-		S	0.521	yeni kişi ekle	S	0.404	hotspot ayarlarını aç	S	0.325	kilit ekranı ayarlarını aç	S	0.320	uygulama mağazasını aç	S	0.312	rehberi aç
+eski	kilitliyken bildirimler görünmesin	kilit ekran|kilitli	0.480	bildirimayar	bildirim ayarlarını aç	S	0.467	rahatsız etme modunu aç	S	0.318	kilit ekranı ayarlarını aç	S	0.291	ekran görüntüsü al	S	0.262	telefonu titreşime al	S	0.247	parlaklığı artır
+eski	sim karta şifre koy	sim.*(kilit|pin)|pin	0.723	kilitayar	kilit ekranı ayarlarını aç	S	0.638	kilit ekranı ayarlarını aç	S	0.367	yeni kişi ekle	S	0.330	rehberi aç	S	0.323	indirilenleri aç	S	0.278	ekran görüntüsü al
+eski	en çok yer kaplayan ne	depolama|alan	0.879	depolama	depolama ayarlarını aç	S	0.324	haritayı aç	S	0.324	yakındaki restoranlar	S	0.283	nöbetçi eczane nerede	S	0.274	son haberler	S	0.218	feneri aç
+eski	ekranı yakınlaştırmak istiyorum	büyüt|yakınlaş	0.325	dondurme.on	ekran döndürmeyi aç	S	0.505	parlaklığı artır	S	0.503	duvar kağıdını değiştir	S	0.418	parlaklığı azalt	S	0.391	ekran görüntüsü al	S	0.310	gece ışığını aç
+eski	özel dns ayarla	dns	0.881	vpn	vpn ayarlarını aç	S	0.367	indirilenleri aç	S	0.270	hotspot ayarlarını aç	S	0.233	uygulama mağazasını aç	S	0.181	parlaklığı artır	S	0.175	hesap makinesini aç
+eski	başka ülkeye gittim saat yanlış	saat dilimi|bölge|otomatik.*saat	0.193	geri	geri dön	S	0.262	yol tarifi al	S	0.224	etkinlik ekle	S	0.219	son haberler	S	0.218	takvimi aç	S	0.201	alarmları göster
+yeni	telefon karanlıkta gözümü yormasın siyah olsun	koyu tema	0.719	karanlik.on	karanlık temayı aç	S	0.555	gece ışığını aç	S	0.479	feneri kapat	S	0.422	parlaklığı azalt	S	0.361	feneri aç	S	0.360	parlaklığı artır
+yeni	hangi uygulamalar konumumu görüyor	konum	0.528	konum.on	konumu aç	S	0.364	yol tarifi al	S	0.322	haritayı aç	S	0.251	uygulama mağazasını aç	S	0.242	hotspot ayarlarını aç	S	0.223	rehberi aç
+yeni	hafızada ne kadar yer kalmış bakalım	depolama	0.656	bosalan	ne kadar boş yer var	S	0.236	nöbetçi eczane nerede	S	0.223	yol tarifi al	S	0.212	altın kaç lira	S	0.188	yakındaki restoranlar	S	0.174	feneri aç
+yeni	bilinmeyen kaynaklara izin ver	bilinmeyen	0.588	vpn	vpn ayarlarını aç	S	0.328	rahatsız etme modunu aç	S	0.310	indirilenleri aç	S	0.295	kilit ekranı ayarlarını aç	S	0.286	dosyaları aç	S	0.272	ekran görüntüsü al
+yeni	usb hata ayıklamayı aç	usb hata ayıklama	0.201	eslestir	yeni cihaz eşleştir	S	0.376	indirilenleri aç	S	0.289	hotspot ayarlarını aç	S	0.283	uygulama mağazasını aç	S	0.244	parlaklığı azalt	S	0.240	arka planı temizle
+yeni	geliştirici ayarlarına gir	geliştirici	0.287	sim	sim kart ayarlarını aç	S	0.296	ekran görüntüsü al	S	0.274	uygulama mağazasını aç	S	0.263	parlaklığı artır	S	0.262	indirilenleri aç	S	0.229	hesap makinesini aç
+yeni	yazılar daha kalın görünsün	kalın	0.757	yazibuyuk	yazıları büyüt	S	0.666	yazıları büyüt	S	0.322	e-posta uygulamasını aç	S	0.303	ekran görüntüsü al	S	0.230	çeviri yap	S	0.210	bildirimleri göster
+yeni	renkleri ters çevir	ters	0.973	-		S	0.365	galeriyi aç	S	0.278	ekran görüntüsü al	S	0.216	çeviri yap	S	0.197	kamerayı aç	S	0.194	parlaklığı artır
+yeni	kayıtlı kablosuz ağları göster	kayıtlı ağ	0.288	wifi.off	wifi kapat	S	0.423	rehberi aç	S	0.285	hotspot ayarlarını aç	S	0.265	indirilenleri aç	S	0.240	zil sesini aç	S	0.238	ekran görüntüsü al
+yeni	altyazı boyutunu değiştir	altyazı	0.330	yazikucuk	yazıları küçült	S	0.272	hesap makinesini aç	S	0.271	ekran görüntüsü al	S	0.235	yazıları büyüt	S	0.231	galeriyi aç	S	0.193	parlaklığı azalt
+yeni	duvar kağıdını değiştirmek istiyorum	duvar kağıdı	0.406	duvarkagidisec	duvar kağıdını değiştir	S	0.300	ekran görüntüsü al	S	0.262	parlaklığı artır	S	0.235	duvar kağıdını değiştir	S	0.234	yazıları büyüt	S	0.181	galeriyi aç
+yeni	ekran koruyucu ayarla	ekran koruyucu	0.230	parlak.azalt	parlaklığı azalt	S	0.733	parlaklığı azalt	S	0.629	gece ışığını aç	S	0.571	parlaklığı artır	S	0.439	duvar kağıdını değiştir	S	0.279	ekran görüntüsü al
+yeni	haftanın ilk günü pazartesi olsun	haftanın ilk günü	0.468	-		S	0.363	takvimi aç	S	0.344	etkinlik ekle	S	0.234	alarmları göster	S	0.218	televizyonda ne var	S	0.193	hava nasıl
+yeni	derece fahrenhayt olmasın	sıcaklık	0.131	web.euro	euro kaç lira	S	0.236	son haberler	S	0.217	trafik nasıl	S	0.217	hesap makinesini aç	S	0.199	yol tarifi al	S	0.195	sesi aç
+yeni	telefonu sallayınca	hareket	0.492	pilsicaklik	pil kaç derece	S	0.636	zil sesini aç	S	0.613	telefonu titreşime al	S	0.594	zili sessize al	S	0.549	ekranı kilitle	S	0.547	feneri kapat
+yeni	güç tuşuna iki kere basınca kamera açılsın	güç düğmesi|kamera	0.129	parmakizi	parmak izi ayarlarını aç	S	0.351	duvar kağıdını değiştir	S	0.266	parlaklığı artır	S	0.230	gece ışığını aç	S	0.225	telefonu titreşime al	S	0.197	kamerayı aç
+yeni	dokununca titremesin	dokunma|titreşim	0.609	titresim	telefonu titreşime al	S	0.354	telefonu titreşime al	S	0.304	parlaklığı azalt	S	0.258	zili sessize al	S	0.250	gece ışığını aç	S	0.229	sesi kıs
+yeni	arama sesi çok düşük	arama ses|zil	0.685	v.ac	sesi aç	S	0.615	telefonu titreşime al	S	0.410	zil sesini aç	S	0.335	zili sessize al	S	0.331	sesi aç	S	0.327	arka planı temizle
+yeni	alarmın sesini yükselt	alarm	0.717	alarmac	alarm sesini aç	S	0.446	telefonu titreşime al	S	0.333	zili sessize al	S	0.283	arka planı temizle	S	0.280	radyoyu aç	S	0.278	sesi aç
+yeni	seri numarasına bakacağım	seri|model	0.424	rehber	rehberi aç	S	0.512	rehberi aç	S	0.494	yeni kişi ekle	S	0.316	hesap makinesini aç	S	0.231	ekran görüntüsü al	S	0.222	kilit ekranı ayarlarını aç
+yeni	android sürümüm kaç	android sürüm	0.912	guncelleme	sistem güncellemesini aç	S	0.333	uygulama mağazasını aç	S	0.275	indirilenleri aç	S	0.244	hotspot ayarlarını aç	S	0.225	hesap makinesini aç	S	0.214	yeni kişi ekle
+yeni	kullanıcı ekle	kullanıcı	0.139	magaza	uygulama mağazasını aç	S	0.322	yeni kişi ekle	S	0.321	indirilenleri aç	S	0.316	ekran görüntüsü al	S	0.312	rehberi aç	S	0.263	uygulama mağazasını aç
+yeni	misafir modu aç	misafir|kullanıcı	0.354	sessizzil	zili sessize al	S	0.182	parlaklığı artır	S	0.169	uygulama mağazasını aç	S	0.131	selfie çek	S	0.128	e-posta uygulamasını aç	S	0.127	haritayı aç
+yeni	yazdırma ayarları	yazdır	0.527	klavye	klavye ayarlarını aç	S	0.336	yazıları büyüt	S	0.333	ekran görüntüsü al	S	0.272	indirilenleri aç	S	0.261	parlaklığı artır	S	0.259	e-posta uygulamasını aç
+yeni	şifrelerim nerede kayıtlı	şifre	0.400	kilitayar	kilit ekranı ayarlarını aç	S	0.545	kilit ekranı ayarlarını aç	S	0.486	rehberi aç	S	0.474	yeni kişi ekle	S	0.323	indirilenleri aç	S	0.276	dosyaları aç
+yeni	pil yüzdesi üstte görünsün	pil yüzdesi	0.588	tasarruf.on	pil tasarrufunu aç	S	0.323	hesap makinesini aç	S	0.248	parlaklığı artır	S	0.245	ekran görüntüsü al	S	0.238	kamerayı aç	S	0.235	whatsapp aç
+yeni	bluetooth cihazının adını değiştir	cihaz ad	0.503	eslestir	yeni cihaz eşleştir	S	0.379	hotspot ayarlarını aç	S	0.316	uygulama mağazasını aç	S	0.315	yeni cihaz eşleştir	S	0.296	yeni kişi ekle	S	0.251	ekran görüntüsü al
+yeni	otomatik saat ayarla	otomatik|saat	0.319	saat	saat kaç	S	0.380	alarmları göster	S	0.327	parlaklığı artır	S	0.252	arka planı temizle	S	0.212	takvimi aç	S	0.209	sayaçları göster
+yeni	ekran çok loş olsun gece	loş	0.664	parlak.artir	parlaklığı artır	S	0.750	gece ışığını aç	S	0.596	parlaklığı artır	S	0.536	parlaklığı azalt	S	0.374	duvar kağıdını değiştir	S	0.258	feneri kapat
+yeni	vpn ekle	vpn	0.905	vpn	vpn ayarlarını aç	S	0.438	indirilenleri aç	S	0.325	uygulama mağazasını aç	S	0.303	hotspot ayarlarını aç	S	0.266	parlaklığı artır	S	0.232	ekran görüntüsü al
+sohbet	yarın hava nasıl olacak		0.956	web.yarinhava	yarın hava nasıl	S	0.803	yarın hava nasıl	S	0.591	hava nasıl	S	0.320	takvimi aç	S	0.266	son haberler	S	0.251	sesi aç
+sohbet	annem bugün aradı mı		0.988	-		S	0.404	hava nasıl	S	0.392	telefon uygulamasını aç	S	0.244	takvimi aç	S	0.232	alarmları göster	S	0.181	televizyonda ne var
+sohbet	bu akşam ne yesek		0.974	web.tarif	yemek tarifi	S	0.542	yemek tarifi	S	0.368	yakındaki restoranlar	S	0.366	televizyonda ne var	S	0.324	altın kaç lira	S	0.291	sayaçları göster
+sohbet	çok yorgunum		1.000	-		S	0.275	trafik nasıl	S	0.263	gece ışığını aç	S	0.256	parlaklığı azalt	S	0.247	rahatsız etme modunu aç	S	0.234	sesi kıs
+sohbet	nasılsın		1.000	-		S	0.263	yemek tarifi	S	0.240	telefon uygulamasını aç	S	0.216	bildirimleri göster	S	0.201	son haberler	S	0.164	yol tarifi al
+sohbet	markete gidiyorum		1.000	-		S	0.364	yakındaki restoranlar	S	0.241	yol tarifi al	S	0.221	altın kaç lira	S	0.213	nöbetçi eczane nerede	S	0.206	haritayı aç
+sohbet	kapıyı kapatır mısın		1.000	-		S	0.275	pil tasarrufunu aç	S	0.260	feneri kapat	S	0.231	trafik nasıl	S	0.225	gece ışığını aç	S	0.214	zili sessize al
+sohbet	dün maç kaç kaç bitti		1.000	web.mac	bugün hangi maçlar var	S	0.286	radyoyu aç	S	0.258	etkinlik ekle	S	0.254	takvimi aç	S	0.226	televizyonda ne var	S	0.222	altın kaç lira
+sohbet	bana bir şiir oku		0.399	-		S	0.456	çeviri yap	S	0.293	mesajları aç	S	0.289	müziği aç	S	0.262	etkinlik ekle	S	0.245	yemek tarifi
+sohbet	çayı ocaktan al		1.000	-		S	0.433	altın kaç lira	S	0.390	sayaçları göster	S	0.359	yakındaki restoranlar	S	0.301	yemek tarifi	S	0.214	sesi aç
+sohbet	kardeşim geldi		1.000	-		S	0.372	telefon uygulamasını aç	S	0.318	whatsapp aç	S	0.260	mesajları aç	S	0.229	alarmları göster	S	0.210	haritayı aç
+sohbet	arabayı yıkattım		1.000	-		S	0.234	trafik nasıl	S	0.178	yarın hava nasıl	S	0.174	yakındaki restoranlar	S	0.173	sesi kıs	S	0.172	sayaçları göster
+sohbet	saçımı kestirdim		1.000	-		S	0.242	parlaklığı azalt	S	0.232	selfie çek	S	0.214	galeriyi aç	S	0.192	gece ışığını aç	S	0.183	altın kaç lira
+sohbet	film çok güzeldi		1.000	-		S	0.397	televizyonda ne var	S	0.392	kamerayı aç	S	0.331	video çek	S	0.325	müziği aç	S	0.309	etkinlik ekle
+sohbet	okul ne zaman açılıyor		0.534	web.namaz	namaz vakitleri	S	0.398	etkinlik ekle	S	0.397	takvimi aç	S	0.355	e-posta uygulamasını aç	S	0.279	son haberler	S	0.245	hava nasıl
+sohbet	faturayı ödedim		1.000	-		S	0.438	dosyaları aç	S	0.393	hesap makinesini aç	S	0.307	altın kaç lira	S	0.237	yeni kişi ekle	S	0.209	rehberi aç
+sohbet	kediye mama ver		1.000	-		S	0.444	yakındaki restoranlar	S	0.331	altın kaç lira	S	0.316	yemek tarifi	S	0.313	sayaçları göster	S	0.182	telefon uygulamasını aç
+sohbet	toplantı kaçta		0.656	web.namaz	namaz vakitleri	S	0.471	ses kaydediciyi aç	S	0.251	whatsapp aç	S	0.209	trafik nasıl	S	0.186	hesap makinesini aç	S	0.174	etkinlik ekle
+sohbet	bugün çok sıcak		1.000	-		S	0.423	yarın hava nasıl	S	0.388	hava nasıl	S	0.306	takvimi aç	S	0.264	etkinlik ekle	S	0.241	nöbetçi eczane nerede
+sohbet	anahtarımı bulamıyorum		0.557	konum.on	konumu aç	S	0.395	rehberi aç	S	0.332	kilit ekranı ayarlarını aç	S	0.306	indirilenleri aç	S	0.303	ekranı kilitle	S	0.296	dosyaları aç

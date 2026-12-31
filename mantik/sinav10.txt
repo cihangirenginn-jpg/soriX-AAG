@@ -1,0 +1,102 @@
+yengeme bir geçmiş olsun diyeyim telefonla|telefon;whatsapp;mesaj
+bizim ustayı arasam iyi olacak|telefon;rehber
+hocaya ödevi soracağım yazıyla|mesaj;whatsapp;eposta
+kiracıya depozito için iki satır yazayım|mesaj;whatsapp
+kapıda bekleyen kuryenin attığı kodu göreyim|mesaj;bildirimpaneli
+sigortacı evrakı elektronik postayla yollamış|eposta
+sünnet düğünündeki pozlarımıza bakalım|galeri
+bulutlar ne güzel hemen bir kare yakalayayım|kamera
+torunum mum üflüyor bunu kaçırmayalım|videocek;kamera
+beşimiz yan yana gelelim de çekileyim|selfie;kamera
+en yakın akaryakıtçı ne tarafta kalıyor|harita;yol
+kardeşimin yeni evine nasıl ulaşırım|yol;harita
+çayımı içerken eski bir türkü çalsın|muzik
+araba kullanırken spikerleri dinlerim|radyo
+yemekte açıp gülelim bir şeye|video
+kızım boyama oyunu istiyor telefona kuralım|magaza
+rus müşteri ne dedi hiç bilmiyorum|ceviri
+askerlik belgemin kopyası telefonda bir yerde|dosyalar;indirilenler
+az evvel siteden inen fatura nerede|indirilenler;dosyalar
+çarşamba günü müsait miyim|takvim
+haziranın sekizinde keşif var aklımdan çıkmasın|yenietkinlik;takvim
+elektrikçinin telefonu bende kayıtlıydı|rehber
+yeni müdürün numarasını kaybetmeyeyim|yenikisi;rehber
+sekiz yüz liranın yüzde on beşi ne tutar|hesapmak
+makarna sekiz dakika kaynasın|sayaclar
+sabah erkenden yola çıkacağım uyuyakalmayayım|alarmlar
+apartmanın ışıkları gitmiş merdiveni seçemiyorum|fener.on
+feneri kullanmıyorum pil yemesin|fener.off
+mahkeme salonuna giriyorum telefon susmalı|sessizzil;titresim;rahatsiz.on
+ötmesin ama kıpırdasın yeter|titresim
+kaç kere aramışlar hiç duymamışım|zilac;v.ac
+bir saat uyuyacağım kimse beni bölmesin|rahatsiz.on;sessizzil
+adamın ne dediği videoda hiç duyulmuyor|v.ac
+ortalığı inletiyor bu şarkı|v.kis
+bahçede güneşin altında ekran simsiyah|parlak.artir
+yatakta ekran yüzümü aydınlatıyor resmen|parlak.azalt;geceisigi.on
+ekrana bakmaktan gözlerim yandı bu gece|geceisigi.on;parlak.azalt
+gözlüksüz bu harfleri seçemiyorum|yazibuyuk
+satırlar sığmıyor harfler devasa|yazikucuk
+akşama kadar bu şarjla idare etmem gerek|tasarruf.on
+telefon kaplumbağa gibi oldu|arkaplan
+yeğenler telefonumla oynamasın|kilitle;kilitayar
+gelen mesajı aynen resim olarak saklayayım|goruntu
+nenemin masalını sesiyle saklamak isterim|kaydedici
+ekranın arkasında oğlumun resmi dursun|duvarkagidisec
+dizüstüne telefonumdan net vereceğim|hotspot
+yeni saatimi telefona tanıtayım|eslestir;bluetooth.on
+kabin görevlisi kalkıyoruz dedi|ucak.on
+tekerlekler yere değdi artık arasınlar|ucak.off
+yarın çamaşır asacağım yağış var mı ki|web.yarinhava;web.hava
+bir gram altın kaça gidiyor|web.altin
+çocuk ateşlendi bu gece hangi eczane bakıyor|web.eczane
+kıymayla ne yapsam akşama|web.tarif
+köprüde yığılma var mıdır şimdi|web.trafik;harita
+halamın kedisi doğurmuş|-
+dün gece deprem oldu sandık|-
+bizim sokakta kazı yapıyorlar|-
+amcamın telefonu denize düşmüş|-
+fotoğraf makinesini satmışlar|-
+müdür telefonla konuşmayı yasakladı|-
+arkadaşım numarasını kapattırmış|-
+duvardaki saat beş dakika ileri|-
+yengem dolmayı çok güzel sarar|-
+bugün tezgahta balık yoktu|-
+kursa yazıldım iki ay sürecek|-
+çocuğun sesi kısılmış bağırmaktan|-
+bu şarkıyı düğünümüzde çalmışlardı|-
+haberi komşudan aldım|-
+ekranı kırık telefon satıyor adam|-
+lambayı kim kırdı|-
+kapının kilidi bozulmuş|-
+yarın dedemler gelecek|-
+haftaya izne çıkıyorum|-
+uçakta çok sarsıldık|-
+altın dişi varmış adamın|-
+eczacı ablaya selam söyle|-
+trafikte iki saat bekledik|-
+hesabı kapatıp gitmiş garson|-
+kamyon yolu kapatmış|-
+haritacı olmak istiyor oğlan|-
+çocuklar video izlemekten ders çalışmıyor|-
+bilgisayarı tamirciye verdim|-
+internet faturası çok geldi|-
+kabloyu fare kemirmiş|-
+şarj aletini komşuya verdim|-
+mesajı yanlış kişiye atmışım|-
+alarma kızıp kalktı|-
+düğün videosu daha gelmedi|-
+kaptan anons yaptı duymadın mı|-
+sen de amma nazlısın|-
+bu akşam erken yatalım|-
+yemekten sonra konuşuruz|-
+parkta köpek kovaladı bizi|-
+güneş gözlüğümü kaybettim|-
+kütüphanede sessizce oturduk|-
+radyatörden su damlıyor|-
+otobüste uyuyakalmışım|-
+müzik öğretmeni emekli oldu|-
+ayran biraz tuzlu olmuş|-
+yağmurdan her yer çamur|-
+telefon kulübeleri kalktı artık|-
+evin tapusunu dedem saklardı|-

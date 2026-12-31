@@ -19,6 +19,14 @@ class EarTest {
         assertEquals(85_920, Ear.padded(73_920))
     }
 
+    @Test fun `the short list may not overrule what the good ear wrote down`() {
+        fun both(free: String, screen: String) = SecondPass.understand(SecondPass.Heard("asistan $free", "asistan $screen", true, clear = true), false, called = true).steps
+        for (s in listOf("tarayıcıyı aç", "tarayıcı uygulamasını aç")) assertEquals(means("tarayıcıyı aç"), both(s, "feneri aç"))
+        assertEquals(listOf(LocalTask.OpenApp("mask")), both("mask aç", "mobil veriyi aç"))
+        // One wrong letter is still put right.
+        assertEquals(means("feneri aç"), both("seneri aç", "feneri aç"))
+    }
+
     @Test fun `our name is put right and other words are not`() {
         assertEquals("asistan pil", Ear.named(" asistem pil"))
         assertEquals("asistan geri", Ear.named("pakistan geri"))

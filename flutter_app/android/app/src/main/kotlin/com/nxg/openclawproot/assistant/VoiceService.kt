@@ -156,6 +156,7 @@ class VoiceService : Service() {
         ListenLog.event(this, "basladi")
         Speaker.prepare(this)
         Ear.prepare(this)
+        Watch.start(this)
         var wait = 5000L
         var failures = 0
         while (running) {
@@ -286,7 +287,7 @@ class VoiceService : Service() {
                                 } else {
                                     val partial = JSONObject(recognizer.partialResult).optString("partial")
                                     if (partial.isNotBlank()) AssistantEngine.followUp.hearing(now)
-                                    if (name.heard(partial)) Reason.warm(this)
+                                    if (name.heard(partial)) { Reason.warm(this); AssistantEngine.warm(this) }
                                     AssistantEngine.setPartial(partial.replace("[unk]", "").trim())
                                 }
                                 if (Conversation.active) break
@@ -374,6 +375,7 @@ class VoiceService : Service() {
         Conversation.stop()
         Ear.release()
         Reason.release()
+        Watch.stop()
         wakeLock?.let { if (it.isHeld) it.release() }
         super.onDestroy()
     }
